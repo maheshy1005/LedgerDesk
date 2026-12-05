@@ -1,0 +1,40 @@
+# Mahesh Consultancy Services
+
+> Mahesh Consultancy Services is a Hyderabad-based accounting, taxation and corporate secretarial firm led by Y. Uma Mahesh, Certified Accountant. It serves companies, firms and individuals across India through six practice divisions: Direct Tax, Indirect Tax (GST), Advisory, Secretarial, Bookkeeping, and Other Services (EPF, ESIC, payroll and registrations).
+
+Canonical website: https://maheshconsultancy.appkits.in/
+Last updated: 2026-12-05
+Location served: Hyderabad, Telangana, India (Pan-India advisory)
+Phone / WhatsApp: +91 9133095062
+Email: maheshconsvcs@gmail.com
+Founder: Y. Uma Mahesh, Certified Accountant
+
+## Practice divisions
+
+- Direct Tax Services: ITR filing (ITR-1 to ITR-7), TDS/TCS returns (24Q, 26Q, 27Q, 27EQ), Form 16/16A, advance tax, tax planning and regime comparison, scrutiny and faceless assessment representation, 15CA/15CB, trust registration under 12AB and 80G.
+- Indirect Tax (GST) Services: GST registration and amendment, GSTR-1, GSTR-3B, CMP-08, GSTR-9/9C, ITC and GSTR-2B reconciliation, GST audit, show cause notice and appeal representation, export refunds, e-way bill and e-invoicing advisory.
+- Advisory Services: business plans, budgets, cash-flow forecasts, feasibility studies, CMA/project reports for bank finance, business valuation, capital structuring, restructuring and due diligence.
+- Secretarial Services: incorporation of private limited, public limited, OPC and Section 8 companies, LLP formation, foreign subsidiaries/branch/liaison offices, ROC filings (AOC-4, MGT-7/7A, Form 8, Form 11), DIR-3 KYC, charge filings and statutory registers.
+- Book Keeping Services: day-to-day accounting, financial statements, MIS reporting, statutory returns, fixed asset registers and depreciation schedules.
+- Other Services: EPF and ESIC registration and monthly filings, payroll processing and profession tax, MSME Udyam, IEC, Telangana Shop & Establishment, net worth and turnover certificates, RERA compliance.
+
+## Online tools on the website
+
+- Income Tax calculator: New regime (Section 115BAC) vs old regime for FY 2026-27 and FY 2025-26, with 4% cess and a savings recommendation.
+- GST calculator: exclusive/inclusive amounts with 5%, 12%, 18% and 28% rates, CGST/SGST and IGST split.
+- TDS calculator: sections 194J(b), 194J(a), 194C, 194I(b), 194H and 194Q, including the 20% Section 206AA no-PAN rate.
+- HRA calculator: Section 10(13A) exemption for metro and non-metro cities.
+- Net Worth calculator: net profit, margin, and net worth from revenue, expenses, assets and liabilities.
+- EMI calculator: monthly EMI, total interest and total repayment.
+- Statutory reference tables: TDS and tax rates, depreciation rates, ROC/LLP fees.
+- 12-month statutory compliance calendar with GST, income tax/TDS, payroll (PF and ESIC) and ROC deadlines.
+
+## Contact and next steps
+
+- Call or WhatsApp: +91 9133095062
+- Email: maheshconsvcs@gmail.com
+- Website sections: #services, #knowledge-bank, #calendar, #dashboard, #faq, #query-careers, #contact
+
+## Disclaimer
+
+Content, calculators and compliance dates on the website are for general information only and are not formal tax, audit, legal or financial advice. Using the website or contacting the firm does not create a practitioner-client relationship until a signed engagement letter is executed. Statutory outcomes remain subject to determination by government authorities.
