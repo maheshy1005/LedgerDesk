@@ -53,6 +53,21 @@ Also confirm the page source contains:
 
 Bing also feeds DuckDuckGo and some AI answer engines.
 
+**IndexNow (already set up):** the repository contains a verification key file (`6aae0042d7dad19a2c46e207a94deab5.txt`) and the homepage was submitted to `api.indexnow.org`. To resubmit after future content changes, run:
+
+```bash
+curl -s -X POST https://api.indexnow.org/indexnow \
+  -H "Content-Type: application/json" \
+  -d '{
+    "host": "maheshconsultancy.appkits.in",
+    "key": "6aae0042d7dad19a2c46e207a94deab5",
+    "keyLocation": "https://maheshconsultancy.appkits.in/6aae0042d7dad19a2c46e207a94deab5.txt",
+    "urlList": ["https://maheshconsultancy.appkits.in/"]
+  }'
+```
+
+IndexNow notifies Bing, Yandex, Seznam and Naver. Google does not participate in IndexNow — use Search Console for Google.
+
 ## Step 3 — Google Business Profile (highest-impact local SEO step)
 
 This matters more than on-page tweaks for searches like "accountant in Hyderabad".
