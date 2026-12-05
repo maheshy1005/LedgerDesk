@@ -1,0 +1,46 @@
+Build a single-file, responsive HTML5 web application for **Mahesh Consultancy Services** (led by **Y. Uma Mahesh, Certified Accountant**, based in **Hyderabad, Telangana, India**, serving clients across India; phone/WhatsApp: **+91 9133095062**, email: **maheshconsvcs@gmail.com**). Include all styling (Tailwind CSS via CDN + custom CSS for soft pastel panels, gradients, cards, and FAQ accordions), Font Awesome icons, Google Fonts (`Inter` and `Plus Jakarta Sans`), and working client-side JavaScript.
+
+Include all of the following sections, features, and content:
+
+1. **SEO, GEO & Structured Data (`<head>`)**:
+   - Meta tags for description, keywords, author (`Y. Uma Mahesh`), geo (`IN-TG`, `Hyderabad`), canonical URL (`https://www.maheshconsultancy.in/`), `last-updated` (`2026-12-05`), Open Graph tags, Twitter card, and `/llms.txt` alternate link.
+   - JSON-LD `<script type="application/ld+json">` containing an `AccountingService` entity (`@id: "#business"`) with all 6 practice divisions and a 13-question `FAQPage` schema.
+
+2. **Top Bar & Sticky Navigation Header**:
+   - Top bar showing Hyderabad & Pan-India location, `+91 9133095062`, `maheshconsvcs@gmail.com`, and a jump link to `#dashboard`.
+   - Sticky header with `YM` badge, **MAHESH CONSULTANCY** / **Y. UMA MAHESH • Certified Accountant**, desktop mega-dropdown menus for **About Us** and **Services** (all 6 divisions), **Knowledge Bank** dropdown, links to **Calendar**, **Dashboard**, **FAQs**, **Careers**, and **Contact**, a **Direct WhatsApp** button, and a responsive mobile drawer.
+
+3. **Hero & Principal Practitioner Section (`#home` & `#practitioner`)**:
+   - Headline highlighting a one-roof platform for Taxation, Secretarial & Advisory, callout cards for **One-Roof Platform** and **100% Accuracy**, CTAs to `#services`, `#dashboard`, and WhatsApp.
+   - Practitioner card for **Y. UMA MAHESH** (Certified Accountant) with **06** Practice Divisions, **12-Mo** Statutory Tax Calendar, direct call link, and callback trigger.
+
+4. **About Us & Core Values (`#about` & `#core-values`)**:
+   - Synopsis of Mahesh Consultancy Services in Hyderabad, one-roof governance, and four core value cards (**Steady Approach to Quality**, **Timely & Proactive**, **One-Roof Platform**, **Ethical & Confidential**).
+
+5. **Services Section — "WHAT WE DO" (`#services`)**:
+   - Magenta-to-indigo gradient section with interactive cards for **DIRECT TAX SERVICES**, **INDIRECT TAX SERVICES**, **ADVISORY SERVICES**, **SECRETARIAL SERVICES**, and **BOOK KEEPING SERVICES**, plus a full-width banner for **Other Services** (EPF, ESIC, Payroll, MSME Udyam, IEC, Shop & Establishment, RERA, FEMA & Certifications).
+   - Clicking any division opens a detailed popup modal listing its sub-services with buttons to request a consultation or enquire on WhatsApp.
+
+6. **Knowledge Bank (`#knowledge-bank`)**:
+   - **6 Interactive Calculators** with tab switching:
+     1. **Income Tax**: Dual FY (`2026-27` and `2025-26`) New Tax Regime (115BAC) vs. Old Tax Regime comparison with 4% cess and savings recommendation.
+     2. **GST Calc**: Exclusive/Inclusive toggle, custom amount, and `5%`, `12%`, `18%`, `28%` rate buttons showing CGST+SGST, IGST, and gross total.
+     3. **TDS Calc**: Section selector (`194J(b)`, `194J(a)`, `194C` ind/company, `194I(b)`, `194H`, `194Q`), amount input, and `20%` Sec 206AA no-PAN checkbox.
+     4. **HRA Calc**: Section 10(13A) exemption and taxable HRA for Non-Metro (`40%`) vs. Metro (`50%`).
+     5. **Net Worth**: Net profit, margin %, and net worth from revenue, expenses, assets, and liabilities.
+     6. **EMI Calc**: Monthly EMI, total interest, and total repayment from principal, annual interest rate, and tenure in years.
+   - **Statutory Rate Reference Tables (`#reference-directory`)**: Switchable tables for **TDS & Tax Rates**, **Depreciation Rates**, and **ROC / LLP Fees**.
+   - **Acts, Rules, Forms & Bulletins (`#acts-bulletins-hub`)**: Filterable cards (`All`, `Acts`, `Rules`, `Forms`, `Bulletins`) that open a repository modal (`#resourceViewerModal`).
+
+7. **12-Month Statutory Compliance Calendar (`#calendar`)**:
+   - Interactive month tabs (`Jan`–`Dec`, defaulting to the current month), category filters (`All Filings`, `GST`, `Income Tax / TDS`, `Payroll (PF & ESIC)`, `ROC / Annual`), a recurring monthly deadlines toggle, and per-row WhatsApp filing help links.
+
+8. **Practice & Compliance Dashboard (`#dashboard`)**:
+   - KPI strip showing **06 Divisions**, **7th Dec** next critical filing (Monthly TDS/TCS Challan 281 & 15th Dec Advance Tax), and **Y. Uma Mahesh** desk info.
+   - Interactive **December 2026 Statutory Deadlines** list (dated Dec 5, 2026) with category filter buttons (`All`, `Tax/TDS`, `GST`, `PF/ESIC`) covering Dec 7, Dec 11, Dec 13, Dec 15 (Advance Tax & PF/ESIC), Dec 20, and Dec 31 deadlines.
+   - **Division & Document Checklist** card covering Direct Tax & TDS, Indirect Tax (GST), Payroll/PF/ESIC, and Secretarial/Advisory/Bookkeeping, plus callback and WhatsApp buttons.
+
+9. **FAQs, Query & Careers, and Footer (`#faq`, `#query-careers`, `#contact`)**:
+   - 13 expandable `<details>` FAQs matching the `FAQPage` schema.
+   - Client query form (with a security note warning not to submit PAN, Aadhaar, bank details, or passwords) that opens a pre-filled WhatsApp message, paired with a **WORK WITH US** panel and job application modal.
+   - Footer with practice summary, portal visit counter (`26,418`), division links, contact details, Privacy/Terms modal triggers, floating WhatsApp button, and legal/non-engagement & no-guarantee disclaimers.
