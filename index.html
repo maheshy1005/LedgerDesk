@@ -590,7 +590,7 @@
                         Dashboard
                     </a>
                     <a href="#faq" class="hover:text-pink-700 transition-colors py-2">FAQs</a>
-                    <a href="#query-careers" class="hover:text-pink-700 transition-colors py-2">Careers</a>
+                    <a href="#query" class="hover:text-pink-700 transition-colors py-2">Query</a>
                     <a href="#contact" class="hover:text-pink-700 transition-colors py-2">Contact</a>
                 </nav>
 
@@ -615,7 +615,7 @@
             <a href="#calendar" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">12-Month Compliance Calendar</a>
             <a href="#dashboard" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-extrabold text-indigo-700 bg-indigo-50">Compliance Dashboard</a>
             <a href="#faq" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">FAQs</a>
-            <a href="#query-careers" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Query &amp; Careers</a>
+            <a href="#query" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Submit Query</a>
             <a href="#contact" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Contact</a>
         </div>
     </header>
@@ -1592,12 +1592,12 @@
         </div>
     </section>
 
-    <!-- 9. QUERY & CAREERS ("WORK WITH Y. UMA MAHESH") (#query-careers) -->
-    <section id="query-careers" class="py-20 bg-white border-b border-slate-200">
+    <!-- 9. CLIENT QUERY FORM (#query) -->
+    <section id="query" class="py-20 bg-white border-b border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-                <!-- Left: Client Advisory Query Form -->
-                <div class="lg:col-span-7 bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200">
+            <div class="max-w-3xl mx-auto">
+                <!-- Client Advisory Query Form -->
+                <div class="bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200">
                     <div class="flex items-center justify-between mb-4">
                         <div>
                             <span class="text-xs font-extrabold uppercase tracking-widest text-pink-700">Client Advisory Desk</span>
@@ -1661,40 +1661,6 @@
                             </button>
                         </div>
                     </form>
-                </div>
-
-                <!-- Right: Work With Y. Uma Mahesh / Careers -->
-                <div class="theme-soft soft-card lg:col-span-5 rounded-2xl p-6 sm:p-8 border shadow-xl space-y-6">
-                    <div>
-                        <div class="inline-flex items-center gap-2 bg-slate-800/90 border border-slate-700 px-3 py-1 rounded-full text-[11px] font-extrabold uppercase tracking-widest text-pink-400 mb-3">
-                            <i class="fa-solid fa-briefcase"></i> Career &bull; Work With Y. Uma Mahesh
-                        </div>
-                        <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">WORK WITH Y. UMA MAHESH</h2>
-                        <p class="text-slate-300 text-xs sm:text-sm leading-relaxed mt-2.5">
-                            Y. Uma Mahesh nurtures a sense of pride in the work and helps build future accounting, audit and taxation professionals in Hyderabad.
-                        </p>
-                    </div>
-
-                    <div class="space-y-3 text-xs">
-                        <div class="bg-slate-800/70 border border-slate-700/80 p-3.5 rounded-xl">
-                            <div class="flex items-center justify-between font-extrabold text-white">
-                                <span>Audit &amp; Tax Executive</span>
-                                <span class="text-[10px] bg-pink-500/20 text-pink-300 px-2 py-0.5 rounded">Hyderabad</span>
-                            </div>
-                            <p class="text-slate-400 mt-1">B.Com / M.Com / Semi-Qualified &bull; Hands-on GST, ITR, TDS &amp; Statutory Audit exposure.</p>
-                        </div>
-                        <div class="bg-slate-800/70 border border-slate-700/80 p-3.5 rounded-xl">
-                            <div class="flex items-center justify-between font-extrabold text-white">
-                                <span>Accounts, GST &amp; Payroll Associate</span>
-                                <span class="text-[10px] bg-emerald-500/20 text-emerald-300 px-2 py-0.5 rounded">Full-Time</span>
-                            </div>
-                            <p class="text-slate-400 mt-1">Tally Prime, ledger reconciliation, financial statement drafting, EPF &amp; ESIC filings.</p>
-                        </div>
-                    </div>
-
-                    <button type="button" onclick="openCareerModal()" class="w-full bg-white hover:bg-pink-50 text-navy-900 font-extrabold text-xs sm:text-sm py-3.5 px-5 rounded-xl shadow-lg transition flex items-center justify-center gap-2">
-                        <i class="fa-solid fa-user-plus text-pink-700"></i> Apply to Work With Y. Uma Mahesh
-                    </button>
                 </div>
             </div>
         </div>
@@ -1822,31 +1788,7 @@
         </div>
     </div>
 
-    <!-- MODAL 3: CAREERS APPLICATION -->
-    <div id="careerModal" onclick="if(event.target===this)closeCareerModal()" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-xs flex items-center justify-center p-4">
-        <div class="bg-white rounded-2xl max-w-md w-full overflow-hidden shadow-2xl border border-slate-200">
-            <div class="bg-navy-900 text-white px-6 py-4 flex items-center justify-between">
-                <div>
-                    <h3 class="text-base font-extrabold">Apply to Work With Y. Uma Mahesh</h3>
-                    <p class="text-[11px] text-pink-400">Mahesh Consultancy Services &bull; Hyderabad</p>
-                </div>
-                <button type="button" onclick="closeCareerModal()" class="text-slate-400 hover:text-white text-lg">&times;</button>
-            </div>
-            <form onsubmit="submitCareerApplication(event)" class="p-6 space-y-3.5 text-sm">
-                <input type="text" id="carName" required placeholder="Applicant Full Name *" class="w-full px-3.5 py-2.5 border border-slate-300 rounded-xl outline-none">
-                <input type="tel" id="carPhone" required placeholder="Mobile Number *" class="w-full px-3.5 py-2.5 border border-slate-300 rounded-xl outline-none">
-                <input type="text" id="carQual" required placeholder="Qualification (e.g., B.Com, M.Com, CA Inter) *" class="w-full px-3.5 py-2.5 border border-slate-300 rounded-xl outline-none">
-                <select id="carRole" class="w-full px-3.5 py-2.5 border border-slate-300 rounded-xl font-semibold bg-white outline-none">
-                    <option value="Audit & Tax Executive">Audit &amp; Tax Executive</option>
-                    <option value="Accounts, GST & Payroll Associate">Accounts, GST &amp; Payroll Associate</option>
-                </select>
-                <textarea id="carExp" rows="2" placeholder="Briefly share your Tally, GST, Audit, or Payroll experience..." class="w-full px-3.5 py-2 border border-slate-300 rounded-xl outline-none"></textarea>
-                <button type="submit" class="w-full blr-services-gradient text-white font-bold py-3 rounded-xl text-xs">Submit Application via WhatsApp</button>
-            </form>
-        </div>
-    </div>
-
-    <!-- MODAL 4: RESOURCE VIEWER & LEGAL MODAL -->
+    <!-- MODAL 3: RESOURCE VIEWER & LEGAL MODAL -->
     <div id="resourceViewerModal" onclick="if(event.target===this)closeResourceViewerModal()" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-xs flex items-center justify-center p-4">
         <div class="bg-white rounded-2xl max-w-2xl w-full shadow-2xl border border-slate-200 overflow-hidden max-h-[85vh] flex flex-col">
             <div class="bg-navy-900 text-white px-6 py-4 flex items-center justify-between shrink-0">
@@ -2343,20 +2285,6 @@
             window.open(`https://wa.me/919133095062?text=${waMsg}`, '_blank', 'noopener,noreferrer');
         }
 
-        function openCareerModal() { document.getElementById('careerModal').classList.remove('hidden'); }
-        function closeCareerModal() { document.getElementById('careerModal').classList.add('hidden'); }
-        function submitCareerApplication(e) {
-            e.preventDefault();
-            const name = document.getElementById('carName').value.trim();
-            const phone = document.getElementById('carPhone').value.trim();
-            const qual = document.getElementById('carQual').value.trim();
-            const role = document.getElementById('carRole').value;
-            const exp = document.getElementById('carExp').value.trim();
-            const waMsg = encodeURIComponent(`Career Application - Mahesh Consultancy Services\nName: ${name}\nPhone: ${phone}\nQualification: ${qual}\nRole: ${role}\nExperience: ${exp || 'Fresher'}`);
-            closeCareerModal();
-            window.open(`https://wa.me/919133095062?text=${waMsg}`, '_blank', 'noopener,noreferrer');
-        }
-
         const resourceContent = {
             acts: [
                 { name: 'Income-tax Act, 1961 & Finance Acts', detail: 'Direct taxation of individuals, HUFs, firms, LLPs, companies, TDS/TCS, and tax audits.' },
@@ -2419,7 +2347,6 @@
             if (e.key === 'Escape') {
                 closeServiceModal();
                 closeCallbackModal();
-                closeCareerModal();
                 closeResourceViewerModal();
             }
         });

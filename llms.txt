@@ -33,7 +33,7 @@ Practitioner: Y. Uma Mahesh, Certified Accountant
 
 - Call or WhatsApp: +91 9133095062
 - Email: maheshconsvcs@gmail.com
-- Website sections: #services, #knowledge-bank, #calendar, #dashboard, #faq, #query-careers, #contact
+- Website sections: #services, #knowledge-bank, #calendar, #dashboard, #faq, #query, #contact
 
 ## Disclaimer
 
