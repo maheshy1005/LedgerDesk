@@ -478,7 +478,7 @@
                     <i class="fa-solid fa-phone text-gold-500"></i> +91 9133095062
                 </a>
                 <span class="text-slate-700">|</span>
-                <a href="mailto:maheshconsvcs@gmail.com" class="hidden sm:inline-flex hover:text-gold-400 transition-colors items-center gap-1.5">
+                <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;tf=1&amp;to=maheshconsvcs%40gmail.com" target="_blank" rel="noopener noreferrer" title="Compose an email in Gmail" class="hidden sm:inline-flex hover:text-gold-400 transition-colors items-center gap-1.5">
                     <i class="fa-solid fa-envelope text-pink-400"></i> maheshconsvcs@gmail.com
                 </a>
                 <a href="#dashboard" class="bg-slate-800 hover:bg-slate-700 text-amber-300 px-2.5 py-1 rounded-lg border border-slate-700 inline-flex items-center gap-1.5 transition">
@@ -1656,9 +1656,9 @@
                             <button type="submit" class="flex-1 blr-services-gradient text-white font-bold text-xs sm:text-sm py-3.5 px-5 rounded-xl shadow-xs transition flex items-center justify-center gap-2">
                                 <i class="fa-brands fa-whatsapp text-base"></i> Submit &amp; Connect via WhatsApp
                             </button>
-                            <a href="mailto:maheshconsvcs@gmail.com?subject=Client%20Query%20-%20Mahesh%20Consultancy%20Services" class="bg-white hover:bg-slate-100 text-navy-900 border border-slate-300 font-bold text-xs sm:text-sm py-3.5 px-5 rounded-xl transition flex items-center justify-center gap-2">
-                                <i class="fa-solid fa-envelope text-pink-700"></i> Email Directly
-                            </a>
+                            <button type="button" onclick="emailQueryViaGmail(event)" class="bg-white hover:bg-slate-100 text-navy-900 border border-slate-300 font-bold text-xs sm:text-sm py-3.5 px-5 rounded-xl transition flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-envelope text-pink-700"></i> Email via Gmail
+                            </button>
                         </div>
                     </form>
                 </div>
@@ -1742,7 +1742,7 @@
                     <p><strong class="text-slate-200">Location:</strong> Hyderabad, Telangana &amp; Beyond</p>
                     <p><strong class="text-slate-200">Service Areas:</strong> Hyderabad, Secunderabad, Cyberabad, Telangana &amp; Pan-India</p>
                     <p><strong class="text-slate-200">Call / WhatsApp:</strong> <a href="tel:+919133095062" class="text-gold-400 hover:underline">+91 9133095062</a></p>
-                    <p><strong class="text-slate-200">Email:</strong> <a href="mailto:maheshconsvcs@gmail.com" class="text-gold-400 hover:underline">maheshconsvcs@gmail.com</a></p>
+                    <p><strong class="text-slate-200">Email:</strong> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;tf=1&amp;to=maheshconsvcs%40gmail.com" target="_blank" rel="noopener noreferrer" title="Compose an email in Gmail" class="text-gold-400 hover:underline">maheshconsvcs@gmail.com</a></p>
                     <div class="pt-2 flex gap-4">
                         <button type="button" onclick="openLegalModal('privacy')" class="text-slate-300 hover:text-pink-400 font-semibold">Privacy Policy</button>
                         <button type="button" onclick="openLegalModal('terms')" class="text-slate-300 hover:text-pink-400 font-semibold">Terms &amp; Disclaimer</button>
@@ -2292,6 +2292,42 @@
             const msg = encodeURIComponent(`Hello Y. Uma Mahesh (Mahesh Consultancy Services),\nName: ${name}\nPhone: ${phone}\nService: ${srv}\nNote: ${notes || 'Requesting consultation callback.'}`);
             closeCallbackModal();
             window.open(`https://wa.me/919133095062?text=${msg}`, '_blank', 'noopener,noreferrer');
+        }
+
+        function emailQueryViaGmail(event) {
+            if (event) {
+                event.preventDefault();
+                event.stopPropagation();
+            }
+
+            const value = (id) => {
+                const el = document.getElementById(id);
+                return el ? el.value.trim() : '';
+            };
+
+            const name = value('qName');
+            const phone = value('qPhone');
+            const email = value('qEmail');
+            const service = document.getElementById('qService')?.value || '';
+            const message = value('qMessage');
+
+            const subject = `Client Query - ${service || 'Mahesh Consultancy Services'}`;
+            const bodyLines = [
+                'Hello Y. Uma Mahesh,',
+                '',
+                `Name: ${name || '-'}`,
+                `Phone: ${phone || '-'}`
+            ];
+
+            if (email) bodyLines.push(`Email: ${email}`);
+            bodyLines.push(`Service: ${service || '-'}`, '', 'Query:', message || '-');
+
+            const url = 'https://mail.google.com/mail/?view=cm&fs=1&tf=1'
+                + `&to=${encodeURIComponent('maheshconsvcs@gmail.com')}`
+                + `&su=${encodeURIComponent(subject)}`
+                + `&body=${encodeURIComponent(bodyLines.join('\n'))}`;
+
+            window.open(url, '_blank', 'noopener,noreferrer');
         }
 
         function submitPublicQueryForm(e) {
