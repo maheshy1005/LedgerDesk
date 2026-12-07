@@ -38,9 +38,7 @@ Also confirm the page source contains:
 1. Go to https://search.google.com/search-console and sign in.
 2. Add a **URL-prefix** property: `https://maheshconsultancy.appkits.in/`
    - Add the **domain** property `maheshconsultancy.appkits.in` only if you can create the DNS TXT record for `appkits.in`; you probably cannot, so use URL-prefix.
-3. Verify with the **HTML tag** method. Search Console gives you a tag like:
-   `<meta name="google-site-verification" content="abc123...">`
-   Paste it into `index.html` at the commented placeholder near the canonical tag, redeploy, then click Verify.
+3. Verify with the **HTML tag** method. The Google verification tag is already installed in `index.html` (near the canonical tag). If the token ever changes, replace it there and redeploy before clicking Verify.
 4. Open **Sitemaps**, enter `sitemap.xml`, and submit.
 5. Open **URL Inspection**, paste the homepage URL, and click **Request Indexing**.
 6. Repeat "Request Indexing" after any major content change.
