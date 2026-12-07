@@ -10,7 +10,7 @@ Host: Vercel (static hosting — `robots.txt`, `sitemap.xml`, `llms.txt` and `og
 - **`robots.txt` added** — allows Google, Bing and AI/answer-engine crawlers, and declares the sitemap.
 - **`sitemap.xml` added** with the homepage and share image.
 - **`llms.txt` added** — a plain-language, machine-readable summary for AI search and answer engines (GEO).
-- **Structured data expanded** — `AccountingService`, `WebSite`, `WebPage`, `ImageObject` and `FAQPage`, with address, geo coordinates, contact point, service catalog and practice-division descriptions.
+- **Structured data expanded** — `AccountingService`, `WebSite`, `WebPage`, `ImageObject` and `FAQPage`, with address, geo coordinates, contact point, service catalog and service-area descriptions.
 - **Local SEO signals strengthened** — `geo.position`, `ICBM`, `geo.region`, `geo.placename`, service-area text, and Hyderabad/Telangana keywords in the title and description.
 - **`noindex` verified absent** — the live page uses `index, follow`.
 - **Performance hints added** — preconnect/dns-prefetch for the Tailwind, Font Awesome and Google Fonts CDNs.
@@ -73,9 +73,9 @@ This matters more than on-page tweaks for searches like "accountant in Hyderabad
 - Create/claim a Business Profile at https://business.google.com.
 - Category: **Accountant** / **Tax consultant** / **Bookkeeping service** (choose the closest primary category).
 - Use the exact same name, phone and website everywhere: **Mahesh Consultancy Services**, **+91 9133095062**, **https://maheshconsultancy.appkits.in/**.
-- Add the full street address if the practice has a client-facing office. Local rankings rely on a real, verifiable address.
+- Add the full street address if there is a client-facing office. Local rankings rely on a real, verifiable address.
 - Add service areas: Hyderabad, Secunderabad, Cyberabad, Telangana.
-- Upload the logo, the `og-image.png` visual, office photos and team photos.
+- Upload the logo, the `og-image.png` visual, and any genuine office or workspace photos.
 - Add services with descriptions and prices/ranges if appropriate.
 - Ask happy clients for Google reviews (reviews are a major local ranking factor).
 - Post updates at least monthly (deadlines, Budget changes, GST reminders).
@@ -111,7 +111,7 @@ Keep the single-page app as the hub and link to these pages.
 
 - The site loads Tailwind from `cdn.tailwindcss.com`, which is not intended for production and adds render-blocking JavaScript. For best Core Web Vitals, compile Tailwind to a static CSS file and remove the CDN script.
 - Self-host the Google Fonts (Inter, Plus Jakarta Sans) to remove third-party requests.
-- Add real images (office, practitioner, team) with descriptive `alt` text and explicit width/height.
+- Add real images (workspace, practitioner) with descriptive `alt` text and explicit width/height.
 - Re-run https://pagespeed.web.dev/ after deploying.
 
 ## Step 7 — Custom domain (strongly recommended long-term)

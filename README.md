@@ -1,6 +1,6 @@
 # LedgerDesk
 
-Website of Mahesh Consultancy Services — a Hyderabad-based tax, GST, accounting, payroll and corporate secretarial practice led by Y. Uma Mahesh (Certified Accountant).
+Website of Mahesh Consultancy Services — the professional desk of Y. Uma Mahesh (Certified Accountant), providing tax, GST, accounting, payroll and corporate secretarial services from Hyderabad.
 
 - **Live site:** https://maheshconsultancy.appkits.in/
 - **Main file:** `index.html` (single-page app)
