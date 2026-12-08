@@ -581,7 +581,7 @@
                         <div class="mega-menu opacity-0 invisible translate-y-2 transition-all duration-200 absolute -left-24 top-full w-72 bg-white rounded-2xl shadow-2xl border border-slate-200 p-4 z-50 space-y-1">
                             <a href="#knowledge-bank" onclick="switchCalculatorTab('itr')" class="block px-3 py-2 rounded-xl hover:bg-pink-50/70 text-xs font-bold text-navy-900">6 Financial &amp; Tax Calculators</a>
                             <a href="#reference-directory" onclick="switchRefTab('tds-rates')" class="block px-3 py-2 rounded-xl hover:bg-pink-50/70 text-xs font-bold text-navy-900">Statutory Rate Utilities &amp; CII</a>
-                            <a href="#acts-bulletins-hub" onclick="switchDirectoryCategory('all')" class="block px-3 py-2 rounded-xl hover:bg-pink-50/70 text-xs font-bold text-navy-900">Acts, Rules, Forms &amp; Bulletins</a>
+                            <a href="#statutory-repository" onclick="switchDirectoryCategory('all')" class="block px-3 py-2 rounded-xl hover:bg-pink-50/70 text-xs font-bold text-navy-900">Statutory Repository</a>
                         </div>
                     </div>
 
@@ -615,6 +615,7 @@
             <a href="#calendar" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">12-Month Compliance Calendar</a>
             <a href="#dashboard" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-extrabold text-indigo-700 bg-indigo-50">Compliance Dashboard</a>
             <a href="#faq" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">FAQs</a>
+            <a href="#statutory-repository" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Statutory Repository</a>
             <a href="#query" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Submit Query</a>
             <a href="#contact" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Contact</a>
         </div>
@@ -1197,76 +1198,6 @@
                 </div>
             </div>
 
-            <!-- Part C: Categorized Acts, Rules, Forms & Bulletins -->
-            <div id="acts-bulletins-hub" class="pt-4 border-t border-slate-200">
-                <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-4">
-                    <div>
-                        <span class="text-xs font-bold text-pink-700 uppercase tracking-widest">Statutory Repository</span>
-                        <h3 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">Acts, Rules, Statutory Forms &amp; Regulatory Bulletins</h3>
-                    </div>
-                    <div class="bg-slate-100 p-1.5 rounded-xl border border-slate-200 flex flex-wrap gap-1.5">
-                        <button type="button" onclick="switchDirectoryCategory('all')" id="dirTab-all" class="dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold bg-navy-900 text-gold-400">All</button>
-                        <button type="button" onclick="switchDirectoryCategory('acts')" id="dirTab-acts" class="dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:bg-white">Acts</button>
-                        <button type="button" onclick="switchDirectoryCategory('rules')" id="dirTab-rules" class="dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:bg-white">Rules</button>
-                        <button type="button" onclick="switchDirectoryCategory('forms')" id="dirTab-forms" class="dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:bg-white">Forms</button>
-                        <button type="button" onclick="switchDirectoryCategory('bulletins')" id="dirTab-bulletins" class="dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:bg-white">Bulletins</button>
-                    </div>
-                </div>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-                    <div data-dir-card="acts" class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between space-y-4">
-                        <div class="space-y-2">
-                            <span class="inline-block text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-md bg-amber-100 text-amber-800">Central &amp; State Acts</span>
-                            <h4 class="text-base font-extrabold text-navy-900">Statutory Acts Directory</h4>
-                            <ul class="text-xs text-slate-600 space-y-1.5">
-                                <li>&bull; Income-tax Act, 1961 &amp; Finance Acts</li>
-                                <li>&bull; CGST, IGST &amp; Telangana SGST Act</li>
-                                <li>&bull; Companies Act, 2013 &amp; LLP Act, 2008</li>
-                                <li>&bull; EPF Act, ESIC Act, FEMA, RERA &amp; IBC</li>
-                            </ul>
-                        </div>
-                        <button type="button" onclick="openResourceViewerModal('acts')" class="w-full bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-300 font-bold text-xs py-2.5 rounded-xl transition">Inspect Acts Index &rarr;</button>
-                    </div>
-                    <div data-dir-card="rules" class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between space-y-4">
-                        <div class="space-y-2">
-                            <span class="inline-block text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-md bg-indigo-100 text-indigo-800">Procedural Rules</span>
-                            <h4 class="text-base font-extrabold text-navy-900">Statutory Rules Directory</h4>
-                            <ul class="text-xs text-slate-600 space-y-1.5">
-                                <li>&bull; Income-tax Rules, 1962</li>
-                                <li>&bull; CGST Rules, 2017 (ITC &amp; E-Way Bill)</li>
-                                <li>&bull; Companies (Accounts &amp; Audit) Rules</li>
-                                <li>&bull; Telangana Shops &amp; PT Rules</li>
-                            </ul>
-                        </div>
-                        <button type="button" onclick="openResourceViewerModal('rules')" class="w-full bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-300 font-bold text-xs py-2.5 rounded-xl transition">Inspect Rules Index &rarr;</button>
-                    </div>
-                    <div data-dir-card="forms" class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between space-y-4">
-                        <div class="space-y-2">
-                            <span class="inline-block text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-800">Compliance Forms</span>
-                            <h4 class="text-base font-extrabold text-navy-900">ITR, GST &amp; ROC Forms</h4>
-                            <ul class="text-xs text-slate-600 space-y-1.5">
-                                <li>&bull; ITR 1–7, Form 3CA/3CB-3CD, 15CA/15CB</li>
-                                <li>&bull; Forms 24Q, 26Q, 27Q, 27EQ &amp; 16/16A</li>
-                                <li>&bull; GSTR-1, GSTR-2B, GSTR-3B, GSTR-9/9C</li>
-                                <li>&bull; SPICe+, AOC-4, MGT-7, DIR-3 KYC</li>
-                            </ul>
-                        </div>
-                        <button type="button" onclick="openResourceViewerModal('forms')" class="w-full bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-300 font-bold text-xs py-2.5 rounded-xl transition">Inspect Forms Checklist &rarr;</button>
-                    </div>
-                    <div data-dir-card="bulletins" class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between space-y-4">
-                        <div class="space-y-2">
-                            <span class="inline-block text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-md bg-rose-100 text-rose-800">Regulatory Updates</span>
-                            <h4 class="text-base font-extrabold text-navy-900">Bulletins &amp; Circulars</h4>
-                            <ul class="text-xs text-slate-600 space-y-1.5">
-                                <li>&bull; CBDT Income Tax Notifications</li>
-                                <li>&bull; CBIC GST Council Circulars</li>
-                                <li>&bull; MCA V3 Corporate Advisories</li>
-                                <li>&bull; RBI / FEMA &amp; EPFO Bulletins</li>
-                            </ul>
-                        </div>
-                        <button type="button" onclick="openResourceViewerModal('bulletins')" class="w-full bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-300 font-bold text-xs py-2.5 rounded-xl transition">Inspect Latest Bulletins &rarr;</button>
-                    </div>
-                </div>
-            </div>
         </div>
     </section>
 
@@ -1592,7 +1523,82 @@
         </div>
     </section>
 
-    <!-- 9. CLIENT QUERY FORM (#query) -->
+    <!-- 9. STATUTORY REPOSITORY (#statutory-repository) -->
+    <section id="statutory-repository" class="py-20 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div id="acts-bulletins-hub">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-4">
+                    <div>
+                        <span class="text-xs font-bold text-pink-700 uppercase tracking-widest">Statutory Repository</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">Acts, Rules, Statutory Forms &amp; Regulatory Bulletins</h2>
+                    </div>
+                    <div class="bg-slate-100 p-1.5 rounded-xl border border-slate-200 flex flex-wrap gap-1.5">
+                        <button type="button" onclick="switchDirectoryCategory('all')" id="dirTab-all" class="dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold bg-navy-900 text-gold-400">All</button>
+                        <button type="button" onclick="switchDirectoryCategory('acts')" id="dirTab-acts" class="dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:bg-white">Acts</button>
+                        <button type="button" onclick="switchDirectoryCategory('rules')" id="dirTab-rules" class="dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:bg-white">Rules</button>
+                        <button type="button" onclick="switchDirectoryCategory('forms')" id="dirTab-forms" class="dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:bg-white">Forms</button>
+                        <button type="button" onclick="switchDirectoryCategory('bulletins')" id="dirTab-bulletins" class="dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:bg-white">Bulletins</button>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+                    <div data-dir-card="acts" class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <span class="inline-block text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-md bg-amber-100 text-amber-800">Central &amp; State Acts</span>
+                            <h4 class="text-base font-extrabold text-navy-900">Statutory Acts Directory</h4>
+                            <ul class="text-xs text-slate-600 space-y-1.5">
+                                <li>&bull; Income-tax Act, 1961 &amp; Finance Acts</li>
+                                <li>&bull; CGST, IGST &amp; Telangana SGST Act</li>
+                                <li>&bull; Companies Act, 2013 &amp; LLP Act, 2008</li>
+                                <li>&bull; EPF Act, ESIC Act, FEMA, RERA &amp; IBC</li>
+                            </ul>
+                        </div>
+                        <button type="button" onclick="openResourceViewerModal('acts')" class="w-full bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-300 font-bold text-xs py-2.5 rounded-xl transition">Inspect Acts Index &rarr;</button>
+                    </div>
+                    <div data-dir-card="rules" class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <span class="inline-block text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-md bg-indigo-100 text-indigo-800">Procedural Rules</span>
+                            <h4 class="text-base font-extrabold text-navy-900">Statutory Rules Directory</h4>
+                            <ul class="text-xs text-slate-600 space-y-1.5">
+                                <li>&bull; Income-tax Rules, 1962</li>
+                                <li>&bull; CGST Rules, 2017 (ITC &amp; E-Way Bill)</li>
+                                <li>&bull; Companies (Accounts &amp; Audit) Rules</li>
+                                <li>&bull; Telangana Shops &amp; PT Rules</li>
+                            </ul>
+                        </div>
+                        <button type="button" onclick="openResourceViewerModal('rules')" class="w-full bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-300 font-bold text-xs py-2.5 rounded-xl transition">Inspect Rules Index &rarr;</button>
+                    </div>
+                    <div data-dir-card="forms" class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <span class="inline-block text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-800">Compliance Forms</span>
+                            <h4 class="text-base font-extrabold text-navy-900">ITR, GST &amp; ROC Forms</h4>
+                            <ul class="text-xs text-slate-600 space-y-1.5">
+                                <li>&bull; ITR 1–7, Form 3CA/3CB-3CD, 15CA/15CB</li>
+                                <li>&bull; Forms 24Q, 26Q, 27Q, 27EQ &amp; 16/16A</li>
+                                <li>&bull; GSTR-1, GSTR-2B, GSTR-3B, GSTR-9/9C</li>
+                                <li>&bull; SPICe+, AOC-4, MGT-7, DIR-3 KYC</li>
+                            </ul>
+                        </div>
+                        <button type="button" onclick="openResourceViewerModal('forms')" class="w-full bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-300 font-bold text-xs py-2.5 rounded-xl transition">Inspect Forms Checklist &rarr;</button>
+                    </div>
+                    <div data-dir-card="bulletins" class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between space-y-4">
+                        <div class="space-y-2">
+                            <span class="inline-block text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-md bg-rose-100 text-rose-800">Regulatory Updates</span>
+                            <h4 class="text-base font-extrabold text-navy-900">Bulletins &amp; Circulars</h4>
+                            <ul class="text-xs text-slate-600 space-y-1.5">
+                                <li>&bull; CBDT Income Tax Notifications</li>
+                                <li>&bull; CBIC GST Council Circulars</li>
+                                <li>&bull; MCA V3 Corporate Advisories</li>
+                                <li>&bull; RBI / FEMA &amp; EPFO Bulletins</li>
+                            </ul>
+                        </div>
+                        <button type="button" onclick="openResourceViewerModal('bulletins')" class="w-full bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-300 font-bold text-xs py-2.5 rounded-xl transition">Inspect Latest Bulletins &rarr;</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. CLIENT QUERY FORM (#query) -->
     <section id="query" class="py-20 bg-white border-b border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mx-auto">
@@ -1668,7 +1674,7 @@
 
     </main>
 
-    <!-- 10. GET IN TOUCH & FOOTER WITH MANDATORY NON-ENGAGEMENT DISCLAIMER (#contact) -->
+    <!-- 11. GET IN TOUCH & FOOTER WITH MANDATORY NON-ENGAGEMENT DISCLAIMER (#contact) -->
     <footer id="contact" class="theme-soft soft-foot text-xs py-14 border-t mt-auto">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
             <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
