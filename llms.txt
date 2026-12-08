@@ -3,7 +3,7 @@
 > Mahesh Consultancy Services is the professional desk of Y. Uma Mahesh, a Certified Accountant based in Hyderabad, Telangana. He provides accounting, taxation and corporate secretarial services to businesses and individuals across India through six service areas: Direct Tax, Indirect Tax (GST), Advisory, Secretarial, Bookkeeping, and Other Services (EPF, ESIC, payroll and registrations).
 
 Canonical website: https://maheshconsultancy.appkits.in/
-Last updated: 2026-12-07
+Last updated: 2026-12-08
 Location served: Hyderabad, Telangana, India (Pan-India advisory)
 Phone / WhatsApp: +91 9133095062
 Email: maheshconsvcs@gmail.com
@@ -26,14 +26,15 @@ Practitioner: Y. Uma Mahesh, Certified Accountant
 - HRA calculator: Section 10(13A) exemption for metro and non-metro cities.
 - Net Worth calculator: net profit, margin, and net worth from revenue, expenses, assets and liabilities.
 - EMI calculator: monthly EMI, total interest and total repayment.
-- Statutory reference tables: TDS and tax rates, depreciation rates, ROC/LLP fees.
+- Statutory reference tables: TDS and tax rates, depreciation rates, ROC/LLP fees, each with a link to the official source.
+- Statutory repository grouped into six client-facing areas: Income Tax Act, GST, Corporate Law, RBI & FEMA Regulations, Basic Labour Law for Companies, and Other Topics. Clients choose an Act, then select a topic; each topic opens the official Government of India or regulator website (Income Tax Department, CBIC/GST Portal, MCA, EPFO, ESIC, RBI, IBBI, DGFT and Telangana RERA). A keyword filter is available inside each Act, with a Google search fallback for unlisted topics.
 - 12-month statutory compliance calendar with GST, income tax/TDS, payroll (PF and ESIC) and ROC deadlines.
 
 ## Contact and next steps
 
 - Call or WhatsApp: +91 9133095062
 - Email: maheshconsvcs@gmail.com
-- Website sections: #services, #knowledge-bank, #calendar, #dashboard, #faq, #query, #contact
+- Website sections: #services, #knowledge-bank, #calendar, #dashboard, #faq, #statutory-repository, #query, #contact
 
 ## Disclaimer
 

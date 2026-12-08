@@ -242,7 +242,7 @@
       "primaryImageOfPage": {
         "@id": "https://maheshconsultancy.appkits.in/#primaryimage"
       },
-      "dateModified": "2026-12-07",
+      "dateModified": "2026-12-08",
       "inLanguage": "en-IN"
     },
     {
@@ -350,6 +350,14 @@
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. A company must hold its financial statements and file annual ROC forms (typically AOC-4 for financial statements and MGT-7 or MGT-7A for the annual return) every year, along with its income tax return and director KYC where applicable. Filing is required even in a year of nil or low activity, and late filing attracts additional fees."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I find the official Acts, Rules, forms and circulars?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use the Statutory Repository on this page. Choose the Act that applies: Income Tax Act, GST, Corporate Law, RBI and FEMA Regulations, Basic Labour Law for Companies, or Other Topics. Then select the topic you need. Each entry opens the official Government of India or regulator website, including the Income Tax Department, CBIC and GST Portal, MCA, EPFO, ESIC, RBI, IBBI, DGFT and Telangana RERA. Always verify the current text, forms and amendments on the official source before filing or advising."
           }
         },
         {
@@ -581,7 +589,7 @@
                         <div class="mega-menu opacity-0 invisible translate-y-2 transition-all duration-200 absolute -left-24 top-full w-72 bg-white rounded-2xl shadow-2xl border border-slate-200 p-4 z-50 space-y-1">
                             <a href="#knowledge-bank" onclick="switchCalculatorTab('itr')" class="block px-3 py-2 rounded-xl hover:bg-pink-50/70 text-xs font-bold text-navy-900">6 Financial &amp; Tax Calculators</a>
                             <a href="#reference-directory" onclick="switchRefTab('tds-rates')" class="block px-3 py-2 rounded-xl hover:bg-pink-50/70 text-xs font-bold text-navy-900">Statutory Rate Utilities &amp; CII</a>
-                            <a href="#acts-bulletins-hub" onclick="switchDirectoryCategory('all')" class="block px-3 py-2 rounded-xl hover:bg-pink-50/70 text-xs font-bold text-navy-900">Acts, Rules, Forms &amp; Bulletins</a>
+                            <a href="#statutory-repository" onclick="closeStatutoryAct()" class="block px-3 py-2 rounded-xl hover:bg-pink-50/70 text-xs font-bold text-navy-900">Statutory Repository</a>
                         </div>
                     </div>
 
@@ -615,6 +623,7 @@
             <a href="#calendar" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">12-Month Compliance Calendar</a>
             <a href="#dashboard" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-extrabold text-indigo-700 bg-indigo-50">Compliance Dashboard</a>
             <a href="#faq" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">FAQs</a>
+            <a href="#statutory-repository" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Statutory Repository</a>
             <a href="#query" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Submit Query</a>
             <a href="#contact" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Contact</a>
         </div>
@@ -1161,6 +1170,7 @@
                             <tr><td class="py-2.5 px-3 font-extrabold text-navy-900">Sec 194Q</td><td class="py-2.5 px-3">Purchase of Goods (Buyer Turnover &gt; &#8377;10 Cr)</td><td class="py-2.5 px-3">&#8377;50,00,000 p.a.</td><td class="py-2.5 px-3 font-bold text-indigo-700">0.1%</td></tr>
                         </tbody>
                     </table>
+                    <p class="text-[10px] text-slate-500 mt-3">Indicative summary only. Verify current thresholds and rates with the <a href="https://www.incometax.gov.in/iec/foportal/" target="_blank" rel="noopener noreferrer" class="font-semibold text-pink-700 underline decoration-pink-200 hover:decoration-pink-600">Income Tax Department</a> and <a href="https://www.cbic.gov.in/" target="_blank" rel="noopener noreferrer" class="font-semibold text-pink-700 underline decoration-pink-200 hover:decoration-pink-600">CBIC</a> before deducting or depositing tax.</p>
                 </div>
 
                 <div id="refPanel-depreciation" class="ref-panel hidden bg-slate-50 rounded-2xl p-6 border border-slate-200 overflow-x-auto">
@@ -1178,6 +1188,7 @@
                             <tr><td class="py-2.5 px-3 font-semibold">Computers &amp; Computer Software</td><td class="py-2.5 px-3 font-extrabold text-navy-900">40%</td><td class="py-2.5 px-3">20%</td></tr>
                         </tbody>
                     </table>
+                    <p class="text-[10px] text-slate-500 mt-3">Indicative summary only. Confirm the applicable block and rate in the <a href="https://www.incometax.gov.in/iec/foportal/" target="_blank" rel="noopener noreferrer" class="font-semibold text-pink-700 underline decoration-pink-200 hover:decoration-pink-600">Income Tax Department</a> rules before claiming depreciation.</p>
                 </div>
 
                 <div id="refPanel-roc-fees" class="ref-panel hidden bg-slate-50 rounded-2xl p-6 border border-slate-200 overflow-x-auto">
@@ -1194,79 +1205,12 @@
                             <tr><td class="py-2.5 px-3 font-semibold">LLP Contribution up to &#8377;1L / &#8377;1L–&#8377;5L</td><td class="py-2.5 px-3 font-extrabold text-navy-900">&#8377;50 / &#8377;100</td><td class="py-2.5 px-3 text-rose-700 font-semibold">&#8377;100 per day</td></tr>
                         </tbody>
                     </table>
+                    <p class="text-[10px] text-slate-500 mt-3">Indicative summary only. Check the current fee schedule in the <a href="https://www.mca.gov.in/" target="_blank" rel="noopener noreferrer" class="font-semibold text-pink-700 underline decoration-pink-200 hover:decoration-pink-600">Ministry of Corporate Affairs</a> before filing.</p>
                 </div>
             </div>
 
-            <!-- Part C: Categorized Acts, Rules, Forms & Bulletins -->
-            <div id="acts-bulletins-hub" class="pt-4 border-t border-slate-200">
-                <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-4">
-                    <div>
-                        <span class="text-xs font-bold text-pink-700 uppercase tracking-widest">Statutory Repository</span>
-                        <h3 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">Acts, Rules, Statutory Forms &amp; Regulatory Bulletins</h3>
-                    </div>
-                    <div class="bg-slate-100 p-1.5 rounded-xl border border-slate-200 flex flex-wrap gap-1.5">
-                        <button type="button" onclick="switchDirectoryCategory('all')" id="dirTab-all" class="dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold bg-navy-900 text-gold-400">All</button>
-                        <button type="button" onclick="switchDirectoryCategory('acts')" id="dirTab-acts" class="dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:bg-white">Acts</button>
-                        <button type="button" onclick="switchDirectoryCategory('rules')" id="dirTab-rules" class="dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:bg-white">Rules</button>
-                        <button type="button" onclick="switchDirectoryCategory('forms')" id="dirTab-forms" class="dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:bg-white">Forms</button>
-                        <button type="button" onclick="switchDirectoryCategory('bulletins')" id="dirTab-bulletins" class="dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:bg-white">Bulletins</button>
-                    </div>
-                </div>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-                    <div data-dir-card="acts" class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between space-y-4">
-                        <div class="space-y-2">
-                            <span class="inline-block text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-md bg-amber-100 text-amber-800">Central &amp; State Acts</span>
-                            <h4 class="text-base font-extrabold text-navy-900">Statutory Acts Directory</h4>
-                            <ul class="text-xs text-slate-600 space-y-1.5">
-                                <li>&bull; Income-tax Act, 1961 &amp; Finance Acts</li>
-                                <li>&bull; CGST, IGST &amp; Telangana SGST Act</li>
-                                <li>&bull; Companies Act, 2013 &amp; LLP Act, 2008</li>
-                                <li>&bull; EPF Act, ESIC Act, FEMA, RERA &amp; IBC</li>
-                            </ul>
-                        </div>
-                        <button type="button" onclick="openResourceViewerModal('acts')" class="w-full bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-300 font-bold text-xs py-2.5 rounded-xl transition">Inspect Acts Index &rarr;</button>
-                    </div>
-                    <div data-dir-card="rules" class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between space-y-4">
-                        <div class="space-y-2">
-                            <span class="inline-block text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-md bg-indigo-100 text-indigo-800">Procedural Rules</span>
-                            <h4 class="text-base font-extrabold text-navy-900">Statutory Rules Directory</h4>
-                            <ul class="text-xs text-slate-600 space-y-1.5">
-                                <li>&bull; Income-tax Rules, 1962</li>
-                                <li>&bull; CGST Rules, 2017 (ITC &amp; E-Way Bill)</li>
-                                <li>&bull; Companies (Accounts &amp; Audit) Rules</li>
-                                <li>&bull; Telangana Shops &amp; PT Rules</li>
-                            </ul>
-                        </div>
-                        <button type="button" onclick="openResourceViewerModal('rules')" class="w-full bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-300 font-bold text-xs py-2.5 rounded-xl transition">Inspect Rules Index &rarr;</button>
-                    </div>
-                    <div data-dir-card="forms" class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between space-y-4">
-                        <div class="space-y-2">
-                            <span class="inline-block text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-800">Compliance Forms</span>
-                            <h4 class="text-base font-extrabold text-navy-900">ITR, GST &amp; ROC Forms</h4>
-                            <ul class="text-xs text-slate-600 space-y-1.5">
-                                <li>&bull; ITR 1–7, Form 3CA/3CB-3CD, 15CA/15CB</li>
-                                <li>&bull; Forms 24Q, 26Q, 27Q, 27EQ &amp; 16/16A</li>
-                                <li>&bull; GSTR-1, GSTR-2B, GSTR-3B, GSTR-9/9C</li>
-                                <li>&bull; SPICe+, AOC-4, MGT-7, DIR-3 KYC</li>
-                            </ul>
-                        </div>
-                        <button type="button" onclick="openResourceViewerModal('forms')" class="w-full bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-300 font-bold text-xs py-2.5 rounded-xl transition">Inspect Forms Checklist &rarr;</button>
-                    </div>
-                    <div data-dir-card="bulletins" class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between space-y-4">
-                        <div class="space-y-2">
-                            <span class="inline-block text-[10px] font-extrabold uppercase px-2.5 py-1 rounded-md bg-rose-100 text-rose-800">Regulatory Updates</span>
-                            <h4 class="text-base font-extrabold text-navy-900">Bulletins &amp; Circulars</h4>
-                            <ul class="text-xs text-slate-600 space-y-1.5">
-                                <li>&bull; CBDT Income Tax Notifications</li>
-                                <li>&bull; CBIC GST Council Circulars</li>
-                                <li>&bull; MCA V3 Corporate Advisories</li>
-                                <li>&bull; RBI / FEMA &amp; EPFO Bulletins</li>
-                            </ul>
-                        </div>
-                        <button type="button" onclick="openResourceViewerModal('bulletins')" class="w-full bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-300 font-bold text-xs py-2.5 rounded-xl transition">Inspect Latest Bulletins &rarr;</button>
-                    </div>
-                </div>
-            </div>
+
+
         </div>
     </section>
 
@@ -1578,6 +1522,15 @@
                     </details>
                     <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
                         <summary class="flex items-center justify-between gap-4 px-5 py-4">
+                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">Where can I find the official Acts, Rules, forms and circulars?</h3>
+                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
+                        </summary>
+                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
+                            <p>Use the <a href="#statutory-repository" class="font-semibold text-pink-700 underline decoration-pink-200 hover:decoration-pink-600">Statutory Repository</a> on this page. Choose the Act that applies: Income Tax Act, GST, Corporate Law, RBI and FEMA Regulations, Basic Labour Law for Companies, or Other Topics. Then select the topic you need. Each entry opens the official Government of India or regulator website, including the Income Tax Department, CBIC and GST Portal, MCA, EPFO, ESIC, RBI, IBBI, DGFT and Telangana RERA. Always verify the current text, forms and amendments on the official source before filing or advising.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
+                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
                             <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">How can Mahesh Consultancy Services help me, and how do I get started?</h3>
                             <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
                         </summary>
@@ -1592,7 +1545,407 @@
         </div>
     </section>
 
-    <!-- 9. CLIENT QUERY FORM (#query) -->
+    <!-- 9. STATUTORY REPOSITORY (#statutory-repository) -->
+    <section id="statutory-repository" class="py-20 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div id="acts-bulletins-hub">
+                <div class="text-center max-w-2xl mx-auto mb-9">
+                    <span class="text-xs font-bold text-pink-700 uppercase tracking-widest">Statutory Repository</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900 mt-1">Choose an Act, then select your topic</h2>
+                    <p class="text-slate-600 text-sm mt-2">
+                        Select the law that applies to you. You will then see the topics, forms and circulars under that Act, each opening the official Government of India or regulator source.
+                    </p>
+                </div>
+
+                <div id="statutoryActGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+                    <button type="button" data-stat-act="income-tax" data-act-kicker="Direct Tax" data-act-title="Income Tax Act" data-act-intro="The Act, Rules, return and audit forms, TDS/TCS, foreign remittance forms and CBDT circulars." onclick="openStatutoryAct('income-tax')" class="group text-left bg-white rounded-2xl p-5 border border-slate-200 hover:border-pink-300 hover:shadow-lg transition flex flex-col gap-4">
+                        <div class="flex items-center justify-between gap-3">
+                            <span class="w-11 h-11 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-lg"><i class="fa-solid fa-file-invoice-dollar"></i></span>
+                            <span class="text-[10px] font-extrabold uppercase tracking-widest text-slate-400">10 topics</span>
+                        </div>
+                        <div>
+                            <h3 class="text-base font-extrabold text-navy-900">Income Tax Act</h3>
+                            <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">The Act, Rules, return and audit forms, TDS/TCS, foreign remittance forms and CBDT circulars.</p>
+                        </div>
+                        <span class="mt-auto text-xs font-bold text-pink-700 inline-flex items-center gap-1.5">Select a topic <i class="fa-solid fa-arrow-right text-[10px] transition-transform group-hover:translate-x-0.5"></i></span>
+                    </button>
+                    <button type="button" data-stat-act="gst" data-act-kicker="Indirect Tax" data-act-title="GST" data-act-intro="CGST, IGST and Telangana SGST law, Rules, registration and returns, and CBIC circulars." onclick="openStatutoryAct('gst')" class="group text-left bg-white rounded-2xl p-5 border border-slate-200 hover:border-pink-300 hover:shadow-lg transition flex flex-col gap-4">
+                        <div class="flex items-center justify-between gap-3">
+                            <span class="w-11 h-11 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-lg"><i class="fa-solid fa-receipt"></i></span>
+                            <span class="text-[10px] font-extrabold uppercase tracking-widest text-slate-400">6 topics</span>
+                        </div>
+                        <div>
+                            <h3 class="text-base font-extrabold text-navy-900">GST</h3>
+                            <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">CGST, IGST and Telangana SGST law, Rules, registration and returns, and CBIC circulars.</p>
+                        </div>
+                        <span class="mt-auto text-xs font-bold text-pink-700 inline-flex items-center gap-1.5">Select a topic <i class="fa-solid fa-arrow-right text-[10px] transition-transform group-hover:translate-x-0.5"></i></span>
+                    </button>
+                    <button type="button" data-stat-act="corporate" data-act-kicker="Companies &amp; LLP" data-act-title="Corporate Law" data-act-intro="Companies Act, LLP Act, accounting rules, MCA e-forms and updates, and IBC." onclick="openStatutoryAct('corporate')" class="group text-left bg-white rounded-2xl p-5 border border-slate-200 hover:border-pink-300 hover:shadow-lg transition flex flex-col gap-4">
+                        <div class="flex items-center justify-between gap-3">
+                            <span class="w-11 h-11 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center text-lg"><i class="fa-solid fa-building-columns"></i></span>
+                            <span class="text-[10px] font-extrabold uppercase tracking-widest text-slate-400">6 topics</span>
+                        </div>
+                        <div>
+                            <h3 class="text-base font-extrabold text-navy-900">Corporate Law</h3>
+                            <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">Companies Act, LLP Act, accounting rules, MCA e-forms and updates, and IBC.</p>
+                        </div>
+                        <span class="mt-auto text-xs font-bold text-pink-700 inline-flex items-center gap-1.5">Select a topic <i class="fa-solid fa-arrow-right text-[10px] transition-transform group-hover:translate-x-0.5"></i></span>
+                    </button>
+                    <button type="button" data-stat-act="fema" data-act-kicker="Foreign Exchange" data-act-title="RBI &amp; FEMA Regulations" data-act-intro="FEMA, RBI Master Directions, the consolidated FDI policy and RBI/FEMA notifications." onclick="openStatutoryAct('fema')" class="group text-left bg-white rounded-2xl p-5 border border-slate-200 hover:border-pink-300 hover:shadow-lg transition flex flex-col gap-4">
+                        <div class="flex items-center justify-between gap-3">
+                            <span class="w-11 h-11 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center text-lg"><i class="fa-solid fa-globe"></i></span>
+                            <span class="text-[10px] font-extrabold uppercase tracking-widest text-slate-400">4 topics</span>
+                        </div>
+                        <div>
+                            <h3 class="text-base font-extrabold text-navy-900">RBI &amp; FEMA Regulations</h3>
+                            <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">FEMA, RBI Master Directions, the consolidated FDI policy and RBI/FEMA notifications.</p>
+                        </div>
+                        <span class="mt-auto text-xs font-bold text-pink-700 inline-flex items-center gap-1.5">Select a topic <i class="fa-solid fa-arrow-right text-[10px] transition-transform group-hover:translate-x-0.5"></i></span>
+                    </button>
+                    <button type="button" data-stat-act="labour" data-act-kicker="Payroll &amp; Labour" data-act-title="Basic Labour Law for Companies" data-act-intro="EPF, ESIC and Telangana Shops &amp; Establishment compliance for companies." onclick="openStatutoryAct('labour')" class="group text-left bg-white rounded-2xl p-5 border border-slate-200 hover:border-pink-300 hover:shadow-lg transition flex flex-col gap-4">
+                        <div class="flex items-center justify-between gap-3">
+                            <span class="w-11 h-11 rounded-xl bg-rose-100 text-rose-700 flex items-center justify-center text-lg"><i class="fa-solid fa-people-group"></i></span>
+                            <span class="text-[10px] font-extrabold uppercase tracking-widest text-slate-400">7 topics</span>
+                        </div>
+                        <div>
+                            <h3 class="text-base font-extrabold text-navy-900">Basic Labour Law for Companies</h3>
+                            <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">EPF, ESIC and Telangana Shops &amp; Establishment compliance for companies.</p>
+                        </div>
+                        <span class="mt-auto text-xs font-bold text-pink-700 inline-flex items-center gap-1.5">Select a topic <i class="fa-solid fa-arrow-right text-[10px] transition-transform group-hover:translate-x-0.5"></i></span>
+                    </button>
+                    <button type="button" data-stat-act="other" data-act-kicker="Other Topics" data-act-title="Other Topics" data-act-intro="RERA, Professional Tax, MSME Udyam, IEC/DGFT and Startup India — other registrations and statutes clients ask about." onclick="openStatutoryAct('other')" class="group text-left bg-white rounded-2xl p-5 border border-slate-200 hover:border-pink-300 hover:shadow-lg transition flex flex-col gap-4">
+                        <div class="flex items-center justify-between gap-3">
+                            <span class="w-11 h-11 rounded-xl bg-teal-100 text-teal-700 flex items-center justify-center text-lg"><i class="fa-solid fa-layer-group"></i></span>
+                            <span class="text-[10px] font-extrabold uppercase tracking-widest text-slate-400">5 topics</span>
+                        </div>
+                        <div>
+                            <h3 class="text-base font-extrabold text-navy-900">Other Topics</h3>
+                            <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">RERA, Professional Tax, MSME Udyam, IEC/DGFT and Startup India — other registrations and statutes clients ask about.</p>
+                        </div>
+                        <span class="mt-auto text-xs font-bold text-pink-700 inline-flex items-center gap-1.5">Select a topic <i class="fa-solid fa-arrow-right text-[10px] transition-transform group-hover:translate-x-0.5"></i></span>
+                    </button>
+                </div>
+
+                <div id="statutoryActDetail" class="hidden">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+                        <button type="button" onclick="closeStatutoryAct()" class="inline-flex items-center gap-2 text-xs font-bold text-navy-900 bg-white border border-slate-300 hover:border-pink-300 px-3.5 py-2 rounded-xl transition self-start">
+                            <i class="fa-solid fa-arrow-left text-[10px]"></i> All Acts
+                        </button>
+                        <span id="statutoryTopicCount" class="text-xs font-semibold text-slate-500"></span>
+                    </div>
+                    <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+                        <div class="p-5 sm:p-6 border-b border-slate-200 bg-slate-50/70">
+                            <span id="statutoryActKicker" class="text-[10px] font-extrabold uppercase tracking-widest text-pink-700"></span>
+                            <h3 id="statutoryActTitle" class="text-xl sm:text-2xl font-extrabold text-navy-900 mt-1"></h3>
+                            <p id="statutoryActIntro" class="text-xs sm:text-sm text-slate-600 mt-1.5"></p>
+                            <div class="relative mt-4 max-w-md">
+                                <label for="statutoryTopicSearch" class="sr-only">Search topics in this Act</label>
+                                <i class="fa-solid fa-magnifying-glass absolute left-3.5 top-1/2 -translate-y-1/2 text-slate-400 text-xs"></i>
+                                <input id="statutoryTopicSearch" type="search" oninput="filterStatutoryTopics()" placeholder="Search topics in this Act..." class="w-full pl-9 pr-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm outline-none focus:ring-2 focus:ring-navy-900">
+                            </div>
+                        </div>
+                        <div class="p-4 sm:p-5">
+                        <div data-stat-panel="income-tax" class="hidden space-y-2">
+                            <a href="https://www.incometax.gov.in/iec/foportal/newdownloads/income-tax-act-2025" target="_blank" rel="noopener noreferrer" data-topic-search="income-tax act, 2025 income tax act 2025 ita 2025 direct tax new act act" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-amber-100 text-amber-800">Act</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">Income-tax Act, 2025</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.indiacode.nic.in/handle/123456789/2435?locale=en" target="_blank" rel="noopener noreferrer" data-topic-search="income-tax act, 1961 income tax act 1961 ita 1961 direct tax old act act" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-amber-100 text-amber-800">Act</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">Income-tax Act, 1961</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.incometaxindia.gov.in/income-tax-rule-2026" target="_blank" rel="noopener noreferrer" data-topic-search="income-tax rules, 2026 income tax rules 2026 procedure rule" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-indigo-100 text-indigo-800">Rule</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">Income-tax Rules, 2026</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.incometaxindia.gov.in/income-tax-rules" target="_blank" rel="noopener noreferrer" data-topic-search="income-tax rules, 1962 income tax rules 1962 procedure rule" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-indigo-100 text-indigo-800">Rule</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">Income-tax Rules, 1962</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.incometax.gov.in/iec/foportal/downloads/income-tax-returns" target="_blank" rel="noopener noreferrer" data-topic-search="itr-1 to itr-7 itr return filing income tax form form" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Form</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">ITR-1 to ITR-7</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.incometax.gov.in/iec/foportal/downloads/income-tax-forms" target="_blank" rel="noopener noreferrer" data-topic-search="tax audit: form 3ca / 3cb-3cd tax audit 3ca 3cb 3cd form form" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Form</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">Tax audit: Form 3CA / 3CB-3CD</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.incometax.gov.in/iec/foportal/newformpage/forms" target="_blank" rel="noopener noreferrer" data-topic-search="form 15ca / 15cb 15ca 15cb foreign remittance form form" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Form</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">Form 15CA / 15CB</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.incometax.gov.in/iec/foportal/newformpage/forms" target="_blank" rel="noopener noreferrer" data-topic-search="tds / tcs returns tds tcs 24q 26q 27q 27eq 138 140 form form" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Form</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">TDS / TCS returns</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.incometax.gov.in/iec/foportal/newformpage/forms" target="_blank" rel="noopener noreferrer" data-topic-search="form 16 / 16a form 16 16a tds certificate form" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Form</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">Form 16 / 16A</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.incometax.gov.in/iec/foportal/latest-news" target="_blank" rel="noopener noreferrer" data-topic-search="cbdt notifications &amp; circulars cbdt income tax notification circular update update" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-rose-100 text-rose-800">Update</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">CBDT notifications &amp; circulars</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                        <div data-stat-panel="gst" class="hidden space-y-2">
+                            <a href="https://www.cbic.gov.in/entities/cgst-act" target="_blank" rel="noopener noreferrer" data-topic-search="cgst act, 2017 gst cgst indirect tax act act" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-amber-100 text-amber-800">Act</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">CGST Act, 2017</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.cbic.gov.in/entities/igst-act" target="_blank" rel="noopener noreferrer" data-topic-search="igst act, 2017 gst igst import export indirect tax act act" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-amber-100 text-amber-800">Act</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">IGST Act, 2017</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://tgct.gov.in/" target="_blank" rel="noopener noreferrer" data-topic-search="telangana sgst act, 2017 gst sgst telangana state tax act act" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-amber-100 text-amber-800">Act</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">Telangana SGST Act, 2017</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.cbic.gov.in/entities/cgst-rules" target="_blank" rel="noopener noreferrer" data-topic-search="cgst rules, 2017 gst rules e-way bill itc returns rule" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-indigo-100 text-indigo-800">Rule</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">CGST Rules, 2017</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.gst.gov.in/download/returns" target="_blank" rel="noopener noreferrer" data-topic-search="gst registration &amp; returns gst reg-01 gstr-1 gstr-3b gstr-9 return form form" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Form</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">GST registration &amp; returns</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.cbic.gov.in/" target="_blank" rel="noopener noreferrer" data-topic-search="cbic gst circulars cbic gst circular notification update update" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-rose-100 text-rose-800">Update</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">CBIC GST circulars</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                        <div data-stat-panel="corporate" class="hidden space-y-2">
+                            <a href="https://www.mca.gov.in/" target="_blank" rel="noopener noreferrer" data-topic-search="companies act, 2013 company companies roc mca act act" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-amber-100 text-amber-800">Act</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">Companies Act, 2013</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.mca.gov.in/" target="_blank" rel="noopener noreferrer" data-topic-search="llp act, 2008 llp partnership mca act act" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-amber-100 text-amber-800">Act</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">LLP Act, 2008</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://ibbi.gov.in/" target="_blank" rel="noopener noreferrer" data-topic-search="ibc, 2016 ibc insolvency bankruptcy ibbi act act" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-amber-100 text-amber-800">Act</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">IBC, 2016</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.mca.gov.in/" target="_blank" rel="noopener noreferrer" data-topic-search="companies (accounts) rules, 2014 company accounts rules caro audit mca rule" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-indigo-100 text-indigo-800">Rule</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">Companies (Accounts) Rules, 2014</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.mca.gov.in/" target="_blank" rel="noopener noreferrer" data-topic-search="mca e-forms mca spice aoc-4 mgt-7 dir-3 llp form roc form" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Form</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">MCA e-forms</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.mca.gov.in/" target="_blank" rel="noopener noreferrer" data-topic-search="mca latest updates mca company update notice circular update" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-rose-100 text-rose-800">Update</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">MCA latest updates</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                        <div data-stat-panel="fema" class="hidden space-y-2">
+                            <a href="https://www.rbi.org.in/Scripts/Fema.aspx" target="_blank" rel="noopener noreferrer" data-topic-search="fema, 1999 fema foreign exchange rbi remittance act act" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-amber-100 text-amber-800">Act</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">FEMA, 1999</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx" target="_blank" rel="noopener noreferrer" data-topic-search="rbi master directions rbi master directions banking fema rule rule" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-indigo-100 text-indigo-800">Rule</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">RBI Master Directions</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://dpiit.gov.in/policies-rules-and-acts/foreign-direct-investment-policy" target="_blank" rel="noopener noreferrer" data-topic-search="consolidated fdi policy fdi foreign direct investment policy dpiit rule" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-indigo-100 text-indigo-800">Rule</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">Consolidated FDI Policy</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.rbi.org.in/Scripts/NotificationUser.aspx" target="_blank" rel="noopener noreferrer" data-topic-search="rbi / fema notifications rbi fema notification circular update update" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-rose-100 text-rose-800">Update</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">RBI / FEMA notifications</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                        <div data-stat-panel="labour" class="hidden space-y-2">
+                            <a href="https://www.epfindia.gov.in/" target="_blank" rel="noopener noreferrer" data-topic-search="epf &amp; mp act, 1952 epf pf provident fund payroll act act" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-amber-100 text-amber-800">Act</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">EPF &amp; MP Act, 1952</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.esic.gov.in/" target="_blank" rel="noopener noreferrer" data-topic-search="esi act, 1948 esic esi payroll insurance act act" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-amber-100 text-amber-800">Act</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">ESI Act, 1948</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://labour.telangana.gov.in/" target="_blank" rel="noopener noreferrer" data-topic-search="telangana shops &amp; establishment rules shops establishment labour telangana rules rule" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-indigo-100 text-indigo-800">Rule</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">Telangana Shops &amp; Establishment Rules</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://pmvbry.epfindia.gov.in/downloads/" target="_blank" rel="noopener noreferrer" data-topic-search="epfo forms &amp; downloads epf pf ecr claim transfer form form" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Form</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">EPFO forms &amp; downloads</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.esic.gov.in/forms" target="_blank" rel="noopener noreferrer" data-topic-search="esic forms esic esi registration contribution claim form form" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-emerald-100 text-emerald-800">Form</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">ESIC forms</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.epfindia.gov.in/" target="_blank" rel="noopener noreferrer" data-topic-search="epfo circulars epfo epf circular notification update update" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-rose-100 text-rose-800">Update</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">EPFO circulars</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.esic.gov.in/" target="_blank" rel="noopener noreferrer" data-topic-search="esic circulars esic esi circular notification update update" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-rose-100 text-rose-800">Update</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">ESIC circulars</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                        <div data-stat-panel="other" class="hidden space-y-2">
+                            <a href="https://rera.telangana.gov.in/" target="_blank" rel="noopener noreferrer" data-topic-search="rera, 2016 rera real estate property telangana act act" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-amber-100 text-amber-800">Act</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">RERA, 2016</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://tgct.gov.in/" target="_blank" rel="noopener noreferrer" data-topic-search="telangana professional tax rules professional tax pt telangana rules rule" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-indigo-100 text-indigo-800">Rule</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">Telangana Professional Tax Rules</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://udyamregistration.gov.in/" target="_blank" rel="noopener noreferrer" data-topic-search="msme udyam registration msme udyam registration msme portal portal" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-slate-100 text-slate-700">Portal</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">MSME Udyam registration</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.dgft.gov.in/" target="_blank" rel="noopener noreferrer" data-topic-search="iec / dgft iec import export code dgft portal portal" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-slate-100 text-slate-700">Portal</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">IEC / DGFT</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                            <a href="https://www.startupindia.gov.in/" target="_blank" rel="noopener noreferrer" data-topic-search="startup india startup india registration scheme portal portal" class="group flex items-center justify-between gap-3 px-3.5 sm:px-4 py-3 rounded-xl border border-slate-200 bg-white hover:bg-pink-50/40 hover:border-pink-300 transition">
+                                <span class="flex items-center gap-3 min-w-0">
+                                    <span class="shrink-0 text-[9px] font-extrabold uppercase tracking-widest px-2 py-0.5 rounded bg-slate-100 text-slate-700">Portal</span>
+                                    <span class="text-xs sm:text-sm font-bold text-navy-900 leading-snug">Startup India</span>
+                                </span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-slate-300 group-hover:text-pink-600 text-[11px] shrink-0" aria-hidden="true"></i>
+                            </a>
+                        </div>
+                            <div id="statutoryNoTopics" class="hidden text-center py-10">
+                                <i class="fa-solid fa-folder-open text-2xl text-slate-300"></i>
+                                <p class="text-sm font-bold text-slate-700 mt-2">No topic matches</p>
+                                <p class="text-xs text-slate-500 mt-1">Try a shorter keyword, or search Google for the Act, Rule or form.</p>
+                            </div>
+                            <div class="mt-4 pt-4 border-t border-slate-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                                <p class="text-[11px] text-slate-500">Can't find the topic? Search Google for the Act, Rule or form.</p>
+                                <button type="button" onclick="searchStatutoryOnGoogle()" class="inline-flex items-center justify-center gap-2 text-[11px] font-bold text-navy-900 bg-slate-100 hover:bg-slate-200 px-3.5 py-2 rounded-xl transition shrink-0">
+                                    <i class="fa-brands fa-google text-pink-600"></i> Search on Google
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="text-[11px] text-slate-500 mt-5 text-center">
+                    Each link opens the official Government of India / regulator website in a new tab. Read the Act, Rule or form there before filing.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. CLIENT QUERY FORM (#query) -->
     <section id="query" class="py-20 bg-white border-b border-slate-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mx-auto">
@@ -1668,7 +2021,7 @@
 
     </main>
 
-    <!-- 10. GET IN TOUCH & FOOTER WITH MANDATORY NON-ENGAGEMENT DISCLAIMER (#contact) -->
+    <!-- 11. GET IN TOUCH & FOOTER WITH MANDATORY NON-ENGAGEMENT DISCLAIMER (#contact) -->
     <footer id="contact" class="theme-soft soft-foot text-xs py-14 border-t mt-auto">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
             <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
@@ -1969,16 +2322,73 @@
             if (activePanel) activePanel.classList.remove('hidden');
         }
 
-        function switchDirectoryCategory(cat) {
-            document.querySelectorAll('.dir-tab-btn').forEach(btn => {
-                btn.className = 'dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:bg-white';
+        function openStatutoryAct(key) {
+            const card = document.querySelector(`[data-stat-act="${key}"]`);
+            const grid = document.getElementById('statutoryActGrid');
+            const detail = document.getElementById('statutoryActDetail');
+            if (!card || !grid || !detail) return;
+
+            grid.classList.add('hidden');
+            detail.classList.remove('hidden');
+            detail.dataset.active = key;
+
+            document.querySelectorAll('[data-stat-panel]').forEach(panel => {
+                panel.classList.toggle('hidden', panel.getAttribute('data-stat-panel') !== key);
             });
-            const activeBtn = document.getElementById(`dirTab-${cat}`);
-            if (activeBtn) activeBtn.className = 'dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold bg-navy-900 text-gold-400';
-            document.querySelectorAll('[data-dir-card]').forEach(card => {
-                if (cat === 'all' || card.getAttribute('data-dir-card') === cat) card.classList.remove('hidden');
-                else card.classList.add('hidden');
+
+            document.getElementById('statutoryActKicker').textContent = card.dataset.actKicker || '';
+            document.getElementById('statutoryActTitle').textContent = card.dataset.actTitle || '';
+            document.getElementById('statutoryActIntro').textContent = card.dataset.actIntro || '';
+            document.getElementById('statutoryTopicSearch').value = '';
+            filterStatutoryTopics();
+
+            const section = document.getElementById('statutory-repository');
+            window.scrollTo({ top: section.getBoundingClientRect().top + window.scrollY - 88, behavior: 'smooth' });
+        }
+
+        function closeStatutoryAct() {
+            const grid = document.getElementById('statutoryActGrid');
+            const detail = document.getElementById('statutoryActDetail');
+            if (!grid || !detail) return;
+
+            detail.classList.add('hidden');
+            grid.classList.remove('hidden');
+            detail.dataset.active = '';
+            document.querySelectorAll('[data-stat-panel]').forEach(panel => panel.classList.add('hidden'));
+            const input = document.getElementById('statutoryTopicSearch');
+            if (input) input.value = '';
+        }
+
+        function filterStatutoryTopics() {
+            const detail = document.getElementById('statutoryActDetail');
+            const panel = detail ? detail.querySelector(`[data-stat-panel="${detail.dataset.active}"]`) : null;
+            if (!panel) return;
+
+            const input = document.getElementById('statutoryTopicSearch');
+            const query = (input ? input.value : '').trim().toLowerCase();
+            const terms = query.split(/\s+/).filter(Boolean);
+            const rows = panel.querySelectorAll('[data-topic-search]');
+            let visible = 0;
+
+            rows.forEach(row => {
+                const match = terms.every(term => (row.dataset.topicSearch || '').includes(term));
+                row.classList.toggle('hidden', !match);
+                if (match) visible += 1;
             });
+
+            const noTopics = document.getElementById('statutoryNoTopics');
+            if (noTopics) noTopics.classList.toggle('hidden', visible > 0);
+            const count = document.getElementById('statutoryTopicCount');
+            if (count) count.textContent = `${visible} of ${rows.length} topics`;
+        }
+
+        function searchStatutoryOnGoogle() {
+            const title = document.getElementById('statutoryActTitle').textContent.trim();
+            const query = (document.getElementById('statutoryTopicSearch').value || '').trim();
+            const search = query
+                ? `${query} ${title} official Act Rules forms Government of India`
+                : `${title} official Act Rules forms Government of India`;
+            window.open(`https://www.google.com/search?q=${encodeURIComponent(search)}`, '_blank', 'noopener,noreferrer');
         }
 
         function calculateTax() {
@@ -2285,42 +2695,6 @@
             window.open(`https://wa.me/919133095062?text=${waMsg}`, '_blank', 'noopener,noreferrer');
         }
 
-        const resourceContent = {
-            acts: [
-                { name: 'Income-tax Act, 1961 & Finance Acts', detail: 'Direct taxation of individuals, HUFs, firms, LLPs, companies, TDS/TCS, and tax audits.' },
-                { name: 'CGST Act, 2017, IGST Act & Telangana SGST Act', detail: 'Levy, Input Tax Credit, GST returns, GST audits, and adjudication.' },
-                { name: 'Companies Act, 2013 & LLP Act, 2008', detail: 'Corporate incorporation, board governance, financial statements, and ROC filings.' },
-                { name: 'EPF Act, ESIC Act, FEMA, RERA & IBC', detail: 'Employee social security, foreign exchange reporting, real estate, and insolvency laws.' }
-            ],
-            rules: [
-                { name: 'Income-tax Rules, 1962', detail: 'Depreciation rates, perquisite valuation, Rule 11UA valuation, and audit report formats.' },
-                { name: 'CGST & Telangana SGST Rules, 2017', detail: 'Tax invoice rules, ITC matching, E-Way Bill limits, and export refund procedures.' },
-                { name: 'Companies (Accounts & Audit) Rules, 2014', detail: 'Schedule III financial statements, CARO reporting, and audit trail rules.' }
-            ],
-            forms: [
-                { name: 'ITR-1 to ITR-7 & Form 3CA/3CB-3CD', detail: 'Annual Income Tax Return forms and Tax Audit reports.' },
-                { name: 'Forms 24Q, 26Q, 27Q, 27EQ & 15CA/15CB', detail: 'Quarterly TDS/TCS statements and foreign remittance certificates.' },
-                { name: 'GST REG-01, GSTR-1, GSTR-3B, GSTR-9 & 9C', detail: 'GST registration, periodic returns, and annual reconciliation statements.' },
-                { name: 'MCA SPICe+, AOC-4, MGT-7, DIR-3 KYC & LLP 8/11', detail: 'Incorporation, financial statements, annual returns, and director KYC.' }
-            ],
-            bulletins: [
-                { name: 'CBDT Direct Tax & TDS Notifications', detail: 'Updates on Section 115BAC regime rules and AIS/TIS reconciliation.' },
-                { name: 'CBIC GST Council Circulars', detail: 'Clarifications on ITC eligibility, GST audit notices, and e-invoicing thresholds.' },
-                { name: 'MCA V3 Portal & Corporate Updates', detail: 'Mandatory dematerialization rules, DIN KYC, and MSME-1 reporting.' }
-            ]
-        };
-
-        function openResourceViewerModal(key) {
-            const items = resourceContent[key] || [];
-            document.getElementById('resModalTitle').textContent = `Statutory ${key.toUpperCase()} Repository`;
-            document.getElementById('resModalBody').innerHTML = items.map(i => `
-                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
-                    <h4 class="text-xs sm:text-sm font-extrabold text-navy-900">${i.name}</h4>
-                    <p class="text-xs text-slate-600 mt-1">${i.detail}</p>
-                </div>
-            `).join('');
-            document.getElementById('resourceViewerModal').classList.remove('hidden');
-        }
         function closeResourceViewerModal() { document.getElementById('resourceViewerModal').classList.add('hidden'); }
 
         function openLegalModal(type) {
@@ -2348,6 +2722,8 @@
                 closeServiceModal();
                 closeCallbackModal();
                 closeResourceViewerModal();
+                const statutoryDetail = document.getElementById('statutoryActDetail');
+                if (statutoryDetail && !statutoryDetail.classList.contains('hidden')) closeStatutoryAct();
             }
         });
     </script>
