@@ -242,7 +242,7 @@
       "primaryImageOfPage": {
         "@id": "https://maheshconsultancy.appkits.in/#primaryimage"
       },
-      "dateModified": "2026-12-07",
+      "dateModified": "2026-12-09",
       "inLanguage": "en-IN"
     },
     {
@@ -1215,7 +1215,7 @@
                     </p>
                 </div>
                 <div class="text-xs bg-white border border-slate-200 px-3.5 py-2 rounded-xl text-slate-700 font-semibold self-start md:self-auto shadow-2xs">
-                    <i class="fa-solid fa-circle-check text-emerald-600 mr-1.5"></i> Vetted Statutory Schedule (FY 2026–27) &bull; Updated Dec 5, 2026
+                    <i class="fa-solid fa-circle-check text-emerald-600 mr-1.5"></i> Vetted Statutory Schedule (FY 2026–27) &bull; Updated Dec 9, 2026
                 </div>
             </div>
 
@@ -1301,8 +1301,8 @@
                         <span>Next Critical Filing</span>
                         <i class="fa-solid fa-calendar-check text-amber-400"></i>
                     </div>
-                    <div class="text-3xl font-extrabold text-white mt-2">7th Dec</div>
-                    <div class="text-[11px] text-amber-300 mt-1">Monthly TDS/TCS Deposit (Challan 281) &bull; 15th Dec Advance Tax</div>
+                    <div id="nextFilingDate" class="text-3xl font-extrabold text-white mt-2">—</div>
+                    <div id="nextFilingDetail" class="text-[11px] text-amber-300 mt-1">Calculating the next deadline…</div>
                 </div>
                 <div class="bg-slate-800/75 border border-slate-700/80 rounded-2xl p-5">
                     <div class="flex items-center justify-between text-xs text-slate-400 font-bold uppercase">
@@ -1320,8 +1320,8 @@
                 <div class="theme-soft lg:col-span-7 bg-slate-800/60 border border-slate-700/80 rounded-2xl p-6 sm:p-7 space-y-5">
                     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-700 pb-4">
                         <div>
-                            <span class="text-[11px] font-extrabold uppercase tracking-wider text-pink-400">Live Schedule &bull; Dec 5, 2026</span>
-                            <h3 class="text-lg font-extrabold text-white mt-0.5">December 2026 Statutory Deadlines</h3>
+                            <span id="dashScheduleKicker" class="text-[11px] font-extrabold uppercase tracking-wider text-pink-400">Live Schedule</span>
+                            <h3 id="dashScheduleTitle" class="text-lg font-extrabold text-white mt-0.5">Upcoming Statutory Deadlines</h3>
                         </div>
                         <div class="flex flex-wrap gap-1.5" id="dashFilterBar">
                             <button type="button" onclick="filterDashboardDeadlines('ALL')" data-dash-filter="ALL" class="dash-filter-btn px-2.5 py-1 rounded-lg text-[11px] font-bold bg-navy-900 text-gold-400">All</button>
@@ -1357,23 +1357,23 @@
                         <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-700/70">
                             <div class="flex items-center justify-between gap-2">
                                 <span class="font-bold text-white">Direct Tax &amp; TDS</span>
-                                <span class="px-2 py-0.5 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30 font-bold">7th &amp; 15th Dec</span>
+                                <span class="px-2 py-0.5 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30 font-bold">Monthly &amp; Quarterly</span>
                             </div>
-                            <p class="text-slate-400 mt-1">Challan 281 (Nov TDS/TCS), Q3 Advance Tax (75%), Form 26AS/AIS &amp; AY 2026–27 belated ITRs (31st Dec).</p>
+                            <p class="text-slate-400 mt-1">Challan 281, advance tax instalments, Form 26AS/AIS reconciliation and belated or revised ITRs.</p>
                         </div>
                         <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-700/70">
                             <div class="flex items-center justify-between gap-2">
                                 <span class="font-bold text-white">Indirect Tax (GST)</span>
-                                <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-bold">11th, 20th &amp; 31st Dec</span>
+                                <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-bold">Monthly &amp; Annual</span>
                             </div>
-                            <p class="text-slate-400 mt-1">GSTR-1 &amp; GSTR-3B for Nov 2026; GSTR-2B ITC matching; FY 2025–26 GSTR-9 &amp; 9C due 31st Dec.</p>
+                            <p class="text-slate-400 mt-1">GSTR-1, GSTR-3B, GSTR-2B ITC matching, and annual GSTR-9/9C reconciliation.</p>
                         </div>
                         <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-700/70">
                             <div class="flex items-center justify-between gap-2">
                                 <span class="font-bold text-white">Payroll, PF &amp; ESIC</span>
-                                <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-bold">15th Dec</span>
+                                <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-bold">Monthly</span>
                             </div>
-                            <p class="text-slate-400 mt-1">Monthly attendance, salary registers, EPF ECR, and ESIC challans for November 2026.</p>
+                            <p class="text-slate-400 mt-1">Monthly attendance, salary registers, EPF ECR and ESIC contributions.</p>
                         </div>
                         <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-700/70">
                             <div class="flex items-center justify-between gap-2">
@@ -1733,7 +1733,7 @@
             </div>
 
             <div class="flex flex-col sm:flex-row justify-between items-center gap-3 text-slate-500 pt-1">
-                <p>&copy; 2026 Mahesh Consultancy Services (Y. Uma Mahesh). All Rights Reserved. &bull; Last updated: 7 December 2026.</p>
+                <p>&copy; 2026 Mahesh Consultancy Services (Y. Uma Mahesh). All Rights Reserved. &bull; Last updated: 9 December 2026.</p>
                 <p>Hyderabad, Telangana, India</p>
             </div>
         </div>
@@ -2103,6 +2103,7 @@
         const recurringMonthlyDeadlines = [
             { day: 7, dateLabel: '7th of Month', title: 'TDS / TCS Deposit (Challan 281)', category: 'TAX', applicable: 'All Deductors & Collectors', recurring: true },
             { day: 11, dateLabel: '11th of Month', title: 'GSTR-1 (Outward Supplies Statement)', category: 'GST', applicable: 'Regular Monthly GST Taxpayers', recurring: true },
+            { day: 13, dateLabel: '13th of Month', title: 'IFF (Optional B2B Invoice Furnishing - QRMP)', category: 'GST', applicable: 'QRMP Opted Taxpayers', recurring: true },
             { day: 15, dateLabel: '15th of Month', title: 'EPF (Provident Fund) & ESIC ECR Payment', category: 'PAYROLL', applicable: 'Employers covered under EPF & ESIC Acts', recurring: true },
             { day: 20, dateLabel: '20th of Month', title: 'GSTR-3B Monthly Summary Return', category: 'GST', applicable: 'Regular Monthly GST Taxpayers', recurring: true },
             { day: 22, dateLabel: '22nd / 24th', title: 'GSTR-3B (QRMP Quarterly Scheme)', category: 'GST', applicable: 'QRMP Opted Taxpayers (22nd for Telangana)', recurring: true }
@@ -2146,15 +2147,94 @@
 
         function selectCalendarMonth(month) { selectedMonth = month; initComplianceCalendar(); }
 
-        const DEC_2026_DEADLINES = [
-            { date: 'Dec 7, 2026', title: 'TDS / TCS Deposit (Challan 281)', period: 'Nov 2026', cat: 'TAX', badge: 'Immediate' },
-            { date: 'Dec 11, 2026', title: 'GSTR-1 Outward Supplies', period: 'Nov 2026', cat: 'GST', badge: 'Monthly' },
-            { date: 'Dec 13, 2026', title: 'IFF (Optional B2B Invoice Furnishing - QRMP)', period: 'Nov 2026', cat: 'GST', badge: 'QRMP' },
-            { date: 'Dec 15, 2026', title: '3rd Advance Tax Instalment (75% Cumulative)', period: 'FY/TY 2026–27', cat: 'TAX', badge: 'Upcoming' },
-            { date: 'Dec 15, 2026', title: 'EPF (ECR) & ESIC Monthly Contributions', period: 'Nov 2026', cat: 'PAYROLL', badge: 'Upcoming' },
-            { date: 'Dec 20, 2026', title: 'GSTR-3B Monthly Summary Return & Payment', period: 'Nov 2026', cat: 'GST', badge: 'Monthly' },
-            { date: 'Dec 31, 2026', title: 'GSTR-9 / 9C Annual Return & Belated ITR', period: 'FY 2025–26', cat: 'GST', badge: 'Year-End' }
-        ];
+        // Rolling deadline list: always starts from today, so past dates are never shown.
+        let dashboardDeadlines = [];
+
+        function startOfToday() {
+            const d = new Date();
+            d.setHours(0, 0, 0, 0);
+            return d;
+        }
+
+        function ordinal(n) {
+            const suffixes = ['th', 'st', 'nd', 'rd'];
+            const v = n % 100;
+            return n + (suffixes[(v - 20) % 10] || suffixes[v] || suffixes[0]);
+        }
+
+        function formatDeadlineDate(date) {
+            return `${ordinal(date.getDate())} ${monthsList[date.getMonth()].slice(0, 3)}`;
+        }
+
+        function buildDashboardDeadlines() {
+            const today = startOfToday();
+            const items = [];
+            const seen = new Set();
+
+            for (let offset = 0; offset < 4; offset += 1) {
+                const base = new Date(today.getFullYear(), today.getMonth() + offset, 1);
+                const monthName = monthsList[base.getMonth()];
+                const combined = [...(monthSpecificDeadlines[monthName] || []), ...recurringMonthlyDeadlines];
+
+                combined.forEach(item => {
+                    const due = new Date(base.getFullYear(), base.getMonth(), item.day);
+                    if (due < today) return;
+                    const key = `${due.toISOString().slice(0, 10)}|${item.title}`;
+                    if (seen.has(key)) return;
+                    seen.add(key);
+                    items.push({
+                        date: due,
+                        title: item.title,
+                        category: item.category,
+                        applicable: item.applicable || 'All applicable taxpayers'
+                    });
+                });
+            }
+
+            items.sort((a, b) => a.date - b.date || a.title.localeCompare(b.title));
+            return items.slice(0, 12);
+        }
+
+        function updateNextFilingCard() {
+            const dateEl = document.getElementById('nextFilingDate');
+            const detailEl = document.getElementById('nextFilingDetail');
+            if (!dateEl || !detailEl) return;
+
+            const [first, second] = dashboardDeadlines;
+            if (!first) {
+                dateEl.textContent = '—';
+                detailEl.textContent = 'No upcoming deadlines in the next 90 days.';
+                return;
+            }
+
+            dateEl.textContent = formatDeadlineDate(first.date);
+            detailEl.textContent = second
+                ? `${first.title} • ${formatDeadlineDate(second.date)} ${second.title}`
+                : first.title;
+        }
+
+        function updateDashboardScheduleHeading() {
+            const kicker = document.getElementById('dashScheduleKicker');
+            const title = document.getElementById('dashScheduleTitle');
+            const today = startOfToday();
+            if (kicker) kicker.textContent = `Live Schedule • Updated ${formatDeadlineDate(today)} ${today.getFullYear()}`;
+            if (title) title.textContent = 'Upcoming Statutory Deadlines';
+        }
+
+        function deadlineBadge(date) {
+            const days = Math.round((date - startOfToday()) / 86400000);
+            if (days === 0) return 'Today';
+            if (days === 1) return 'Tomorrow';
+            if (days <= 7) return 'This week';
+            return 'Upcoming';
+        }
+
+        function initDashboardDeadlines() {
+            dashboardDeadlines = buildDashboardDeadlines();
+            updateNextFilingCard();
+            updateDashboardScheduleHeading();
+            filterDashboardDeadlines('ALL');
+        }
 
         function filterDashboardDeadlines(cat = 'ALL') {
             document.querySelectorAll('.dash-filter-btn').forEach(btn => {
@@ -2164,18 +2244,21 @@
             });
             const container = document.getElementById('dashDeadlinesList');
             if (!container) return;
-            const rows = cat === 'ALL' ? DEC_2026_DEADLINES : DEC_2026_DEADLINES.filter(r => r.cat === cat);
+            const rows = cat === 'ALL' ? dashboardDeadlines : dashboardDeadlines.filter(r => r.category === cat);
+            if (!rows.length) {
+                container.innerHTML = '<div class="p-4 rounded-xl bg-slate-900/90 border border-slate-700/70 text-slate-400 text-xs">No upcoming deadlines in this category.</div>';
+                return;
+            }
             container.innerHTML = rows.map(r => `
                 <div class="p-3 rounded-xl bg-slate-900/90 border border-slate-700/70 flex items-center justify-between gap-3">
                     <div>
-                        <div class="font-bold text-white"><span class="text-amber-300 mr-2">${r.date}</span>${r.title}</div>
-                        <div class="text-slate-400 text-[11px] mt-0.5">Period: ${r.period} &bull; Service: ${r.cat}</div>
+                        <div class="font-bold text-white"><span class="text-amber-300 mr-2">${formatDeadlineDate(r.date)}</span>${r.title}</div>
+                        <div class="text-slate-400 text-[11px] mt-0.5">For: ${r.applicable} &bull; Service: ${r.category}</div>
                     </div>
-                    <span class="px-2.5 py-1 rounded-lg bg-slate-800 text-sky-300 border border-slate-700 font-bold shrink-0">${r.badge}</span>
+                    <span class="px-2.5 py-1 rounded-lg bg-slate-800 text-sky-300 border border-slate-700 font-bold shrink-0">${deadlineBadge(r.date)}</span>
                 </div>
             `).join('');
         }
-
 
         function setCalendarCategory(cat) {
             selectedCategory = cat;
@@ -2340,7 +2423,7 @@
         window.addEventListener('DOMContentLoaded', () => {
             renderServiceDirectory('all');
             initComplianceCalendar();
-            filterDashboardDeadlines('ALL');
+            initDashboardDeadlines();
             calculateTax();
             calculateGST();
             calculateTDS();
