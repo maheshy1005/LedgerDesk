@@ -466,6 +466,9 @@
         .sidebar-link.is-active i{color:#be185d}
         .sidebar-link.is-active .sidebar-dot{opacity:1}
         .sidebar-dot{opacity:0;transition:opacity .15s ease}
+        /* Hero KPI links: no dark flash or tap highlight */
+        .kpi-link{-webkit-tap-highlight-color:transparent}
+        .kpi-link:active{background-color:rgba(255,255,255,.88)}
     </style>
 </head>
 <body class="bg-slate-50 text-slate-800 antialiased flex flex-col min-h-screen overflow-x-hidden selection:bg-pink-600 selection:text-white min-[1280px]:pl-[248px]">
@@ -749,11 +752,11 @@
                             "I believe in partnering with clients rather than being a distant service provider—providing direct practitioner supervision, transparent compliance calendars, and timely statutory filings."
                         </p>
                         <div class="grid grid-cols-2 gap-3 text-sm">
-                            <a href="#services" aria-label="View all 6 service areas" class="group p-3.5 rounded-xl bg-slate-800/70 border border-slate-700/60 hover:border-pink-500/60 hover:bg-slate-800 transition">
+                            <a href="#services" aria-label="View all 6 service areas" class="kpi-link group p-3.5 rounded-xl bg-slate-800/70 border border-slate-700/60 hover:border-pink-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-pink-200 transition-colors">
                                 <div class="text-pink-400 font-extrabold text-xl">06</div>
                                 <div class="text-slate-300 text-xs mt-0.5 flex items-center gap-1.5">Service Areas <i class="fa-solid fa-arrow-right text-[9px] opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition" aria-hidden="true"></i></div>
                             </a>
-                            <a href="#calendar" aria-label="View the 12-month statutory tax calendar" class="group p-3.5 rounded-xl bg-slate-800/70 border border-slate-700/60 hover:border-amber-500/60 hover:bg-slate-800 transition">
+                            <a href="#calendar" aria-label="View the 12-month statutory tax calendar" class="kpi-link group p-3.5 rounded-xl bg-slate-800/70 border border-slate-700/60 hover:border-amber-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-200 transition-colors">
                                 <div class="text-amber-400 font-extrabold text-xl">12-Mo</div>
                                 <div class="text-slate-300 text-xs mt-0.5 flex items-center gap-1.5">Statutory Tax Calendar <i class="fa-solid fa-arrow-right text-[9px] opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition" aria-hidden="true"></i></div>
                             </a>
