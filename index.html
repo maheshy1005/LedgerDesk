@@ -1825,7 +1825,10 @@
                 <button type="button" onclick="closeServiceModal()" class="w-9 h-9 rounded-lg bg-white/15 hover:bg-white/25 flex items-center justify-center text-white font-bold text-lg shrink-0">&times;</button>
             </div>
             <div class="p-6 overflow-y-auto space-y-4">
-                <div class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Included Engagements &amp; Sub-Services</div>
+                <div>
+                    <div class="text-xs font-extrabold uppercase tracking-wider text-slate-500">Included Engagements &amp; Sub-Services</div>
+                    <p class="text-[11px] text-slate-500 mt-1">Click any item for a short brief and the documents or inputs usually helpful. These are indicative only and not mandatory for every engagement.</p>
+                </div>
                 <ul id="modalServiceList" class="space-y-2.5 text-sm text-slate-700"></ul>
             </div>
             <div class="px-6 py-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 shrink-0">
@@ -1880,82 +1883,514 @@
     <script>
         // 1. COMPLETE BLR SERVICES REPOSITORY (ALL 6 SERVICE AREAS)
         const BLR_SERVICES = {
-            'direct-tax': {
-                title: 'DIRECT TAX SERVICES',
-                cardSummary: 'Preparation and Filing of Income Tax Returns of Corporate and Non-Corporate entities Representation..',
-                items: [
-                    'Preparation and Filing of Income Tax Returns (ITR 1 to 7) of Corporate and Non-Corporate entities',
-                    'Representation before Income Tax Authorities (Assessing Officers, CIT(A), and Appellate Tribunals)',
-                    'TDS & TCS Compliance: Quarterly Returns (Form 24Q, 26Q, 27Q, 27EQ) and Form 16/16A Issuance',
-                    'Corporate & Personal Tax Planning, Regime Comparison, and Advance Tax Computation',
-                    'Cross-Border Taxation, DTAA Advisory, and Form 15CA / 15CB Certification',
-                    'Handling Scrutiny Assessments, Faceless Assessment Replies, and Rectification/Refund Claims',
-                    'Registration and Compliance for Trusts / NGOs under Section 12AB and 80G'
-                ]
+            "direct-tax": {
+                        "title": "DIRECT TAX SERVICES",
+                        "cardSummary": "Preparation and Filing of Income Tax Returns of Corporate and Non-Corporate entities Representation..",
+                        "items": [
+                                    {
+                                                "title": "Preparation and Filing of Income Tax Returns (ITR 1 to 7) of Corporate and Non-Corporate entities",
+                                                "brief": "Computation of total income and tax liability, selection of the correct ITR form, filing, e-verification and filing acknowledgement.",
+                                                "docs": [
+                                                            "PAN and Aadhaar",
+                                                            "Bank account details and IFSC",
+                                                            "Form 16 / 16A, Form 26AS and AIS/TIS",
+                                                            "Salary structure, rent receipts and home-loan interest certificate",
+                                                            "Capital gains statements and investment proofs",
+                                                            "Business or professional books, trial balance and prior-year ITR"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Representation before Income Tax Authorities (Assessing Officers, CIT(A), and Appellate Tribunals)",
+                                                "brief": "Drafting and filing replies, statements of facts and grounds of appeal, and representation during assessment or appellate proceedings.",
+                                                "docs": [
+                                                            "Copy of notice, order or appeal memo",
+                                                            "Return filed and computation of income",
+                                                            "Relevant ledgers, invoices and bank statements",
+                                                            "Previous correspondence with the Department",
+                                                            "Evidence supporting the claim",
+                                                            "Signed power of attorney / authorisation"
+                                                ]
+                                    },
+                                    {
+                                                "title": "TDS & TCS Compliance: Quarterly Returns (Form 24Q, 26Q, 27Q, 27EQ) and Form 16/16A Issuance",
+                                                "brief": "Preparation and filing of quarterly TDS/TCS statements, challan reconciliation and issuance of Form 16 / 16A.",
+                                                "docs": [
+                                                            "TAN and deductor details",
+                                                            "TDS/TCS challans and bank receipts",
+                                                            "Deductee names, PAN and payment details",
+                                                            "Salary, rent, professional-fee and vendor records",
+                                                            "Previous quarterly returns and correction statements",
+                                                            "Authorised signatory details / DSC"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Corporate & Personal Tax Planning, Regime Comparison, and Advance Tax Computation",
+                                                "brief": "Estimation of annual income, comparison of tax regimes, advance-tax workings and planning within the applicable law.",
+                                                "docs": [
+                                                            "Income and expense estimates for the year",
+                                                            "Salary structure or business financials",
+                                                            "Existing investments and loan details",
+                                                            "TDS/TCS credit statements",
+                                                            "Prior-year return and computation",
+                                                            "Details of exempt or deductible claims"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Cross-Border Taxation, DTAA Advisory, and Form 15CA / 15CB Certification",
+                                                "brief": "Advisory on cross-border payments and treaty benefits, with preparation support for Form 15CA and 15CB certification.",
+                                                "docs": [
+                                                            "Invoice, agreement or remittance purpose",
+                                                            "Remitter and beneficiary details",
+                                                            "Tax Residency Certificate and PAN of the non-resident",
+                                                            "Beneficial ownership and no-PE declarations",
+                                                            "Bank and remittance details",
+                                                            "Supporting treaty/domestic-law analysis"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Handling Scrutiny Assessments, Faceless Assessment Replies, and Rectification/Refund Claims",
+                                                "brief": "Review of the notice, preparation of a factual reply, rectification requests and follow-up on refund claims.",
+                                                "docs": [
+                                                            "Notice, intimation or order copy",
+                                                            "Return, computation and income proofs",
+                                                            "Bank statements and ledger extracts",
+                                                            "Details of taxes paid and refunds received",
+                                                            "Earlier submissions to the Department",
+                                                            "Authorisation in favour of the practitioner"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Registration and Compliance for Trusts / NGOs under Section 12AB and 80G",
+                                                "brief": "Support for registration or renewal applications for trusts and NGOs, and periodic compliance under the applicable provisions.",
+                                                "docs": [
+                                                            "Trust deed or society / company registration documents",
+                                                            "PAN and registration certificate",
+                                                            "Audited accounts and income-expenditure statements",
+                                                            "Note on activities and beneficiaries",
+                                                            "Donor and donation records",
+                                                            "Details of office bearers and authorised signatory"
+                                                ]
+                                    }
+                        ]
             },
-            'indirect-tax': {
-                title: 'INDIRECT TAX SERVICES',
-                cardSummary: 'Registration and Filing of GST returns, GST Audit, Representation before GST officials,Any other compliances..',
-                items: [
-                    'New GST Registration, Amendment, Cancellation, and LUT Filings for Exporters',
-                    'Monthly & Quarterly GST Return Filings (GSTR-1, GSTR-3B, CMP-08, IFF) and Annual Returns (GSTR-9 & 9C)',
-                    'Input Tax Credit (ITC) Matching and GSTR-2B Reconciliation',
-                    'GST Audit, Departmental Audit Support, and Annual Reconciliation Statements',
-                    'Representation before GST Officials for Show Cause Notices (SCN), Demand Orders, and Appeals',
-                    'Processing of Zero-Rated Export & Inverted Duty Structure GST Refunds',
-                    'Any other Indirect Tax Compliances, E-Way Bill & E-Invoicing Advisory'
-                ]
+            "indirect-tax": {
+                        "title": "INDIRECT TAX SERVICES",
+                        "cardSummary": "Registration and Filing of GST returns, GST Audit, Representation before GST officials,Any other compliances..",
+                        "items": [
+                                    {
+                                                "title": "New GST Registration, Amendment, Cancellation, and LUT Filings for Exporters",
+                                                "brief": "Application and follow-up for GST registration, amendments, cancellation or a Letter of Undertaking for exports.",
+                                                "docs": [
+                                                            "PAN and Aadhaar of proprietor / partners / directors",
+                                                            "Photograph and address proof of signatory",
+                                                            "Business registration proof or constitution documents",
+                                                            "Registered-office proof: rent agreement, utility bill or ownership document",
+                                                            "Bank account details and cancelled cheque",
+                                                            "Authorised signatory proof and DSC",
+                                                            "Export documents for LUT where applicable"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Monthly & Quarterly GST Return Filings (GSTR-1, GSTR-3B, CMP-08, IFF) and Annual Returns (GSTR-9 & 9C)",
+                                                "brief": "Preparation and filing of periodic and annual GST returns with tax computation and reconciliation support.",
+                                                "docs": [
+                                                            "Sales and purchase invoices / credit-debit notes",
+                                                            "GSTR-2B and ITC register",
+                                                            "GST challans and payment receipts",
+                                                            "Turnover reconciliation with books",
+                                                            "Previous returns and amendments",
+                                                            "Audited financial statements for annual returns"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Input Tax Credit (ITC) Matching and GSTR-2B Reconciliation",
+                                                "brief": "Reconciliation of purchase records with GSTR-2B to identify eligible, ineligible or missing input tax credit.",
+                                                "docs": [
+                                                            "Purchase register / expense ledger",
+                                                            "GSTR-2B statements for the period",
+                                                            "Supplier invoices and debit notes",
+                                                            "GSTR-3B returns filed",
+                                                            "Supplier-wise ITC follow-up details",
+                                                            "Credit/debit note register"
+                                                ]
+                                    },
+                                    {
+                                                "title": "GST Audit, Departmental Audit Support, and Annual Reconciliation Statements",
+                                                "brief": "Preparation of reconciliation workings and responses for departmental audits, with supporting statements.",
+                                                "docs": [
+                                                            "Trial balance and general ledger",
+                                                            "GSTR-1, 3B, 9 and 9C workings",
+                                                            "Audited financial statements",
+                                                            "Reconciliation of books, returns and e-way bills",
+                                                            "Sample invoices and delivery records",
+                                                            "Audit notice and prior correspondence"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Representation before GST Officials for Show Cause Notices (SCN), Demand Orders, and Appeals",
+                                                "brief": "Drafting replies to show-cause notices, demand orders and appeal grounds, with representation support.",
+                                                "docs": [
+                                                            "Notice, demand order or appeal memo",
+                                                            "Returns and tax payment records",
+                                                            "Relevant invoices, ledgers and reconciliation",
+                                                            "Earlier replies and submissions",
+                                                            "Evidence for input tax credit or exemption claimed",
+                                                            "Authorisation / power of attorney"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Processing of Zero-Rated Export & Inverted Duty Structure GST Refunds",
+                                                "brief": "Preparation and filing of refund applications for exports and inverted duty structure with supporting statements.",
+                                                "docs": [
+                                                            "Shipping bills, export invoices and e-way bills",
+                                                            "GSTR-1 and GSTR-3B for the relevant period",
+                                                            "FIRC / bank realisation certificates",
+                                                            "LUT copy and export agreement",
+                                                            "Inward supply invoices and ITC register",
+                                                            "Refund application and statement of formulae"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Any other Indirect Tax Compliances, E-Way Bill & E-Invoicing Advisory",
+                                                "brief": "Advisory and compliance support for e-way bills, e-invoicing and other indirect-tax requirements.",
+                                                "docs": [
+                                                            "GST registration and turnover details",
+                                                            "Invoice formats and billing process",
+                                                            "E-way bill and transport records",
+                                                            "E-invoicing status and software details",
+                                                            "Details of goods / services and tax rates",
+                                                            "Existing compliance correspondence"
+                                                ]
+                                    }
+                        ]
             },
-            'advisory': {
-                title: 'ADVISORY SERVICES',
-                cardSummary: 'Preparing Business Plans, Budget and Forecast, Conduct a feasibility study of the project..',
-                items: [
-                    'Preparing Business Plans, Financial Projections, Budgets, and Cash Flow Forecasts',
-                    'Conducting Techno-Economic Feasibility Studies of New Projects and Expansions',
-                    'Preparation of Project Reports & CMA Data for Bank Term Loans and Working Capital Finance',
-                    'Business Valuation, Capital Structuring, and Working Capital Optimization',
-                    'Corporate Restructuring, Mergers, Demergers, and Succession Planning Advisory',
-                    'Financial Due Diligence and Strategic Growth Consulting for Startups & SMEs'
-                ]
+            "advisory": {
+                        "title": "ADVISORY SERVICES",
+                        "cardSummary": "Preparing Business Plans, Budget and Forecast, Conduct a feasibility study of the project..",
+                        "items": [
+                                    {
+                                                "title": "Preparing Business Plans, Financial Projections, Budgets, and Cash Flow Forecasts",
+                                                "brief": "Build a practical business plan with revenue, cost, cash-flow and funding projections based on agreed assumptions.",
+                                                "docs": [
+                                                            "Historical financial statements and ITRs",
+                                                            "Business model and revenue assumptions",
+                                                            "Cost, manpower and capital-expenditure estimates",
+                                                            "Existing loans and funding commitments",
+                                                            "Market and pricing information",
+                                                            "Statutory registrations and licences"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Conducting Techno-Economic Feasibility Studies of New Projects and Expansions",
+                                                "brief": "Assess project viability covering cost, means of finance, returns and key technical-commercial assumptions.",
+                                                "docs": [
+                                                            "Project concept and location details",
+                                                            "Estimated project cost and quotations",
+                                                            "Means of finance and loan terms",
+                                                            "Land, plant and machinery details",
+                                                            "Market demand and competitor information",
+                                                            "Approvals, licences and utility availability"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Preparation of Project Reports & CMA Data for Bank Term Loans and Working Capital Finance",
+                                                "brief": "Prepare project reports and CMA data in the format expected by lenders for term-loan or working-capital proposals.",
+                                                "docs": [
+                                                            "Last 2-3 years financial statements and ITRs",
+                                                            "Bank statements and sanction letters",
+                                                            "Project cost and means of finance",
+                                                            "Creditor / debtor ageing and inventory details",
+                                                            "Promoter financials and collateral details",
+                                                            "GST returns and turnover proof"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Business Valuation, Capital Structuring, and Working Capital Optimization",
+                                                "brief": "Support valuation workings, capital structure options and working-capital assessment within applicable rules.",
+                                                "docs": [
+                                                            "Financial statements and projections",
+                                                            "Shareholding / capital structure details",
+                                                            "Existing debt and security documents",
+                                                            "Fixed-asset and investment records",
+                                                            "Revenue and margin workings",
+                                                            "Details of proposed transaction or fund raise"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Corporate Restructuring, Mergers, Demergers, and Succession Planning Advisory",
+                                                "brief": "Advisory support on restructuring options, transaction documentation requirements and succession planning.",
+                                                "docs": [
+                                                            "Group structure and shareholding chart",
+                                                            "Financials of participating entities",
+                                                            "Draft scheme or transaction term sheet",
+                                                            "Statutory approvals and licences",
+                                                            "Family tree and succession objectives",
+                                                            "Existing agreements and litigations"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Financial Due Diligence and Strategic Growth Consulting for Startups & SMEs",
+                                                "brief": "Review financial, tax and compliance records to support investment, acquisition or growth decisions.",
+                                                "docs": [
+                                                            "Financial statements, ledgers and ITRs",
+                                                            "GST and TDS returns",
+                                                            "Bank statements and borrowings",
+                                                            "Major contracts, leases and agreements",
+                                                            "Pending notices or litigation details",
+                                                            "Payroll, statutory dues and compliance registers"
+                                                ]
+                                    }
+                        ]
             },
-            'secretarial': {
-                title: 'SECRETARIAL SERVICES',
-                cardSummary: 'Formation of Indian Private / Public / Section 8 Companies / 100% subsidiary / Branch office / Liaison Office..',
-                items: [
-                    'Formation of Indian Private Limited, Public Limited, One Person Company (OPC), and Section 8 Companies',
-                    'Incorporation of Limited Liability Partnerships (LLP) and Partnership Deed Drafting',
-                    'Establishment of 100% Foreign Subsidiaries, Branch Offices, Liaison Offices & Project Offices in India',
-                    'Annual ROC / MCA Compliances (Filing Form AOC-4, MGT-7 / MGT-7A, Form 8, Form 11)',
-                    'Director KYC (DIR-3 KYC), Appointment/Resignation of Directors, Share Allotment & Charge Filings (CHG-1)',
-                    'Maintenance of Statutory Registers, Minutes of Board/General Meetings, and Winding-Up Filings'
-                ]
+            "secretarial": {
+                        "title": "SECRETARIAL SERVICES",
+                        "cardSummary": "Formation of Indian Private / Public / Section 8 Companies / 100% subsidiary / Branch office / Liaison Office..",
+                        "items": [
+                                    {
+                                                "title": "Formation of Indian Private Limited, Public Limited, One Person Company (OPC), and Section 8 Companies",
+                                                "brief": "Name approval, incorporation documents, MOA/AOA and filing support for a new company.",
+                                                "docs": [
+                                                            "Proposed names and business activity",
+                                                            "PAN, Aadhaar, passport photo and address proof of directors",
+                                                            "DIN / DSC details of directors and subscribers",
+                                                            "Registered-office address proof",
+                                                            "Shareholding and capital structure",
+                                                            "NOC from owner, where applicable"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Incorporation of Limited Liability Partnerships (LLP) and Partnership Deed Drafting",
+                                                "brief": "LLP name approval, incorporation filing and drafting support for the partnership deed and related records.",
+                                                "docs": [
+                                                            "Proposed LLP name and business activity",
+                                                            "PAN, Aadhaar and address proof of partners",
+                                                            "DSC and DPIN details",
+                                                            "Registered-office proof",
+                                                            "Capital contribution and profit-sharing terms",
+                                                            "Draft partnership deed inputs"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Establishment of 100% Foreign Subsidiaries, Branch Offices, Liaison Offices & Project Offices in India",
+                                                "brief": "Documentation and filing support for an Indian entity or office of a foreign company, including FEMA-linked requirements.",
+                                                "docs": [
+                                                            "Parent company incorporation and constitutional documents",
+                                                            "Board resolution and authorised signatory details",
+                                                            "Apostilled / notarised documents as applicable",
+                                                            "Parent financials and ownership chart",
+                                                            "Proposed Indian office address and activity",
+                                                            "Bank and remittance details",
+                                                            "DSC and KYC of Indian authorised signatory"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Annual ROC / MCA Compliances (Filing Form AOC-4, MGT-7 / MGT-7A, Form 8, Form 11)",
+                                                "brief": "Preparation and filing of annual ROC forms with financial statements, reports and supporting records.",
+                                                "docs": [
+                                                            "Audited financial statements and board report",
+                                                            "Auditor appointment and consent",
+                                                            "Shareholding and director details",
+                                                            "Board and general-meeting minutes",
+                                                            "Charge and loan details",
+                                                            "Previous ROC filings"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Director KYC (DIR-3 KYC), Appointment/Resignation of Directors, Share Allotment & Charge Filings (CHG-1)",
+                                                "brief": "Event-based MCA filings for director changes, share allotments and creation or modification of charges.",
+                                                "docs": [
+                                                            "DIN, PAN, Aadhaar and passport details",
+                                                            "Address and contact proof",
+                                                            "Board / shareholder resolutions",
+                                                            "Share allotment and payment records",
+                                                            "Charge documents and lender consent",
+                                                            "Digital signatures of authorised directors"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Maintenance of Statutory Registers, Minutes of Board/General Meetings, and Winding-Up Filings",
+                                                "brief": "Upkeep of statutory registers and minutes, and filing support for winding-up or strike-off processes.",
+                                                "docs": [
+                                                            "Memorandum and Articles of Association",
+                                                            "Shareholding and transfer records",
+                                                            "Board / general meeting notices and papers",
+                                                            "Previous statutory registers",
+                                                            "Financial statements and tax records",
+                                                            "Creditor and asset-liability details"
+                                                ]
+                                    }
+                        ]
             },
-            'bookkeeping': {
-                title: 'BOOK KEEPING SERVICES',
-                cardSummary: 'In-house accounting, compliant with applicable Regulatory Framework, Preparation of Financial statements..',
-                items: [
-                    'In-house accounting, compliant with applicable Regulatory Framework (Accounting Standards / Ind AS)',
-                    'Preparation of Financial statements (Balance Sheet, Profit & Loss Account, Cash Flow & Schedules), compliant with applicable Regulatory Framework',
-                    'Preparation of MIS Reporting and other Management Reports',
-                    'Filing of Statutory Returns under various Acts',
-                    'Accounting record review for past reporting periods',
-                    'Tax accounting and compliance (income tax, indirect tax and others)',
-                    'Preparation of Fixed Asset Register and Depreciation Schedules'
-                ]
+            "bookkeeping": {
+                        "title": "BOOK KEEPING SERVICES",
+                        "cardSummary": "In-house accounting, compliant with applicable Regulatory Framework, Preparation of Financial statements..",
+                        "items": [
+                                    {
+                                                "title": "In-house accounting, compliant with applicable Regulatory Framework (Accounting Standards / Ind AS)",
+                                                "brief": "Record day-to-day transactions, maintain ledgers and keep books aligned with the applicable accounting framework.",
+                                                "docs": [
+                                                            "Sales and purchase invoices",
+                                                            "Bank statements and payment vouchers",
+                                                            "Expense bills and receipts",
+                                                            "GST returns and TDS records",
+                                                            "Opening balances / prior-year books",
+                                                            "Loan and asset documents"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Preparation of Financial statements (Balance Sheet, Profit & Loss Account, Cash Flow & Schedules), compliant with applicable Regulatory Framework",
+                                                "brief": "Prepare annual financial statements and schedules from the maintained books and supporting records.",
+                                                "docs": [
+                                                            "Trial balance and ledgers",
+                                                            "Bank reconciliation statements",
+                                                            "Inventory and fixed-asset records",
+                                                            "Provisions, loan and statutory-dues details",
+                                                            "Prior-year financial statements",
+                                                            "Audit adjustments, if any"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Preparation of MIS Reporting and other Management Reports",
+                                                "brief": "Periodic management reports covering revenue, costs, receivables, payables, cash flow and key variances.",
+                                                "docs": [
+                                                            "Sales and collection data",
+                                                            "Purchase and payment data",
+                                                            "Receivables / payables ageing",
+                                                            "Cash and bank statements",
+                                                            "Budget or forecast figures",
+                                                            "Payroll and overhead summaries"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Filing of Statutory Returns under various Acts",
+                                                "brief": "Preparation support for statutory returns based on the books and applicable registration details.",
+                                                "docs": [
+                                                            "Registration certificates and IDs",
+                                                            "Ledgers and transaction records",
+                                                            "Invoices and challans",
+                                                            "Previous returns and acknowledgements",
+                                                            "Tax payment proofs",
+                                                            "Authorised signatory details"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Accounting record review for past reporting periods",
+                                                "brief": "Review earlier books for gaps, errors and reconciliation differences, with a corrective action summary.",
+                                                "docs": [
+                                                            "Past ledgers and trial balances",
+                                                            "Bank statements and reconciliation",
+                                                            "Sales / purchase invoices",
+                                                            "Earlier statutory returns",
+                                                            "Audit or notice correspondence",
+                                                            "Details of unreconciled entries"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Tax accounting and compliance (income tax, indirect tax and others)",
+                                                "brief": "Maintain tax-related workings and reconciliations so that filings agree with the books.",
+                                                "docs": [
+                                                            "Tax ledgers and provision workings",
+                                                            "GST / TDS returns and challans",
+                                                            "Invoices and credit-debit notes",
+                                                            "Advance-tax and refund records",
+                                                            "Fixed-asset and depreciation details",
+                                                            "Prior-year tax computations"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Preparation of Fixed Asset Register and Depreciation Schedules",
+                                                "brief": "Build an asset register with acquisition, depreciation and disposal workings under the applicable policy.",
+                                                "docs": [
+                                                            "Purchase invoices and capitalisation dates",
+                                                            "Asset description, location and cost",
+                                                            "Depreciation method and rates followed",
+                                                            "Disposal / transfer records",
+                                                            "Insurance or valuation reports",
+                                                            "Prior fixed-asset register, if any"
+                                                ]
+                                    }
+                        ]
             },
-            'other-services': {
-                title: 'Other Services',
-                cardSummary: 'Labour Laws (PF & ESIC), Payroll, MSME Udyam, IEC Code, Shop & Establishment, RERA, FEMA & Certifications..',
-                items: [
-                    'Employees\' Provident Fund (EPF) Registration, Monthly ECR Filing & Compliance',
-                    'Employees\' State Insurance (ESIC) Registration, Monthly Contribution Filing & Claims Support',
-                    'Monthly Payroll Processing, Salary Structuring, Payslips & Profession Tax (PT) Filings',
-                    'MSME Udyam Registration, Import Export Code (IEC), and Telangana Shop & Establishment License',
-                    'Net Worth Certificates, Turnover Certificates, and Statutory Utilization Certifications',
-                    'RERA Project Registration & Quarterly Compliance Certifications'
-                ]
+            "other-services": {
+                        "title": "Other Services",
+                        "cardSummary": "Labour Laws (PF & ESIC), Payroll, MSME Udyam, IEC Code, Shop & Establishment, RERA, FEMA & Certifications..",
+                        "items": [
+                                    {
+                                                "title": "Employees' Provident Fund (EPF) Registration, Monthly ECR Filing & Compliance",
+                                                "brief": "Employer registration, monthly ECR preparation and routine EPF compliance support.",
+                                                "docs": [
+                                                            "Establishment PAN, address and bank details",
+                                                            "Partnership deed / COI / registration proof",
+                                                            "Employee list with UAN, Aadhaar and salary",
+                                                            "Monthly attendance and wage records",
+                                                            "DSC of authorised signatory",
+                                                            "Previous ECR and challan records"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Employees' State Insurance (ESIC) Registration, Monthly Contribution Filing & Claims Support",
+                                                "brief": "ESIC employer registration, monthly contribution workings and assistance with employee claims.",
+                                                "docs": [
+                                                            "Establishment registration and PAN details",
+                                                            "Employee list with IP numbers and wages",
+                                                            "Attendance and salary records",
+                                                            "Bank details and cancelled cheque",
+                                                            "DSC of authorised signatory",
+                                                            "Claim forms and medical documents, where applicable"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Monthly Payroll Processing, Salary Structuring, Payslips & Profession Tax (PT) Filings",
+                                                "brief": "Payroll computation, payslip preparation and profession-tax filing support based on client records.",
+                                                "docs": [
+                                                            "Employee master and joining / exit details",
+                                                            "Salary structure and revision letters",
+                                                            "Attendance, leave and overtime records",
+                                                            "Bank account details for salary credit",
+                                                            "Previous payslips and PT registration",
+                                                            "Statutory deductions and declarations"
+                                                ]
+                                    },
+                                    {
+                                                "title": "MSME Udyam Registration, Import Export Code (IEC), and Telangana Shop & Establishment License",
+                                                "brief": "Application support for Udyam, IEC and Shop & Establishment registrations with the prescribed documents.",
+                                                "docs": [
+                                                            "PAN and Aadhaar of proprietor / authorised person",
+                                                            "Business constitution documents",
+                                                            "Registered-office address proof",
+                                                            "Bank account and cancelled cheque",
+                                                            "Business activity and turnover details",
+                                                            "IEC: cancelled cheque and firm proof",
+                                                            "Shop & Establishment: employee and premises details"
+                                                ]
+                                    },
+                                    {
+                                                "title": "Net Worth Certificates, Turnover Certificates, and Statutory Utilization Certifications",
+                                                "brief": "Preparation of certificate workings from audited or management records for the stated purpose.",
+                                                "docs": [
+                                                            "Financial statements and ITRs",
+                                                            "Share capital and reserve details",
+                                                            "Bank statements and loan records",
+                                                            "Turnover workings with GST / books support",
+                                                            "Purpose of the certificate and addressee",
+                                                            "Supporting schedules and declarations"
+                                                ]
+                                    },
+                                    {
+                                                "title": "RERA Project Registration & Quarterly Compliance Certifications",
+                                                "brief": "Support for project registration, quarterly updates and compliance certificates under the applicable RERA rules.",
+                                                "docs": [
+                                                            "Promoter and project documents",
+                                                            "Land title and approvals / sanctions",
+                                                            "Project plans, cost estimates and timelines",
+                                                            "Bank account and escrow details",
+                                                            "Sales, booking and collection records",
+                                                            "CA / engineer / architect certificates, where required"
+                                                ]
+                                    }
+                        ]
             }
-        };
+};
 
         function renderServiceDirectory(filter = 'all') {
             const container = document.getElementById('fullServiceDirectoryGrid');
@@ -1970,11 +2405,14 @@
                                 <h3 class="font-extrabold text-lg text-navy-900">${srv.title}</h3>
                                 <button type="button" onclick="openServiceModal('${key}')" class="text-xs font-bold text-pink-700 hover:underline shrink-0">Popup View</button>
                             </div>
-                            <ul class="space-y-2 text-xs sm:text-sm text-slate-700">
-                                ${srv.items.map(item => `
-                                    <li class="flex items-start gap-2.5">
-                                        <span class="w-1.5 h-1.5 rounded-full bg-pink-600 mt-2 shrink-0"></span>
-                                        <span>${item}</span>
+                            <ul class="space-y-1.5 text-xs sm:text-sm text-slate-700">
+                                ${srv.items.map((item, idx) => `
+                                    <li>
+                                        <button type="button" onclick="openServiceModalAt('${key}', ${idx})" class="w-full text-left flex items-start gap-2.5 rounded-lg px-1.5 py-1.5 -mx-1.5 hover:bg-pink-50/70 hover:text-pink-700 transition group">
+                                            <span class="w-1.5 h-1.5 rounded-full bg-pink-600 mt-2 shrink-0"></span>
+                                            <span class="flex-1">${item.title}</span>
+                                            <i class="fa-solid fa-chevron-right text-[9px] text-slate-300 mt-1.5 shrink-0 group-hover:text-pink-600" aria-hidden="true"></i>
+                                        </button>
                                     </li>
                                 `).join('')}
                             </ul>
@@ -1997,15 +2435,43 @@
             renderServiceDirectory(scope);
         }
 
-        function openServiceModal(key) {
+        function serviceItemDetailHTML(key, idx) {
+            const item = BLR_SERVICES[key]?.items?.[idx];
+            if (!item) return '';
+            return `
+                <div class="ml-9 border-t border-slate-200 pt-3 mt-1 space-y-2.5">
+                    <p class="text-xs text-slate-600 leading-relaxed">${item.brief}</p>
+                    <div>
+                        <div class="text-[10px] font-extrabold uppercase tracking-wider text-pink-700 mb-1.5">Documents / inputs usually helpful (indicative only)</div>
+                        <ul class="grid sm:grid-cols-2 gap-x-4 gap-y-1.5 text-[11px] text-slate-600">
+                            ${item.docs.map(doc => `
+                                <li class="flex items-start gap-1.5">
+                                    <i class="fa-solid fa-circle-check text-emerald-600 text-[9px] mt-1 shrink-0" aria-hidden="true"></i>
+                                    <span>${doc}</span>
+                                </li>
+                            `).join('')}
+                        </ul>
+                    </div>
+                    <p class="text-[10px] text-slate-500">Not all of these are mandatory. Share only what applies to your case, and only after the engagement is confirmed.</p>
+                </div>
+            `;
+        }
+
+        function openServiceModal(key, openIdx = null) {
             const srv = BLR_SERVICES[key];
             if (!srv) return;
             document.getElementById('modalServiceTitle').textContent = srv.title;
             document.getElementById('modalServiceSummary').textContent = srv.cardSummary;
             document.getElementById('modalServiceList').innerHTML = srv.items.map((item, idx) => `
-                <li class="flex items-start gap-3 p-3 rounded-xl bg-slate-50 border border-slate-100">
-                    <span class="w-6 h-6 rounded-lg blr-services-gradient text-white text-xs font-bold flex items-center justify-center shrink-0">${idx + 1}</span>
-                    <span class="leading-relaxed">${item}</span>
+                <li class="rounded-xl bg-slate-50 border border-slate-100 overflow-hidden">
+                    <button type="button" onclick="toggleServiceItem('${key}', ${idx})" aria-expanded="false" aria-controls="srvDetail-${key}-${idx}" class="srv-item-btn w-full flex items-start gap-3 p-3 text-left hover:bg-pink-50/60 transition">
+                        <span class="w-6 h-6 rounded-lg blr-services-gradient text-white text-xs font-bold flex items-center justify-center shrink-0">${idx + 1}</span>
+                        <span class="leading-relaxed flex-1">${item.title}</span>
+                        <i class="fa-solid fa-chevron-down srv-item-chevron text-[10px] text-slate-400 mt-1.5 shrink-0 transition-transform" aria-hidden="true"></i>
+                    </button>
+                    <div id="srvDetail-${key}-${idx}" class="hidden px-3 pb-3.5">
+                        ${serviceItemDetailHTML(key, idx)}
+                    </div>
                 </li>
             `).join('');
             document.getElementById('modalCallbackBtn').onclick = () => {
@@ -2014,6 +2480,34 @@
             };
             document.getElementById('modalWhatsappBtn').href = `https://wa.me/919133095062?text=${encodeURIComponent('Hello Mahesh Consultancy Services, I would like to enquire about: ' + srv.title)}`;
             document.getElementById('serviceModal').classList.remove('hidden');
+            if (openIdx !== null) toggleServiceItem(key, Number(openIdx));
+        }
+
+        function openServiceModalAt(key, idx) {
+            openServiceModal(key, idx);
+        }
+
+        function toggleServiceItem(key, idx) {
+            const detail = document.getElementById(`srvDetail-${key}-${idx}`);
+            if (!detail) return;
+            const button = detail.previousElementSibling;
+            const willOpen = detail.classList.contains('hidden');
+
+            document.querySelectorAll('#modalServiceList [id^="srvDetail-"]').forEach(panel => {
+                if (panel === detail) return;
+                panel.classList.add('hidden');
+                const otherButton = panel.previousElementSibling;
+                otherButton?.setAttribute('aria-expanded', 'false');
+                otherButton?.querySelector('.srv-item-chevron')?.classList.remove('rotate-180');
+            });
+
+            detail.classList.toggle('hidden', !willOpen);
+            button?.setAttribute('aria-expanded', String(willOpen));
+            button?.querySelector('.srv-item-chevron')?.classList.toggle('rotate-180', willOpen);
+
+            if (willOpen) {
+                setTimeout(() => detail.scrollIntoView({ block: 'nearest', behavior: 'smooth' }), 80);
+            }
         }
 
         function closeServiceModal() {
