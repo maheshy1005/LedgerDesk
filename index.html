@@ -469,20 +469,46 @@
         /* Hero KPI links: no dark flash or tap highlight */
         .kpi-link{-webkit-tap-highlight-color:transparent}
         .kpi-link:active{background-color:rgba(255,255,255,.88)}
+        /* Top scrolling due-date ticker */
+        .due-ticker-track{display:flex;align-items:center;height:100%;width:max-content;animation:dueTickerScroll 42s linear infinite;will-change:transform}
+        .due-ticker:hover .due-ticker-track{animation-play-state:paused}
+        .due-ticker-half{display:flex;align-items:center;height:100%}
+        .due-ticker-item{display:inline-flex;align-items:center;white-space:nowrap;padding:0 1.25rem}
+        @keyframes dueTickerScroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+        @media (prefers-reduced-motion: reduce){.due-ticker-track{animation:none}}
+        html{scroll-padding-top:36px}
+        @media (max-width:1279px){html{scroll-padding-top:116px}}
     </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased flex flex-col min-h-screen overflow-x-hidden selection:bg-pink-600 selection:text-white min-[1280px]:pl-[248px]">
+<body class="bg-slate-50 text-slate-800 antialiased flex flex-col min-h-screen overflow-x-hidden selection:bg-pink-600 selection:text-white min-[1280px]:pl-[248px] pt-9">
+
+    <!-- TOP NEXT DUE DATE TICKER -->
+    <div id="dueTicker" class="due-ticker fixed top-0 inset-x-0 z-50 h-9 blr-services-gradient text-white text-xs font-semibold overflow-hidden shadow-sm" role="region" aria-label="Upcoming statutory due dates">
+        <div class="flex items-center h-full">
+            <div class="shrink-0 h-full flex items-center gap-1.5 px-3 bg-slate-950/25 text-[11px] font-extrabold tracking-wide">
+                <i class="fa-solid fa-calendar-day text-amber-300" aria-hidden="true"></i>
+                <span class="hidden sm:inline">Next Due Date</span>
+                <span class="sm:hidden">Next Due</span>
+            </div>
+            <div class="relative flex-1 h-full overflow-hidden">
+                <span id="dueTickerA11y" class="sr-only"></span>
+                <div id="dueTickerTrack" class="due-ticker-track" aria-hidden="true">
+                    <span class="due-ticker-item">Loading upcoming statutory deadlines…</span>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <!-- DESKTOP LEFT SIDEBAR (1280px and above) -->
-    <aside id="desktopSidebar" class="hidden min-[1280px]:flex fixed inset-y-0 left-0 z-40 w-[248px] flex-col bg-white border-r border-slate-200 shadow-sm">
+    <aside id="desktopSidebar" class="hidden min-[1280px]:flex fixed top-9 bottom-0 left-0 z-40 w-[248px] flex-col bg-white border-r border-slate-200 shadow-sm">
         <div class="px-4 py-5 border-b border-slate-200">
             <a href="#home" class="flex items-center gap-3 group">
                 <div class="w-11 h-11 blr-services-gradient rounded-xl flex items-center justify-center text-white font-extrabold text-[13px] tracking-tight shadow-md group-hover:scale-105 transition-transform" aria-hidden="true">
                     MCS
                 </div>
                 <div class="min-w-0">
-                    <span class="block font-heading text-[13px] font-extrabold text-navy-900 tracking-tight leading-tight">Mahesh Consultancy</span>
-                    <span class="block text-[9px] font-bold text-pink-700 tracking-wider mt-1">Y. Uma Mahesh &bull; Certified Accountant</span>
+                    <span class="block font-heading text-[13px] font-extrabold text-navy-900 tracking-tight leading-tight">MAHESH CONSULTANCY</span>
+                    <span class="block text-[9px] font-bold text-pink-700 tracking-wider uppercase mt-1">Y. UMA MAHESH &bull; Certified Accountant</span>
                 </div>
             </a>
         </div>
@@ -557,7 +583,7 @@
     </div>
 
     <!-- 2. STICKY EXECUTIVE HEADER WITH MEGA-DROPDOWNS -->
-    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-xs border-b border-slate-200 min-[1280px]:hidden">
+    <header class="sticky top-9 z-40 bg-white/95 backdrop-blur-md shadow-xs border-b border-slate-200 min-[1280px]:hidden">
         <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center gap-6 h-20">
                 <!-- Brand Identity -->
@@ -567,10 +593,10 @@
                     </div>
                     <div>
                         <span class="block font-heading text-base sm:text-lg font-extrabold text-navy-900 tracking-tight leading-none">
-                            Mahesh Consultancy
+                            MAHESH CONSULTANCY
                         </span>
-                        <span class="hidden sm:block text-[10px] sm:text-[11px] font-bold text-pink-700 tracking-wider mt-1 whitespace-nowrap">
-                            Y. Uma Mahesh &bull; Certified Accountant
+                        <span class="hidden sm:block text-[10px] sm:text-[11px] font-bold text-pink-700 tracking-wider uppercase mt-1 whitespace-nowrap">
+                            Y. UMA MAHESH &bull; Certified Accountant
                         </span>
                     </div>
                 </a>
@@ -740,7 +766,7 @@
                                 </div>
                                 <div>
                                     <div class="text-[11px] tracking-widest text-pink-400 font-bold">Principal Practitioner</div>
-                                    <div class="text-xl font-extrabold text-white mt-0.5">Y. Uma Mahesh</div>
+                                    <div class="text-xl font-extrabold text-white mt-0.5">Y. UMA MAHESH</div>
                                     <div class="text-xs text-slate-400">Certified Accountant &bull; Hyderabad &amp; Beyond</div>
                                 </div>
                             </div>
@@ -1377,7 +1403,7 @@
                         <span>Practitioner Desk</span>
                         <i class="fa-solid fa-user-tie text-sky-400"></i>
                     </div>
-                    <div class="text-xl font-extrabold text-white mt-2.5">Y. Uma Mahesh</div>
+                    <div class="text-xl font-extrabold text-white mt-2.5">Y. UMA MAHESH</div>
                     <div class="text-[11px] text-sky-300 mt-1">+91 9133095062 &bull; Hyderabad</div>
                 </div>
             </div>
@@ -1752,7 +1778,7 @@
                             MCS
                         </div>
                         <div>
-                            <h4 class="text-white font-extrabold text-sm tracking-wide">Mahesh Consultancy Services</h4>
+                            <h4 class="text-white font-extrabold text-sm tracking-wide">MAHESH CONSULTANCY SERVICES</h4>
                             <span class="text-[11px] text-pink-400 font-semibold">Knowledge &bull; Integrity &bull; Trust</span>
                         </div>
                     </div>
@@ -1775,7 +1801,7 @@
 
                 <div class="md:col-span-4 space-y-2">
                     <h4 class="text-white font-bold text-sm mb-2">Get In Touch</h4>
-                    <p><strong class="text-slate-200">Practitioner:</strong> Y. Uma Mahesh (Certified Accountant)</p>
+                    <p><strong class="text-slate-200">Practitioner:</strong> Y. UMA MAHESH (Certified Accountant)</p>
                     <p><strong class="text-slate-200">Location:</strong> Hyderabad, Telangana &amp; Beyond</p>
                     <p><strong class="text-slate-200">Service Areas:</strong> All Over India</p>
                     <p><strong class="text-slate-200">Call / WhatsApp:</strong> <a href="tel:+919133095062" class="text-gold-400 hover:underline">+91 9133095062</a></p>
@@ -2791,11 +2817,43 @@
             return 'Upcoming';
         }
 
+        function renderDueTicker() {
+            const track = document.getElementById('dueTickerTrack');
+            const a11y = document.getElementById('dueTickerA11y');
+            if (!track) return;
+
+            if (!dashboardDeadlines.length) {
+                track.innerHTML = '<span class="due-ticker-item">No statutory deadlines in the next 30 days.</span>';
+                track.style.animation = 'none';
+                if (a11y) a11y.textContent = 'No statutory deadlines in the next 30 days.';
+                return;
+            }
+
+            const items = dashboardDeadlines;
+            const itemsHtml = items.map((r, idx) => `
+                <span class="due-ticker-item">
+                    <i class="fa-solid fa-circle text-[5px] text-amber-300 mr-2" aria-hidden="true"></i>
+                    <span class="text-amber-200 font-extrabold">${idx === 0 ? 'Next due: ' : ''}${formatDeadlineDate(r.date)}</span>
+                    <span class="mx-2 opacity-70">&mdash;</span>
+                    ${r.title}
+                </span>
+            `).join('');
+            track.innerHTML = `<div class="due-ticker-half">${itemsHtml}</div><div class="due-ticker-half" aria-hidden="true">${itemsHtml}</div>`;
+            track.style.animationDuration = `${Math.max(24, items.length * 6)}s`;
+
+            if (a11y) {
+                const [first, ...rest] = items;
+                a11y.textContent = `Next statutory due date: ${formatDeadlineDate(first.date)}, ${first.title}.` +
+                    (rest.length ? ` Also upcoming within 30 days: ${rest.map(r => `${formatDeadlineDate(r.date)}, ${r.title}`).join('; ')}.` : '');
+            }
+        }
+
         function initDashboardDeadlines() {
             dashboardDeadlines = buildDashboardDeadlines();
             updateNextFilingCard();
             updateDashboardScheduleHeading();
             filterDashboardDeadlines('ALL');
+            renderDueTicker();
         }
 
         function filterDashboardDeadlines(cat = 'ALL') {
