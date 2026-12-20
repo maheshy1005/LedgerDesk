@@ -486,15 +486,22 @@
     <div id="dueTicker" class="due-ticker fixed top-0 inset-x-0 z-50 h-9 blr-services-gradient text-white text-xs font-semibold overflow-hidden shadow-sm" role="region" aria-label="Upcoming statutory due dates">
         <div class="flex items-center h-full">
             <div class="shrink-0 h-full flex items-center gap-1.5 px-3 bg-slate-950/25 text-[11px] font-extrabold tracking-wide">
-                <i class="fa-solid fa-calendar-day text-amber-300" aria-hidden="true"></i>
-                <span class="hidden sm:inline">Next Due Date</span>
-                <span class="sm:hidden">Next Due</span>
+                <i class="fa-solid fa-calendar-days text-amber-300" aria-hidden="true"></i>
+                <span class="hidden sm:inline">Upcoming Due Dates</span>
+                <span class="sm:hidden">Due Dates</span>
             </div>
-            <div class="relative flex-1 h-full overflow-hidden">
+            <div class="relative flex-1 min-w-0 h-full overflow-hidden">
                 <span id="dueTickerA11y" class="sr-only"></span>
                 <div id="dueTickerTrack" class="due-ticker-track" aria-hidden="true">
                     <span class="due-ticker-item">Loading upcoming statutory deadlines…</span>
                 </div>
+            </div>
+            <div class="shrink-0 h-full flex items-center gap-1.5 px-3 bg-slate-950/35 border-l border-white/20 whitespace-nowrap" aria-hidden="true">
+                <i class="fa-solid fa-thumbtack text-amber-300 text-[10px]" aria-hidden="true"></i>
+                <span class="text-[10px] text-amber-200 font-extrabold">Next due</span>
+                <span id="dueTickerPinnedDate" class="font-extrabold text-white">—</span>
+                <span class="hidden md:inline text-white/60">&mdash;</span>
+                <span id="dueTickerPinnedTitle" class="hidden md:inline font-semibold text-white/90 truncate max-w-[180px] xl:max-w-[340px]">—</span>
             </div>
         </div>
     </div>
@@ -2820,20 +2827,30 @@
         function renderDueTicker() {
             const track = document.getElementById('dueTickerTrack');
             const a11y = document.getElementById('dueTickerA11y');
+            const pinnedDate = document.getElementById('dueTickerPinnedDate');
+            const pinnedTitle = document.getElementById('dueTickerPinnedTitle');
             if (!track) return;
 
             if (!dashboardDeadlines.length) {
                 track.innerHTML = '<span class="due-ticker-item">No statutory deadlines in the next 30 days.</span>';
                 track.style.animation = 'none';
+                if (pinnedDate) pinnedDate.textContent = '—';
+                if (pinnedTitle) pinnedTitle.textContent = 'No deadlines';
                 if (a11y) a11y.textContent = 'No statutory deadlines in the next 30 days.';
                 return;
             }
 
             const items = dashboardDeadlines;
-            const itemsHtml = items.map((r, idx) => `
+            const [next] = items;
+
+            // Keep the immediate next due date pinned on the right.
+            if (pinnedDate) pinnedDate.textContent = formatDeadlineDate(next.date);
+            if (pinnedTitle) pinnedTitle.textContent = next.title;
+
+            const itemsHtml = items.map(r => `
                 <span class="due-ticker-item">
                     <i class="fa-solid fa-circle text-[5px] text-amber-300 mr-2" aria-hidden="true"></i>
-                    <span class="text-amber-200 font-extrabold">${idx === 0 ? 'Next due: ' : ''}${formatDeadlineDate(r.date)}</span>
+                    <span class="text-amber-200 font-extrabold">${formatDeadlineDate(r.date)}</span>
                     <span class="mx-2 opacity-70">&mdash;</span>
                     ${r.title}
                 </span>
