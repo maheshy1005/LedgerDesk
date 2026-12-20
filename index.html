@@ -2727,17 +2727,20 @@
 
         function buildDashboardDeadlines() {
             const today = startOfToday();
+            const horizon = new Date(today);
+            horizon.setDate(horizon.getDate() + 30);
             const items = [];
             const seen = new Set();
 
-            for (let offset = 0; offset < 4; offset += 1) {
+            for (let offset = 0; ; offset += 1) {
                 const base = new Date(today.getFullYear(), today.getMonth() + offset, 1);
+                if (base > horizon) break;
                 const monthName = monthsList[base.getMonth()];
                 const combined = [...(monthSpecificDeadlines[monthName] || []), ...recurringMonthlyDeadlines];
 
                 combined.forEach(item => {
                     const due = new Date(base.getFullYear(), base.getMonth(), item.day);
-                    if (due < today) return;
+                    if (due < today || due > horizon) return;
                     const key = `${due.toISOString().slice(0, 10)}|${item.title}`;
                     if (seen.has(key)) return;
                     seen.add(key);
@@ -2751,7 +2754,7 @@
             }
 
             items.sort((a, b) => a.date - b.date || a.title.localeCompare(b.title));
-            return items.slice(0, 12);
+            return items;
         }
 
         function updateNextFilingCard() {
@@ -2762,7 +2765,7 @@
             const [first, second] = dashboardDeadlines;
             if (!first) {
                 dateEl.textContent = '—';
-                detailEl.textContent = 'No upcoming deadlines in the next 90 days.';
+                detailEl.textContent = 'No upcoming deadlines in the next 30 days.';
                 return;
             }
 
@@ -2777,7 +2780,7 @@
             const title = document.getElementById('dashScheduleTitle');
             const today = startOfToday();
             if (kicker) kicker.textContent = `Live Schedule • Updated ${formatDeadlineDate(today)} ${today.getFullYear()}`;
-            if (title) title.textContent = 'Upcoming Statutory Deadlines';
+            if (title) title.textContent = 'Upcoming Statutory Deadlines (Next 30 Days)';
         }
 
         function deadlineBadge(date) {
