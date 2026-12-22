@@ -3,12 +3,70 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
     <url>
         <loc>https://maheshconsultancy.appkits.in/</loc>
-        <lastmod>2026-12-20</lastmod>
+        <lastmod>2026-12-22</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
         <image:image>
             <image:loc>https://maheshconsultancy.appkits.in/og-image.png</image:loc>
             <image:title>Mahesh Consultancy Services — Tax, GST and Accounting in Hyderabad</image:title>
+        </image:image>
+    </url>
+    <url>
+        <loc>https://maheshconsultancy.appkits.in/services/</loc>
+        <lastmod>2026-12-22</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.9</priority>
+    </url>
+    <url>
+        <loc>https://maheshconsultancy.appkits.in/services/income-tax-consultant-hyderabad/</loc>
+        <lastmod>2026-12-22</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://maheshconsultancy.appkits.in/services/gst-consultant-hyderabad/</loc>
+        <lastmod>2026-12-22</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://maheshconsultancy.appkits.in/services/accounting-bookkeeping-services-hyderabad/</loc>
+        <lastmod>2026-12-22</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://maheshconsultancy.appkits.in/services/payroll-epf-esic-services-hyderabad/</loc>
+        <lastmod>2026-12-22</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://maheshconsultancy.appkits.in/services/company-registration-secretarial-services-hyderabad/</loc>
+        <lastmod>2026-12-22</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://maheshconsultancy.appkits.in/services/business-planning-forecasting-hyderabad/</loc>
+        <lastmod>2026-12-22</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://maheshconsultancy.appkits.in/about/</loc>
+        <lastmod>2026-12-22</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://maheshconsultancy.appkits.in/linkedin/</loc>
+        <lastmod>2026-12-22</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.6</priority>
+        <image:image>
+            <image:loc>https://maheshconsultancy.appkits.in/linkedin/linkedin-og.png</image:loc>
+            <image:title>Mahesh Consultancy Services — LinkedIn Portal</image:title>
         </image:image>
     </url>
 </urlset>

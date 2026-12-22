@@ -3,7 +3,7 @@
 > Mahesh Consultancy Services is the professional desk of Y. Uma Mahesh, a Certified Accountant based in Hyderabad, Telangana. He provides accounting, taxation and corporate secretarial services to businesses and individuals across India through six service areas: Income Tax, GST and Other Indirect Taxes, Business Planning, Forecasting and Budgeting, Secretarial, Bookkeeping, and Other Services (EPF, ESIC, payroll and registrations).
 
 Canonical website: https://maheshconsultancy.appkits.in/
-Last updated: 2026-12-20
+Last updated: 2026-12-22
 Location: Hyderabad, Telangana, India • Service area: All over India
 Phone / WhatsApp: +91 9133095062
 Email: maheshconsvcs@gmail.com
@@ -17,6 +17,23 @@ Practitioner: Y. Uma Mahesh, Certified Accountant
 - Secretarial Services: incorporation of private limited, public limited, OPC and Section 8 companies, LLP formation, foreign subsidiaries/branch/liaison offices, ROC filings (AOC-4, MGT-7/7A, Form 8, Form 11), DIR-3 KYC, charge filings and statutory registers.
 - Book Keeping Services: day-to-day accounting, financial statements, MIS reporting, statutory returns, fixed asset registers and depreciation schedules.
 - Other Services: EPF and ESIC registration and monthly filings, payroll processing and profession tax, MSME Udyam, IEC, Telangana Shop & Establishment, net worth and turnover certificates, RERA compliance.
+
+## Service guide pages (Hyderabad)
+
+- All services: https://maheshconsultancy.appkits.in/services/ — Tax, GST, Accounting and Payroll Services in Hyderabad.
+- Income tax consultant in Hyderabad: https://maheshconsultancy.appkits.in/services/income-tax-consultant-hyderabad/ — ITR filing (ITR-1 to ITR-7), TDS/TCS, advance tax, tax audit, notices and 15CA/15CB.
+- GST consultant in Hyderabad: https://maheshconsultancy.appkits.in/services/gst-consultant-hyderabad/ — GST registration, GSTR-1/3B, GSTR-9/9C, ITC reconciliation, refunds, notices and audit support.
+- Accounting and bookkeeping services in Hyderabad: https://maheshconsultancy.appkits.in/services/accounting-bookkeeping-services-hyderabad/ — monthly books, financial statements, MIS, bank reconciliation and year-end support.
+- Payroll, EPF and ESIC services in Hyderabad: https://maheshconsultancy.appkits.in/services/payroll-epf-esic-services-hyderabad/ — monthly payroll, payslips, PF/ESIC registration and returns, profession tax and salary TDS.
+- Company registration and secretarial services in Hyderabad: https://maheshconsultancy.appkits.in/services/company-registration-secretarial-services-hyderabad/ — Pvt Ltd, OPC, LLP and Section 8 formation, ROC filings, DIR-3 KYC and statutory registers.
+- Business planning, forecasting and budgeting in Hyderabad: https://maheshconsultancy.appkits.in/services/business-planning-forecasting-hyderabad/ — business plans, budgets, cash-flow forecasts, CMA/project reports and valuation support.
+- About Y. Uma Mahesh: https://maheshconsultancy.appkits.in/about/ — practitioner profile, approach, languages (English, Hindi, Telugu) and location.
+
+## LinkedIn portal
+
+- URL: https://maheshconsultancy.appkits.in/linkedin/
+- A LinkedIn-focused landing portal with a practitioner profile card, the six service areas, an interactive starting-point finder for business owners, startups, salaried professionals, exporters, employers and NGOs, a lead form that opens WhatsApp or Gmail with the brief ready to send, a downloadable contact card (vCard), and share/copy tools for LinkedIn.
+- Links to the main website's compliance calendar, financial calculators, compliance dashboard and statutory repository.
 
 ## Online tools on the website
 
