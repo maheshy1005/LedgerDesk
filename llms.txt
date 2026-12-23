@@ -32,6 +32,7 @@ Practitioner: Y. Uma Mahesh, Certified Accountant
 ## LinkedIn portal
 
 - URL: https://maheshconsultancy.appkits.in/linkedin/
+- LinkedIn company page: https://www.linkedin.com/company/mahesh-consultancy-services/
 - A LinkedIn-focused landing portal with a practitioner profile card, the six service areas, an interactive starting-point finder for business owners, startups, salaried professionals, exporters, employers and NGOs, a lead form that opens WhatsApp or Gmail with the brief ready to send, a downloadable contact card (vCard), and share/copy tools for LinkedIn.
 - Links to the main website's compliance calendar, financial calculators, compliance dashboard and statutory repository.
 
