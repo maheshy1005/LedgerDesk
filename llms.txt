@@ -3,7 +3,7 @@
 > Mahesh Consultancy Services is the professional desk of Y. Uma Mahesh, a Certified Accountant based in Hyderabad, Telangana. He provides accounting, taxation and corporate secretarial services to businesses and individuals across India through six service areas: Income Tax, GST and Other Indirect Taxes, Business Planning, Forecasting and Budgeting, Secretarial, Bookkeeping, and Other Services (EPF, ESIC, payroll and registrations).
 
 Canonical website: https://maheshconsultancy.appkits.in/
-Last updated: 2026-12-22
+Last updated: 2026-12-24
 Location: Hyderabad, Telangana, India • Service area: All over India
 Phone / WhatsApp: +91 9133095062
 Email: maheshconsvcs@gmail.com
@@ -11,7 +11,7 @@ Practitioner: Y. Uma Mahesh, Certified Accountant
 
 ## Service areas
 
-- Income Tax Services: ITR filing (ITR-1 to ITR-7), TDS/TCS returns (24Q, 26Q, 27Q, 27EQ), Form 16/16A, advance tax, tax planning and regime comparison, scrutiny and faceless assessment representation, 15CA/15CB, trust registration under 12AB and 80G.
+- Income Tax Services: ITR filing (ITR-1 to ITR-7), TDS/TCS returns (24Q/138, 26Q/140, 27Q/144, 27EQ/143), Form 16/130 and 16A/131, advance tax, tax planning and regime comparison, scrutiny and faceless assessment representation, 15CA/145 and 15CB/146, trust registration under 12AB and 80G.
 - GST and Other Indirect Taxes: GST registration and amendment, GSTR-1, GSTR-3B, CMP-08, GSTR-9/9C, ITC and GSTR-2B reconciliation, GST audit, show cause notice and appeal representation, export refunds, e-way bill and e-invoicing advisory.
 - Business Planning, Forecasting and Budgeting: business plans, budgets, cash-flow forecasts, feasibility studies, CMA/project reports for bank finance, business valuation, capital structuring, restructuring and due diligence.
 - Secretarial Services: incorporation of private limited, public limited, OPC and Section 8 companies, LLP formation, foreign subsidiaries/branch/liaison offices, ROC filings (AOC-4, MGT-7/7A, Form 8, Form 11), DIR-3 KYC, charge filings and statutory registers.
@@ -21,7 +21,7 @@ Practitioner: Y. Uma Mahesh, Certified Accountant
 ## Service guide pages (Hyderabad)
 
 - All services: https://maheshconsultancy.appkits.in/services/ — Tax, GST, Accounting and Payroll Services in Hyderabad.
-- Income tax consultant in Hyderabad: https://maheshconsultancy.appkits.in/services/income-tax-consultant-hyderabad/ — ITR filing (ITR-1 to ITR-7), TDS/TCS, advance tax, tax audit, notices and 15CA/15CB.
+- Income tax consultant in Hyderabad: https://maheshconsultancy.appkits.in/services/income-tax-consultant-hyderabad/ — ITR filing (ITR-1 to ITR-7), TDS/TCS, advance tax, tax audit, notices and 15CA/145 and 15CB/146.
 - GST consultant in Hyderabad: https://maheshconsultancy.appkits.in/services/gst-consultant-hyderabad/ — GST registration, GSTR-1/3B, GSTR-9/9C, ITC reconciliation, refunds, notices and audit support.
 - Accounting and bookkeeping services in Hyderabad: https://maheshconsultancy.appkits.in/services/accounting-bookkeeping-services-hyderabad/ — monthly books, financial statements, MIS, bank reconciliation and year-end support.
 - Payroll, EPF and ESIC services in Hyderabad: https://maheshconsultancy.appkits.in/services/payroll-epf-esic-services-hyderabad/ — monthly payroll, payslips, PF/ESIC registration and returns, profession tax and salary TDS.
