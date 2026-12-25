@@ -2225,9 +2225,14 @@
                 <button type="button" id="modalCallbackBtn" class="px-4 py-2.5 rounded-xl bg-navy-900 text-white text-xs font-bold hover:bg-navy-800 transition">
                     Request Consultation
                 </button>
-                <a id="modalWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-emerald-600 text-white text-xs font-bold hover:bg-emerald-500 transition inline-flex items-center gap-1.5">
-                    <i class="fa-brands fa-whatsapp text-sm"></i> Enquire on WhatsApp (+91 9133095062)
-                </a>
+                <div class="flex flex-wrap items-center gap-2">
+                    <a id="modalEmailBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary px-4 py-2.5 text-xs">
+                        <i class="fa-solid fa-envelope text-sm" aria-hidden="true"></i> Email Enquiry
+                    </a>
+                    <a id="modalWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-emerald-600 text-white text-xs font-bold hover:bg-emerald-500 transition inline-flex items-center gap-1.5">
+                        <i class="fa-brands fa-whatsapp text-sm" aria-hidden="true"></i> WhatsApp (+91 9133095062)
+                    </a>
+                </div>
             </div>
         </div>
     </div>
@@ -2869,6 +2874,9 @@
                 openCallbackModal(srv.title);
             };
             document.getElementById('modalWhatsappBtn').href = `https://wa.me/919133095062?text=${encodeURIComponent('Hello Mahesh Consultancy Services, I would like to enquire about: ' + srv.title)}`;
+            const mailSubject = encodeURIComponent(`Enquiry: ${srv.title} - Mahesh Consultancy Services`);
+            const mailBody = encodeURIComponent(`Hello Y. Uma Mahesh,\n\nI would like to enquire about: ${srv.title}.\n\nPlease share the next steps.\n\nName:\nMobile:\n`);
+            document.getElementById('modalEmailBtn').href = `https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=maheshconsvcs%40gmail.com&su=${mailSubject}&body=${mailBody}`;
             document.getElementById('serviceModal').classList.remove('hidden');
             if (openIdx !== null) toggleServiceItem(key, Number(openIdx));
         }
