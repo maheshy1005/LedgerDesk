@@ -936,26 +936,26 @@
             <a href="#home" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
                 <i class="fa-solid fa-house w-4 text-center text-slate-400 text-xs"></i> Home
             </a>
-            <a href="#services" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
-                <i class="fa-solid fa-briefcase w-4 text-center text-slate-400 text-xs"></i> Services
-            </a>
             <a href="#about" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
                 <i class="fa-solid fa-user w-4 text-center text-slate-400 text-xs"></i> About
             </a>
-            <a href="#query" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
-                <i class="fa-solid fa-comments-dollar w-4 text-center text-slate-400 text-xs"></i> Advisory Desk
-            </a>
-            <a href="#calendar" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
-                <i class="fa-solid fa-calendar-days w-4 text-center text-slate-400 text-xs"></i> Calendar
+            <a href="#services" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
+                <i class="fa-solid fa-briefcase w-4 text-center text-slate-400 text-xs"></i> Services
             </a>
             <a href="#dashboard" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
                 <i class="fa-solid fa-gauge-high w-4 text-center text-slate-400 text-xs"></i> Dashboard
+            </a>
+            <a href="#calendar" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
+                <i class="fa-solid fa-calendar-days w-4 text-center text-slate-400 text-xs"></i> Calendar
             </a>
             <a href="#knowledge-bank" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
                 <i class="fa-solid fa-book-open w-4 text-center text-slate-400 text-xs"></i> Knowledge Bank
             </a>
             <a href="#statutory-repository" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
                 <i class="fa-solid fa-scale-balanced w-4 text-center text-slate-400 text-xs"></i> Statutory Repository
+            </a>
+            <a href="#query" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
+                <i class="fa-solid fa-comments-dollar w-4 text-center text-slate-400 text-xs"></i> Advisory Desk
             </a>
             <a href="#faq" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
                 <i class="fa-solid fa-circle-question w-4 text-center text-slate-400 text-xs"></i> FAQs
@@ -1089,6 +1089,11 @@
                         </div>
                     </div>
 
+
+                    <a href="#dashboard" class="hover:text-pink-700 transition-colors py-2 inline-flex items-center gap-1.5">
+                        Dashboard
+                    </a>
+                    <a href="#calendar" class="hover:text-pink-700 transition-colors py-2">Calendar</a>
                     <!-- Knowledge Bank Dropdown -->
                     <div class="relative mega-group">
                         <a href="#knowledge-bank" class="hover:text-pink-700 transition-colors py-7 inline-flex items-center gap-1">
@@ -1100,13 +1105,8 @@
                             <a href="#statutory-repository" onclick="switchDirectoryCategory('all')" class="block px-3 py-2 rounded-xl hover:bg-pink-50/70 text-xs font-bold text-navy-900">Statutory Repository</a>
                         </div>
                     </div>
-
-                    <a href="#calendar" class="hover:text-pink-700 transition-colors py-2">Calendar</a>
-                    <a href="#dashboard" class="hover:text-pink-700 transition-colors py-2 inline-flex items-center gap-1.5">
-                        Dashboard
-                    </a>
-                    <a href="#faq" class="hover:text-pink-700 transition-colors py-2">FAQs</a>
                     <a href="#query" class="hover:text-pink-700 transition-colors py-2">Query</a>
+                    <a href="#faq" class="hover:text-pink-700 transition-colors py-2">FAQs</a>
                     <a href="#contact" class="hover:text-pink-700 transition-colors py-2">Contact</a>
                 </nav>
 
@@ -1122,13 +1122,13 @@
         <!-- Mobile Drawer -->
         <div id="mobileMenuDrawer" class="hidden min-[1100px]:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-xl max-h-[82vh] overflow-y-auto">
             <a href="#home" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Home</a>
-            <a href="#services" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Services (All 6 Service Areas)</a>
             <a href="#about" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">About &amp; Core Values</a>
-            <a href="#query" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Submit Query</a>
-            <a href="#calendar" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">12-Month Compliance Calendar</a>
+            <a href="#services" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Services (All 6 Service Areas)</a>
             <a href="#dashboard" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Compliance Dashboard</a>
+            <a href="#calendar" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">12-Month Compliance Calendar</a>
             <a href="#knowledge-bank" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Knowledge Bank &amp; Calculators</a>
             <a href="#statutory-repository" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Statutory Repository</a>
+            <a href="#query" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Submit Query</a>
             <a href="#faq" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">FAQs</a>
             <a href="#contact" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Contact</a>
         </div>
@@ -1356,6 +1356,188 @@
                         <p>EPF &amp; ESIC Registrations/Filings, Monthly Payroll, MSME Udyam, IEC Code, Shop &amp; Establishment, RERA, FEMA &amp; Net Worth Certificates.</p>
                         <div class="pt-1 service-link">View All Sub-Services &rarr;</div>
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. SERVICES & COMPLIANCE DASHBOARD (#dashboard) -->
+    <section id="dashboard" class="soft-dash text-slate-800 border-b border-blue-100" aria-labelledby="dashboard-heading">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="section-head flex flex-col md:flex-row md:items-end justify-between gap-3 border-b border-slate-200 pb-3">
+                <div>
+                    <span class="section-kicker"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i> Services Workspace</span>
+                    <h2 id="dashboard-heading" class="section-title">Services &amp; Compliance Dashboard</h2>
+                    <p class="section-lead mt-1.5 max-w-2xl">
+                        Track upcoming statutory filings, due dates and the documents needed for each service area.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Live Service KPI Strip -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 mb-4">
+                <div class="dash-card p-4">
+                    <div class="flex items-center justify-between text-[11px] text-slate-600 font-bold">
+                        <span>Next Critical Filing</span>
+                        <i class="fa-solid fa-calendar-check text-gold-600" aria-hidden="true"></i>
+                    </div>
+                    <div id="nextFilingDate" class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1.5">—</div>
+                    <div id="nextFilingDetail" class="text-[11px] text-gold-600 mt-1">Calculating the next deadline…</div>
+                </div>
+                <div class="dash-card p-4">
+                    <div class="flex items-center justify-between text-[11px] text-slate-600 font-bold">
+                        <span>Active Service Areas</span>
+                        <i class="fa-solid fa-layer-group text-pink-700" aria-hidden="true"></i>
+                    </div>
+                    <div class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1.5">06 Services</div>
+                    <div class="text-[11px] text-emerald-700 mt-1 leading-relaxed">Income tax, GST and other indirect taxes, business planning, secretarial, bookkeeping and other services</div>
+                </div>
+                <div class="dash-card p-4">
+                    <div class="flex items-center justify-between text-[11px] text-slate-600 font-bold">
+                        <span>Practitioner Desk</span>
+                        <i class="fa-solid fa-user-tie text-pink-700" aria-hidden="true"></i>
+                    </div>
+                    <div class="text-lg sm:text-xl font-extrabold text-navy-900 mt-2">Y. UMA MAHESH</div>
+                    <div class="text-[11px] text-slate-600 mt-1">+91 9133095062 &bull; Hyderabad</div>
+                </div>
+            </div>
+
+            <!-- Main Dashboard: Live Tracker &amp; Readiness Checklist -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+                <!-- Left 7 Cols: Deadlines &amp; Interactive Filter -->
+                <div class="dash-card lg:col-span-7 p-4 sm:p-5 space-y-3.5">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 border-b border-slate-200 pb-3">
+                        <div>
+                            <span id="dashScheduleKicker" class="text-[10px] font-extrabold tracking-wider text-pink-700">Live Schedule</span>
+                            <h3 id="dashScheduleTitle" class="text-base sm:text-lg font-extrabold text-navy-900 mt-0.5">Upcoming Statutory Deadlines</h3>
+                        </div>
+                        <div class="flex flex-wrap gap-1.5" id="dashFilterBar">
+                            <button type="button" onclick="filterDashboardDeadlines('ALL')" data-dash-filter="ALL" class="dash-filter-btn is-active">All</button>
+                            <button type="button" onclick="filterDashboardDeadlines('TAX')" data-dash-filter="TAX" class="dash-filter-btn">Tax/TDS</button>
+                            <button type="button" onclick="filterDashboardDeadlines('GST')" data-dash-filter="GST" class="dash-filter-btn">GST</button>
+                            <button type="button" onclick="filterDashboardDeadlines('PAYROLL')" data-dash-filter="PAYROLL" class="dash-filter-btn">PF/ESIC</button>
+                        </div>
+                    </div>
+
+                    <div id="dashDeadlinesList" class="deadlines-scroll space-y-2 text-xs" data-scrollable></div>
+
+                    <div class="pt-0.5 flex flex-wrap gap-2">
+                        <button type="button" onclick="openCallbackModal('Compliance Health Review')" class="btn-secondary flex-1 text-xs py-2.5 px-3">
+                            Schedule Compliance Review
+                        </button>
+                        <a href="https://wa.me/919133095062?text=Hello%20Y.%20Uma%20Mahesh,%20I%20would%20like%20to%20review%20my%20entity's%20compliance%20status." target="_blank" rel="noopener noreferrer" class="btn-wa flex-1 text-xs py-2.5 px-3">
+                            <i class="fa-brands fa-whatsapp text-sm" aria-hidden="true"></i> Message Practitioner
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right 5 Cols: Service Readiness &amp; Client Document Checklist -->
+                <div class="dash-card lg:col-span-5 p-4 sm:p-5 space-y-3.5">
+                    <div class="flex items-center justify-between border-b border-slate-200 pb-3">
+                        <div>
+                            <span class="text-[10px] font-extrabold tracking-wider text-pink-700">FY 2026–27 Readiness</span>
+                            <h3 class="text-base sm:text-lg font-extrabold text-navy-900 mt-0.5">Service &amp; Document Checklist</h3>
+                        </div>
+                        <a href="#calendar" class="text-[11px] font-bold text-pink-700 hover:underline whitespace-nowrap">Full Calendar &rarr;</a>
+                    </div>
+
+                    <div class="space-y-2 text-xs dash-checklist-scroll" data-scrollable>
+                        <div class="card-soft p-3">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="font-bold text-navy-900">Income Tax &amp; TDS</span>
+                                <span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 border border-slate-200 font-bold text-[10px]">Monthly &amp; Quarterly</span>
+                            </div>
+                            <p class="text-slate-600 mt-1 text-[11px] leading-relaxed">Challan 281, advance tax instalments, Form 26AS/168 and AIS reconciliation and belated or revised ITRs.</p>
+                        </div>
+                        <div class="card-soft p-3">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="font-bold text-navy-900">GST &amp; Indirect Taxes</span>
+                                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 border border-slate-200 font-bold text-[10px]">Monthly &amp; Annual</span>
+                            </div>
+                            <p class="text-slate-600 mt-1 text-[11px] leading-relaxed">GSTR-1, GSTR-3B, GSTR-2B ITC matching, and annual GSTR-9/9C reconciliation.</p>
+                        </div>
+                        <div class="card-soft p-3">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="font-bold text-navy-900">Payroll, PF &amp; ESIC</span>
+                                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 border border-slate-200 font-bold text-[10px]">Monthly</span>
+                            </div>
+                            <p class="text-slate-600 mt-1 text-[11px] leading-relaxed">Monthly attendance, salary registers, EPF ECR and ESIC contributions.</p>
+                        </div>
+                        <div class="card-soft p-3">
+                            <div class="flex items-center justify-between gap-2">
+                                <span class="font-bold text-navy-900">Secretarial, Business Planning &amp; Bookkeeping</span>
+                                <span class="px-2 py-0.5 rounded bg-indigo-100 text-indigo-800 border border-slate-200 font-bold text-[10px]">Ongoing</span>
+                            </div>
+                            <p class="text-slate-600 mt-1 text-[11px] leading-relaxed">ROC/MCA filings, CMA/project reports, MIS statements, and monthly ledger reconciliations.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. INTERACTIVE 12-MONTH STATUTORY COMPLIANCE CALENDAR (#calendar) -->
+    <section id="calendar" class="bg-slate-100 border-b border-slate-200" aria-labelledby="calendar-heading">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="section-head flex flex-col md:flex-row md:items-end justify-between gap-3">
+                <div>
+                    <span class="section-kicker"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Never Miss a Statutory Deadline</span>
+                    <h2 id="calendar-heading" class="section-title">Monthly Statutory Compliance Calendar</h2>
+                    <p class="section-lead mt-1.5 max-w-2xl">
+                        Explore monthly recurring obligations and month-specific due dates across GST, Income Tax/TDS, PF/ESIC Payroll, and ROC/MCA filings.
+                    </p>
+                </div>
+                <div class="text-[11px] bg-white border border-slate-200 px-3 py-1.5 rounded-lg text-slate-700 font-semibold self-start md:self-auto shadow-2xs shrink-0 sm:whitespace-nowrap">
+                    <i class="fa-solid fa-circle-check text-emerald-600 mr-1.5"></i> Vetted Statutory Schedule (FY 2026–27) &bull; Updated Dec 9, 2026
+                </div>
+            </div>
+
+            <!-- Month Selector Tabs -->
+            <div class="bg-white p-1.5 rounded-xl border border-slate-200 shadow-2xs mb-3">
+                <div id="monthTabs" class="grid grid-cols-3 sm:grid-cols-6 lg:grid-cols-12 gap-1.5"></div>
+            </div>
+
+            <!-- Category Filters & Recurring Toggle -->
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 mb-3">
+                <div id="categoryFilters" class="flex flex-wrap items-center gap-2">
+                    <button type="button" onclick="setCalendarCategory('ALL')" data-cat="ALL" class="cat-btn bg-navy-900 text-white px-3.5 py-2 rounded-xl text-xs font-bold transition-all">All Filings</button>
+                    <button type="button" onclick="setCalendarCategory('GST')" data-cat="GST" class="cat-btn bg-white hover:bg-slate-200 text-slate-700 border border-slate-200 px-3.5 py-2 rounded-xl text-xs font-bold transition-all">GST</button>
+                    <button type="button" onclick="setCalendarCategory('TAX')" data-cat="TAX" class="cat-btn bg-white hover:bg-slate-200 text-slate-700 border border-slate-200 px-3.5 py-2 rounded-xl text-xs font-bold transition-all">Income Tax / TDS</button>
+                    <button type="button" onclick="setCalendarCategory('PAYROLL')" data-cat="PAYROLL" class="cat-btn bg-white hover:bg-slate-200 text-slate-700 border border-slate-200 px-3.5 py-2 rounded-xl text-xs font-bold transition-all">Payroll (PF &amp; ESIC)</button>
+                    <button type="button" onclick="setCalendarCategory('ROC')" data-cat="ROC" class="cat-btn bg-white hover:bg-slate-200 text-slate-700 border border-slate-200 px-3.5 py-2 rounded-xl text-xs font-bold transition-all">ROC / Annual</button>
+                </div>
+
+                <label class="inline-flex items-center gap-2.5 cursor-pointer text-[11px] font-bold text-slate-700 bg-white border border-slate-200 px-3 py-2 rounded-lg select-none shadow-2xs">
+                    <input type="checkbox" id="toggleRecurring" checked onchange="renderComplianceCalendar()" class="rounded text-navy-900 focus:ring-navy-900 w-4 h-4">
+                    <span>Include Recurring Monthly Deadlines</span>
+                </label>
+            </div>
+
+            <!-- Active Month Table -->
+            <div class="bg-navy-900 text-white px-4 py-3 rounded-t-xl flex flex-col sm:flex-row sm:items-center justify-between gap-1.5">
+                <div class="flex items-center gap-2.5">
+                    <i class="fa-regular fa-calendar text-gold-400 text-base"></i>
+                    <span id="selectedMonthTitle" class="font-bold text-sm sm:text-base tracking-wide">November Statutory Compliance Schedule</span>
+                </div>
+                <span id="complianceCountBadge" class="text-[11px] bg-white/10 text-gold-400 border border-white/20 px-3 py-1 rounded-full font-bold self-start sm:self-auto">
+                    Showing all deadlines
+                </span>
+            </div>
+
+            <div class="border border-t-0 border-slate-200 rounded-b-xl overflow-hidden shadow-sm bg-white">
+                <div class="calendar-scroll" data-scrollable>
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-slate-50 border-b border-slate-200 text-[11px] font-extrabold tracking-wider text-slate-500">
+                                <th class="py-3.5 px-4 w-36">Due Date</th>
+                                <th class="py-3.5 px-4">Compliance / Form Name</th>
+                                <th class="py-3.5 px-4 w-40">Category</th>
+                                <th class="py-3.5 px-4">Applicable To</th>
+                                <th class="py-3.5 px-4 text-right w-44">Direct Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="calendarTableBody" class="divide-y divide-slate-100 text-sm"></tbody>
+                    </table>
                 </div>
             </div>
         </div>
@@ -1663,323 +1845,6 @@
         </div>
     </section>
 
-    <!-- 7. INTERACTIVE 12-MONTH STATUTORY COMPLIANCE CALENDAR (#calendar) -->
-    <section id="calendar" class="bg-slate-100 border-b border-slate-200" aria-labelledby="calendar-heading">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="section-head flex flex-col md:flex-row md:items-end justify-between gap-3">
-                <div>
-                    <span class="section-kicker"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Never Miss a Statutory Deadline</span>
-                    <h2 id="calendar-heading" class="section-title">Monthly Statutory Compliance Calendar</h2>
-                    <p class="section-lead mt-1.5 max-w-2xl">
-                        Explore monthly recurring obligations and month-specific due dates across GST, Income Tax/TDS, PF/ESIC Payroll, and ROC/MCA filings.
-                    </p>
-                </div>
-                <div class="text-[11px] bg-white border border-slate-200 px-3 py-1.5 rounded-lg text-slate-700 font-semibold self-start md:self-auto shadow-2xs shrink-0 sm:whitespace-nowrap">
-                    <i class="fa-solid fa-circle-check text-emerald-600 mr-1.5"></i> Vetted Statutory Schedule (FY 2026–27) &bull; Updated Dec 9, 2026
-                </div>
-            </div>
-
-            <!-- Month Selector Tabs -->
-            <div class="bg-white p-1.5 rounded-xl border border-slate-200 shadow-2xs mb-3">
-                <div id="monthTabs" class="grid grid-cols-3 sm:grid-cols-6 lg:grid-cols-12 gap-1.5"></div>
-            </div>
-
-            <!-- Category Filters & Recurring Toggle -->
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 mb-3">
-                <div id="categoryFilters" class="flex flex-wrap items-center gap-2">
-                    <button type="button" onclick="setCalendarCategory('ALL')" data-cat="ALL" class="cat-btn bg-navy-900 text-white px-3.5 py-2 rounded-xl text-xs font-bold transition-all">All Filings</button>
-                    <button type="button" onclick="setCalendarCategory('GST')" data-cat="GST" class="cat-btn bg-white hover:bg-slate-200 text-slate-700 border border-slate-200 px-3.5 py-2 rounded-xl text-xs font-bold transition-all">GST</button>
-                    <button type="button" onclick="setCalendarCategory('TAX')" data-cat="TAX" class="cat-btn bg-white hover:bg-slate-200 text-slate-700 border border-slate-200 px-3.5 py-2 rounded-xl text-xs font-bold transition-all">Income Tax / TDS</button>
-                    <button type="button" onclick="setCalendarCategory('PAYROLL')" data-cat="PAYROLL" class="cat-btn bg-white hover:bg-slate-200 text-slate-700 border border-slate-200 px-3.5 py-2 rounded-xl text-xs font-bold transition-all">Payroll (PF &amp; ESIC)</button>
-                    <button type="button" onclick="setCalendarCategory('ROC')" data-cat="ROC" class="cat-btn bg-white hover:bg-slate-200 text-slate-700 border border-slate-200 px-3.5 py-2 rounded-xl text-xs font-bold transition-all">ROC / Annual</button>
-                </div>
-
-                <label class="inline-flex items-center gap-2.5 cursor-pointer text-[11px] font-bold text-slate-700 bg-white border border-slate-200 px-3 py-2 rounded-lg select-none shadow-2xs">
-                    <input type="checkbox" id="toggleRecurring" checked onchange="renderComplianceCalendar()" class="rounded text-navy-900 focus:ring-navy-900 w-4 h-4">
-                    <span>Include Recurring Monthly Deadlines</span>
-                </label>
-            </div>
-
-            <!-- Active Month Table -->
-            <div class="bg-navy-900 text-white px-4 py-3 rounded-t-xl flex flex-col sm:flex-row sm:items-center justify-between gap-1.5">
-                <div class="flex items-center gap-2.5">
-                    <i class="fa-regular fa-calendar text-gold-400 text-base"></i>
-                    <span id="selectedMonthTitle" class="font-bold text-sm sm:text-base tracking-wide">November Statutory Compliance Schedule</span>
-                </div>
-                <span id="complianceCountBadge" class="text-[11px] bg-white/10 text-gold-400 border border-white/20 px-3 py-1 rounded-full font-bold self-start sm:self-auto">
-                    Showing all deadlines
-                </span>
-            </div>
-
-            <div class="border border-t-0 border-slate-200 rounded-b-xl overflow-hidden shadow-sm bg-white">
-                <div class="calendar-scroll" data-scrollable>
-                    <table class="w-full text-left border-collapse">
-                        <thead>
-                            <tr class="bg-slate-50 border-b border-slate-200 text-[11px] font-extrabold tracking-wider text-slate-500">
-                                <th class="py-3.5 px-4 w-36">Due Date</th>
-                                <th class="py-3.5 px-4">Compliance / Form Name</th>
-                                <th class="py-3.5 px-4 w-40">Category</th>
-                                <th class="py-3.5 px-4">Applicable To</th>
-                                <th class="py-3.5 px-4 text-right w-44">Direct Action</th>
-                            </tr>
-                        </thead>
-                        <tbody id="calendarTableBody" class="divide-y divide-slate-100 text-sm"></tbody>
-                    </table>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 8. SERVICES & COMPLIANCE DASHBOARD (#dashboard) -->
-    <section id="dashboard" class="soft-dash text-slate-800 border-b border-blue-100" aria-labelledby="dashboard-heading">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="section-head flex flex-col md:flex-row md:items-end justify-between gap-3 border-b border-slate-200 pb-3">
-                <div>
-                    <span class="section-kicker"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i> Services Workspace</span>
-                    <h2 id="dashboard-heading" class="section-title">Services &amp; Compliance Dashboard</h2>
-                    <p class="section-lead mt-1.5 max-w-2xl">
-                        Track upcoming statutory filings, due dates and the documents needed for each service area.
-                    </p>
-                </div>
-            </div>
-
-            <!-- Live Service KPI Strip -->
-            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 mb-4">
-                <div class="dash-card p-4">
-                    <div class="flex items-center justify-between text-[11px] text-slate-600 font-bold">
-                        <span>Next Critical Filing</span>
-                        <i class="fa-solid fa-calendar-check text-gold-600" aria-hidden="true"></i>
-                    </div>
-                    <div id="nextFilingDate" class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1.5">—</div>
-                    <div id="nextFilingDetail" class="text-[11px] text-gold-600 mt-1">Calculating the next deadline…</div>
-                </div>
-                <div class="dash-card p-4">
-                    <div class="flex items-center justify-between text-[11px] text-slate-600 font-bold">
-                        <span>Active Service Areas</span>
-                        <i class="fa-solid fa-layer-group text-pink-700" aria-hidden="true"></i>
-                    </div>
-                    <div class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1.5">06 Services</div>
-                    <div class="text-[11px] text-emerald-700 mt-1 leading-relaxed">Income tax, GST and other indirect taxes, business planning, secretarial, bookkeeping and other services</div>
-                </div>
-                <div class="dash-card p-4">
-                    <div class="flex items-center justify-between text-[11px] text-slate-600 font-bold">
-                        <span>Practitioner Desk</span>
-                        <i class="fa-solid fa-user-tie text-pink-700" aria-hidden="true"></i>
-                    </div>
-                    <div class="text-lg sm:text-xl font-extrabold text-navy-900 mt-2">Y. UMA MAHESH</div>
-                    <div class="text-[11px] text-slate-600 mt-1">+91 9133095062 &bull; Hyderabad</div>
-                </div>
-            </div>
-
-            <!-- Main Dashboard: Live Tracker &amp; Readiness Checklist -->
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
-                <!-- Left 7 Cols: Deadlines &amp; Interactive Filter -->
-                <div class="dash-card lg:col-span-7 p-4 sm:p-5 space-y-3.5">
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 border-b border-slate-200 pb-3">
-                        <div>
-                            <span id="dashScheduleKicker" class="text-[10px] font-extrabold tracking-wider text-pink-700">Live Schedule</span>
-                            <h3 id="dashScheduleTitle" class="text-base sm:text-lg font-extrabold text-navy-900 mt-0.5">Upcoming Statutory Deadlines</h3>
-                        </div>
-                        <div class="flex flex-wrap gap-1.5" id="dashFilterBar">
-                            <button type="button" onclick="filterDashboardDeadlines('ALL')" data-dash-filter="ALL" class="dash-filter-btn is-active">All</button>
-                            <button type="button" onclick="filterDashboardDeadlines('TAX')" data-dash-filter="TAX" class="dash-filter-btn">Tax/TDS</button>
-                            <button type="button" onclick="filterDashboardDeadlines('GST')" data-dash-filter="GST" class="dash-filter-btn">GST</button>
-                            <button type="button" onclick="filterDashboardDeadlines('PAYROLL')" data-dash-filter="PAYROLL" class="dash-filter-btn">PF/ESIC</button>
-                        </div>
-                    </div>
-
-                    <div id="dashDeadlinesList" class="deadlines-scroll space-y-2 text-xs" data-scrollable></div>
-
-                    <div class="pt-0.5 flex flex-wrap gap-2">
-                        <button type="button" onclick="openCallbackModal('Compliance Health Review')" class="btn-secondary flex-1 text-xs py-2.5 px-3">
-                            Schedule Compliance Review
-                        </button>
-                        <a href="https://wa.me/919133095062?text=Hello%20Y.%20Uma%20Mahesh,%20I%20would%20like%20to%20review%20my%20entity's%20compliance%20status." target="_blank" rel="noopener noreferrer" class="btn-wa flex-1 text-xs py-2.5 px-3">
-                            <i class="fa-brands fa-whatsapp text-sm" aria-hidden="true"></i> Message Practitioner
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Right 5 Cols: Service Readiness &amp; Client Document Checklist -->
-                <div class="dash-card lg:col-span-5 p-4 sm:p-5 space-y-3.5">
-                    <div class="flex items-center justify-between border-b border-slate-200 pb-3">
-                        <div>
-                            <span class="text-[10px] font-extrabold tracking-wider text-pink-700">FY 2026–27 Readiness</span>
-                            <h3 class="text-base sm:text-lg font-extrabold text-navy-900 mt-0.5">Service &amp; Document Checklist</h3>
-                        </div>
-                        <a href="#calendar" class="text-[11px] font-bold text-pink-700 hover:underline whitespace-nowrap">Full Calendar &rarr;</a>
-                    </div>
-
-                    <div class="space-y-2 text-xs dash-checklist-scroll" data-scrollable>
-                        <div class="card-soft p-3">
-                            <div class="flex items-center justify-between gap-2">
-                                <span class="font-bold text-navy-900">Income Tax &amp; TDS</span>
-                                <span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 border border-slate-200 font-bold text-[10px]">Monthly &amp; Quarterly</span>
-                            </div>
-                            <p class="text-slate-600 mt-1 text-[11px] leading-relaxed">Challan 281, advance tax instalments, Form 26AS/168 and AIS reconciliation and belated or revised ITRs.</p>
-                        </div>
-                        <div class="card-soft p-3">
-                            <div class="flex items-center justify-between gap-2">
-                                <span class="font-bold text-navy-900">GST &amp; Indirect Taxes</span>
-                                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 border border-slate-200 font-bold text-[10px]">Monthly &amp; Annual</span>
-                            </div>
-                            <p class="text-slate-600 mt-1 text-[11px] leading-relaxed">GSTR-1, GSTR-3B, GSTR-2B ITC matching, and annual GSTR-9/9C reconciliation.</p>
-                        </div>
-                        <div class="card-soft p-3">
-                            <div class="flex items-center justify-between gap-2">
-                                <span class="font-bold text-navy-900">Payroll, PF &amp; ESIC</span>
-                                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 border border-slate-200 font-bold text-[10px]">Monthly</span>
-                            </div>
-                            <p class="text-slate-600 mt-1 text-[11px] leading-relaxed">Monthly attendance, salary registers, EPF ECR and ESIC contributions.</p>
-                        </div>
-                        <div class="card-soft p-3">
-                            <div class="flex items-center justify-between gap-2">
-                                <span class="font-bold text-navy-900">Secretarial, Business Planning &amp; Bookkeeping</span>
-                                <span class="px-2 py-0.5 rounded bg-indigo-100 text-indigo-800 border border-slate-200 font-bold text-[10px]">Ongoing</span>
-                            </div>
-                            <p class="text-slate-600 mt-1 text-[11px] leading-relaxed">ROC/MCA filings, CMA/project reports, MIS statements, and monthly ledger reconciliations.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FAQ: TAX & ACCOUNTING (#faq) -->
-    <section id="faq" class="border-b border-slate-200" aria-labelledby="faq-heading">
-        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center section-head mb-4">
-                <span class="section-kicker justify-center"><i class="fa-solid fa-circle-question" aria-hidden="true"></i> Frequently Asked Questions</span>
-                <h2 id="faq-heading" class="section-title">Tax &amp; Accounting FAQs</h2>
-                <p class="section-lead mt-1.5 max-w-2xl mx-auto">Quick answers on GST, TDS, income tax, audit and company compliance in India. This is general information, not advice for your specific case; due dates and rates change, so please confirm current rules before acting.</p>
-            </div>
-            <div class="faq-scroll" data-scrollable>
-            <div class="faq-grid">
-                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
-                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
-                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">What is the difference between bookkeeping, accounting and auditing?</h3>
-                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
-                        </summary>
-                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
-                            <p>Bookkeeping is the day-to-day recording of transactions (sales, purchases, receipts, payments) in books such as Tally. Accounting uses those records to prepare financial statements like the profit and loss account and balance sheet. Auditing is an independent examination of those statements by a qualified professional to give assurance that they present a true and fair view. Small businesses often need bookkeeping and accounting every month, while an audit is needed only when the law or a lender requires it.</p>
-                        </div>
-                    </details>
-                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
-                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
-                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">Who needs to register for GST in India?</h3>
-                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
-                        </summary>
-                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
-                            <p>Registration is generally mandatory once aggregate turnover crosses the prescribed threshold (commonly Rs 40 lakh for suppliers of goods and Rs 20 lakh for suppliers of services, with lower limits in some special-category states). Certain businesses must register regardless of turnover, such as those making taxable inter-state supplies of goods, e-commerce operators and sellers, and casual taxable persons. Thresholds and rules can change, so confirm your position before you start charging GST.</p>
-                        </div>
-                    </details>
-                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
-                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
-                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">What are the regular GST return due dates?</h3>
-                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
-                        </summary>
-                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
-                            <p>For regular monthly filers, GSTR-1 (outward supplies) is generally due by the 11th and GSTR-3B (summary return and tax payment) by the 20th of the following month. Taxpayers under the quarterly (QRMP) scheme follow different dates, and an annual return (GSTR-9/9C where applicable) is filed after year-end. Late filing attracts fees and interest, so keep an eye on the 12-month compliance calendar on this website.</p>
-                        </div>
-                    </details>
-                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
-                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
-                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">What is TDS and when should it be deposited?</h3>
-                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
-                        </summary>
-                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
-                            <p>Tax Deducted at Source (TDS) means the payer deducts tax at the prescribed rate on payments such as salary, professional fees, rent, contractor payments and interest, and deposits it with the government. Deducted tax is generally deposited by the 7th of the following month (with a different date for March), and quarterly TDS returns (Forms 24Q/138, 26Q/140, 27Q/144; earlier/new form numbers from Tax Year 2026-27) are filed afterwards. Delays attract interest and late-filing fees, and a payee can claim credit only if the deductor files correctly.</p>
-                        </div>
-                    </details>
-                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
-                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
-                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">What is advance tax and who has to pay it?</h3>
-                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
-                        </summary>
-                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
-                            <p>If your estimated tax liability for the year after TDS is Rs 10,000 or more, you generally have to pay advance tax in instalments during the year, usually by 15 June, 15 September, 15 December and 15 March (cumulatively about 15%, 45%, 75% and 100%). Resident senior citizens without business income are generally exempt, and taxpayers under presumptive taxation schemes can usually pay in a single instalment by 15 March. Short or late payment can attract interest.</p>
-                        </div>
-                    </details>
-                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
-                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
-                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">When is the due date to file an Income Tax Return, and which form should I use?</h3>
-                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
-                        </summary>
-                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
-                            <p>For individuals and others who do not need an audit, the return is typically due by 31 July after the financial year ends. Those whose accounts are required to be audited generally have a later due date (typically 31 October), and the government sometimes extends dates. The form depends on the type of taxpayer and income sources (for example salaried, business or profession, capital gains, company or firm), so choosing the right form matters. Late filing can mean fees, interest and restrictions on carrying forward certain losses.</p>
-                        </div>
-                    </details>
-                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
-                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
-                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">When is a tax audit required for a business or profession?</h3>
-                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
-                        </summary>
-                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
-                            <p>A tax audit under section 44AB is generally required if business turnover exceeds Rs 1 crore (extendable to Rs 10 crore where cash receipts and payments are within the prescribed limit) or if professional gross receipts exceed Rs 50 lakh. It can also apply in some cases where a taxpayer declares income below the presumptive rate. Companies also require a statutory audit under the Companies Act irrespective of turnover.</p>
-                        </div>
-                    </details>
-                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
-                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
-                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">Should I choose the old or the new income tax regime?</h3>
-                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
-                        </summary>
-                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
-                            <p>It depends on your income and deductions. The new regime has lower slab rates with fewer deductions, while the old regime allows deductions and exemptions such as home loan interest, 80C and HRA. Salaried individuals can usually choose each year, whereas taxpayers with business or professional income have tighter rules on switching. Rates and rebates change with each Budget, so a side-by-side calculation for your numbers is the safest way to decide.</p>
-                        </div>
-                    </details>
-                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
-                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
-                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">Which documents do I need to file my income tax return?</h3>
-                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
-                        </summary>
-                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
-                            <p>Typically you need your PAN and Aadhaar, Form 16/130 or salary slips, Form 26AS/168 and the Annual Information Statement (AIS), bank statements and interest certificates, investment and deduction proofs, rent receipts or home loan statements, and capital gains statements for shares, mutual funds or property. Business and professional clients should also share their books of account, GST returns and TDS details.</p>
-                        </div>
-                    </details>
-                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
-                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
-                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">I received an income tax or GST notice. What should I do?</h3>
-                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
-                        </summary>
-                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
-                            <p>Do not ignore it. Note the section, the notice date and the response deadline, then gather the related returns, invoices and bank records and arrange a professional review before replying. Many notices are routine mismatch or information requests that can be resolved with a proper reply filed on time. Share the notice promptly so that an accurate response can be prepared before the deadline.</p>
-                        </div>
-                    </details>
-                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
-                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
-                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">How long should a business keep its books and records?</h3>
-                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
-                        </summary>
-                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
-                            <p>It depends on the law. Companies Act records are generally kept for several years (commonly eight financial years), GST records are generally retained for 72 months from the due date of the annual return, and income tax records should be kept for as long as an assessment or reopening is possible (commonly at least six years). When a matter is under dispute or inquiry, keep the related records until it is closed.</p>
-                        </div>
-                    </details>
-                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
-                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
-                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">Does a private limited company have to file annual returns even if there was no business?</h3>
-                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
-                        </summary>
-                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
-                            <p>Yes. A company must hold its financial statements and file annual ROC forms (typically AOC-4 for financial statements and MGT-7 or MGT-7A for the annual return) every year, along with its income tax return and director KYC where applicable. Filing is required even in a year of nil or low activity, and late filing attracts additional fees.</p>
-                        </div>
-                    </details>
-                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
-                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
-                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">How can Mahesh Consultancy Services help me, and how do I get started?</h3>
-                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
-                        </summary>
-                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
-                            <p>Mahesh Consultancy Services, led by Y. Uma Mahesh (Certified Accountant) in Hyderabad, provides income tax, GST and other indirect taxes, business planning and forecasting, secretarial, book keeping and other services such as EPF, ESIC and registrations. To get started, call or WhatsApp +91 9133095062, email maheshconsvcs@gmail.com, or use the query form on this page and Y. Uma Mahesh will respond with the next steps.</p>
-                        </div>
-                    </details>
-            </div>
-            </div>
-            <div class="text-center mt-4">
-                <button type="button" onclick="openCallbackModal('Tax &amp; Accounting Question')" class="btn-primary px-5 py-2.5 text-xs sm:text-sm">Still have a question? Request a Callback</button>
-            </div>
-        </div>
-    </section>
-
     <!-- 9. STATUTORY REPOSITORY (#statutory-repository) -->
     <section id="statutory-repository" class="border-b border-slate-200" aria-labelledby="repo-heading">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -2122,6 +1987,141 @@
         </div>
     </section>
 
+    <!-- FAQ: TAX & ACCOUNTING (#faq) -->
+    <section id="faq" class="border-b border-slate-200" aria-labelledby="faq-heading">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center section-head mb-4">
+                <span class="section-kicker justify-center"><i class="fa-solid fa-circle-question" aria-hidden="true"></i> Frequently Asked Questions</span>
+                <h2 id="faq-heading" class="section-title">Tax &amp; Accounting FAQs</h2>
+                <p class="section-lead mt-1.5 max-w-2xl mx-auto">Quick answers on GST, TDS, income tax, audit and company compliance in India. This is general information, not advice for your specific case; due dates and rates change, so please confirm current rules before acting.</p>
+            </div>
+            <div class="faq-scroll" data-scrollable>
+            <div class="faq-grid">
+                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
+                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
+                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">What is the difference between bookkeeping, accounting and auditing?</h3>
+                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
+                        </summary>
+                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
+                            <p>Bookkeeping is the day-to-day recording of transactions (sales, purchases, receipts, payments) in books such as Tally. Accounting uses those records to prepare financial statements like the profit and loss account and balance sheet. Auditing is an independent examination of those statements by a qualified professional to give assurance that they present a true and fair view. Small businesses often need bookkeeping and accounting every month, while an audit is needed only when the law or a lender requires it.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
+                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
+                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">Who needs to register for GST in India?</h3>
+                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
+                        </summary>
+                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
+                            <p>Registration is generally mandatory once aggregate turnover crosses the prescribed threshold (commonly Rs 40 lakh for suppliers of goods and Rs 20 lakh for suppliers of services, with lower limits in some special-category states). Certain businesses must register regardless of turnover, such as those making taxable inter-state supplies of goods, e-commerce operators and sellers, and casual taxable persons. Thresholds and rules can change, so confirm your position before you start charging GST.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
+                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
+                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">What are the regular GST return due dates?</h3>
+                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
+                        </summary>
+                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
+                            <p>For regular monthly filers, GSTR-1 (outward supplies) is generally due by the 11th and GSTR-3B (summary return and tax payment) by the 20th of the following month. Taxpayers under the quarterly (QRMP) scheme follow different dates, and an annual return (GSTR-9/9C where applicable) is filed after year-end. Late filing attracts fees and interest, so keep an eye on the 12-month compliance calendar on this website.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
+                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
+                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">What is TDS and when should it be deposited?</h3>
+                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
+                        </summary>
+                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
+                            <p>Tax Deducted at Source (TDS) means the payer deducts tax at the prescribed rate on payments such as salary, professional fees, rent, contractor payments and interest, and deposits it with the government. Deducted tax is generally deposited by the 7th of the following month (with a different date for March), and quarterly TDS returns (Forms 24Q/138, 26Q/140, 27Q/144; earlier/new form numbers from Tax Year 2026-27) are filed afterwards. Delays attract interest and late-filing fees, and a payee can claim credit only if the deductor files correctly.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
+                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
+                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">What is advance tax and who has to pay it?</h3>
+                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
+                        </summary>
+                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
+                            <p>If your estimated tax liability for the year after TDS is Rs 10,000 or more, you generally have to pay advance tax in instalments during the year, usually by 15 June, 15 September, 15 December and 15 March (cumulatively about 15%, 45%, 75% and 100%). Resident senior citizens without business income are generally exempt, and taxpayers under presumptive taxation schemes can usually pay in a single instalment by 15 March. Short or late payment can attract interest.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
+                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
+                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">When is the due date to file an Income Tax Return, and which form should I use?</h3>
+                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
+                        </summary>
+                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
+                            <p>For individuals and others who do not need an audit, the return is typically due by 31 July after the financial year ends. Those whose accounts are required to be audited generally have a later due date (typically 31 October), and the government sometimes extends dates. The form depends on the type of taxpayer and income sources (for example salaried, business or profession, capital gains, company or firm), so choosing the right form matters. Late filing can mean fees, interest and restrictions on carrying forward certain losses.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
+                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
+                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">When is a tax audit required for a business or profession?</h3>
+                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
+                        </summary>
+                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
+                            <p>A tax audit under section 44AB is generally required if business turnover exceeds Rs 1 crore (extendable to Rs 10 crore where cash receipts and payments are within the prescribed limit) or if professional gross receipts exceed Rs 50 lakh. It can also apply in some cases where a taxpayer declares income below the presumptive rate. Companies also require a statutory audit under the Companies Act irrespective of turnover.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
+                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
+                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">Should I choose the old or the new income tax regime?</h3>
+                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
+                        </summary>
+                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
+                            <p>It depends on your income and deductions. The new regime has lower slab rates with fewer deductions, while the old regime allows deductions and exemptions such as home loan interest, 80C and HRA. Salaried individuals can usually choose each year, whereas taxpayers with business or professional income have tighter rules on switching. Rates and rebates change with each Budget, so a side-by-side calculation for your numbers is the safest way to decide.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
+                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
+                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">Which documents do I need to file my income tax return?</h3>
+                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
+                        </summary>
+                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
+                            <p>Typically you need your PAN and Aadhaar, Form 16/130 or salary slips, Form 26AS/168 and the Annual Information Statement (AIS), bank statements and interest certificates, investment and deduction proofs, rent receipts or home loan statements, and capital gains statements for shares, mutual funds or property. Business and professional clients should also share their books of account, GST returns and TDS details.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
+                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
+                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">I received an income tax or GST notice. What should I do?</h3>
+                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
+                        </summary>
+                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
+                            <p>Do not ignore it. Note the section, the notice date and the response deadline, then gather the related returns, invoices and bank records and arrange a professional review before replying. Many notices are routine mismatch or information requests that can be resolved with a proper reply filed on time. Share the notice promptly so that an accurate response can be prepared before the deadline.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
+                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
+                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">How long should a business keep its books and records?</h3>
+                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
+                        </summary>
+                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
+                            <p>It depends on the law. Companies Act records are generally kept for several years (commonly eight financial years), GST records are generally retained for 72 months from the due date of the annual return, and income tax records should be kept for as long as an assessment or reopening is possible (commonly at least six years). When a matter is under dispute or inquiry, keep the related records until it is closed.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
+                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
+                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">Does a private limited company have to file annual returns even if there was no business?</h3>
+                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
+                        </summary>
+                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
+                            <p>Yes. A company must hold its financial statements and file annual ROC forms (typically AOC-4 for financial statements and MGT-7 or MGT-7A for the annual return) every year, along with its income tax return and director KYC where applicable. Filing is required even in a year of nil or low activity, and late filing attracts additional fees.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
+                        <summary class="flex items-center justify-between gap-4 px-5 py-4">
+                            <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">How can Mahesh Consultancy Services help me, and how do I get started?</h3>
+                            <i class="fa-solid fa-chevron-down faq-chevron text-pink-600 text-xs shrink-0"></i>
+                        </summary>
+                        <div class="px-5 pb-5 -mt-1 text-sm text-slate-600 leading-relaxed">
+                            <p>Mahesh Consultancy Services, led by Y. Uma Mahesh (Certified Accountant) in Hyderabad, provides income tax, GST and other indirect taxes, business planning and forecasting, secretarial, book keeping and other services such as EPF, ESIC and registrations. To get started, call or WhatsApp +91 9133095062, email maheshconsvcs@gmail.com, or use the query form on this page and Y. Uma Mahesh will respond with the next steps.</p>
+                        </div>
+                    </details>
+            </div>
+            </div>
+            <div class="text-center mt-4">
+                <button type="button" onclick="openCallbackModal('Tax &amp; Accounting Question')" class="btn-primary px-5 py-2.5 text-xs sm:text-sm">Still have a question? Request a Callback</button>
+            </div>
+        </div>
+    </section>
+
     </main>
 
     <!-- 11. GET IN TOUCH & FOOTER WITH MANDATORY NON-ENGAGEMENT DISCLAIMER (#contact) -->
@@ -2222,11 +2222,11 @@
                 <ul id="modalServiceList" class="space-y-2.5 text-sm text-slate-700"></ul>
             </div>
             <div class="px-6 py-4 bg-slate-50 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 shrink-0">
-                <a id="modalEmailBtn" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-navy-900 text-white text-xs font-bold hover:bg-navy-800 transition inline-flex items-center gap-1.5">
-                    <i class="fa-solid fa-envelope text-sm" aria-hidden="true"></i> Request Consultation
-                </a>
-                <a id="modalWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="px-4 py-2.5 rounded-xl bg-emerald-600 text-white text-xs font-bold hover:bg-emerald-500 transition inline-flex items-center gap-1.5">
-                    <i class="fa-brands fa-whatsapp text-sm" aria-hidden="true"></i> Chat
+                <button type="button" id="modalCallbackBtn" class="px-4 py-2.5 rounded-xl bg-navy-900 text-white text-xs font-bold hover:bg-navy-800 transition">
+                    Request Consultation
+                </button>
+                <a id="modalWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-emerald-600 text-white text-xs font-bold hover:bg-emerald-500 transition inline-flex items-center gap-1.5">
+                    <i class="fa-brands fa-whatsapp text-sm"></i> Enquire on WhatsApp (+91 9133095062)
                 </a>
             </div>
         </div>
@@ -2864,10 +2864,11 @@
                     </div>
                 </li>
             `).join('');
+            document.getElementById('modalCallbackBtn').onclick = () => {
+                closeServiceModal();
+                openCallbackModal(srv.title);
+            };
             document.getElementById('modalWhatsappBtn').href = `https://wa.me/919133095062?text=${encodeURIComponent('Hello Mahesh Consultancy Services, I would like to enquire about: ' + srv.title)}`;
-            const mailSubject = encodeURIComponent(`Consultation Request: ${srv.title} - Mahesh Consultancy Services`);
-            const mailBody = encodeURIComponent(`Hello Y. Uma Mahesh,\n\nI would like to request a consultation for: ${srv.title}.\n\nPlease share the next steps.\n\nName:\nPhone / Email:\n`);
-            document.getElementById('modalEmailBtn').href = `https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=maheshconsvcs%40gmail.com&su=${mailSubject}&body=${mailBody}`;
             document.getElementById('serviceModal').classList.remove('hidden');
             if (openIdx !== null) toggleServiceItem(key, Number(openIdx));
         }
@@ -3461,8 +3462,7 @@
 
             const sections = links
                 .map(link => document.querySelector(link.getAttribute('href')))
-                .filter(Boolean)
-                .sort((a, b) => a.offsetTop - b.offsetTop);
+                .filter(Boolean);
 
             const setActive = id => {
                 links.forEach(link => {
