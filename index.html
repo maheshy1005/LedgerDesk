@@ -900,10 +900,10 @@
         }
     </style>
 </head>
-<body class="antialiased flex flex-col min-h-screen overflow-x-hidden min-[1280px]:pl-[300px] pt-9">
+<body class="antialiased flex flex-col min-h-screen overflow-x-hidden min-[1280px]:pl-[228px] pt-9">
 
     <!-- TOP RIGHT: SINGLE UPCOMING DUE DATE (SCROLLS LEFT-RIGHT, ALWAYS VISIBLE) -->
-    <div id="dueTicker" class="fixed top-0 left-0 right-0 min-[1280px]:left-[300px] z-50 h-9 blr-services-gradient text-white text-xs font-semibold shadow-sm" role="region" aria-label="Next statutory due date">
+    <div id="dueTicker" class="fixed top-0 left-0 right-0 min-[1280px]:left-[228px] z-50 h-9 blr-services-gradient text-white text-xs font-semibold shadow-sm" role="region" aria-label="Next statutory due date">
         <div class="h-full flex items-center px-3 sm:px-4">
             <div id="dueTickerWindow" class="due-ticker-window w-full">
                 <div id="dueTickerTrack" class="due-ticker-track gap-1.5 sm:gap-2">
@@ -918,63 +918,64 @@
     </div>
 
     <!-- DESKTOP LEFT SIDEBAR (1280px and above) -->
-    <aside id="desktopSidebar" class="hidden min-[1280px]:flex fixed inset-y-0 left-0 z-40 w-[300px] flex-col bg-white border-r border-slate-200 shadow-sm">
-        <div class="px-4 py-3.5 border-b border-slate-200">
-            <a href="#home" class="flex flex-col gap-2 group">
-                <div class="flex items-center gap-3">
-                    <div class="w-11 h-11 shrink-0 mcs-logo-gradient rounded-xl flex items-center justify-center text-white font-extrabold text-[13px] tracking-tight shadow-md group-hover:scale-105 transition-transform" aria-hidden="true">
+    <aside id="desktopSidebar" class="hidden min-[1280px]:flex fixed inset-y-0 left-0 z-40 w-[228px] flex-col bg-white border-r border-slate-200 shadow-sm">
+        <div class="px-3.5 py-3 border-b border-slate-200">
+            <a href="#home" class="flex flex-col gap-1.5 group">
+                <div class="flex items-center gap-2.5">
+                    <div class="w-10 h-10 shrink-0 mcs-logo-gradient rounded-xl flex items-center justify-center text-white font-extrabold text-[12px] tracking-tight shadow-md group-hover:scale-105 transition-transform" aria-hidden="true">
                         MCS
                     </div>
-                    <span class="block font-heading text-[22px] font-extrabold text-navy-900 tracking-tight leading-[1.02]">MAHESH<br> CONSULTANCY<br> SERVICES</span>
+                    <span class="block font-heading text-[20px] font-extrabold text-navy-900 tracking-tight leading-[1.02]">MAHESH<br> CONSULTANCY<br> SERVICES</span>
                 </div>
-                <span class="block text-[11px] font-bold text-pink-700 tracking-wide uppercase leading-tight">Y. UMA MAHESH &bull; Certified Accountant</span>
+                <span class="block text-[11px] font-extrabold text-navy-900 tracking-wide uppercase leading-tight">Y. UMA MAHESH</span>
+                <span class="block -mt-1 text-[10px] font-bold text-pink-700 tracking-wide uppercase leading-tight">Certified Accountant</span>
             </a>
         </div>
 
-        <nav class="flex-1 overflow-y-auto px-2.5 py-3 space-y-0.5 text-[13px] font-bold text-slate-700" aria-label="Primary navigation">
-            <a href="#home" data-sidebar-link class="sidebar-link flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
+        <nav class="flex-1 overflow-y-auto px-2 py-2.5 space-y-0.5 text-[13px] font-bold text-slate-700" aria-label="Primary navigation">
+            <a href="#home" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
                 <i class="fa-solid fa-house w-4 text-center text-slate-400 text-xs"></i> Home
             </a>
-            <a href="#about" data-sidebar-link class="sidebar-link flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
+            <a href="#about" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
                 <i class="fa-solid fa-user w-4 text-center text-slate-400 text-xs"></i> About
             </a>
-            <a href="#services" data-sidebar-link class="sidebar-link flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
+            <a href="#services" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
                 <i class="fa-solid fa-briefcase w-4 text-center text-slate-400 text-xs"></i> Services
             </a>
-            <a href="#knowledge-bank" data-sidebar-link class="sidebar-link flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
+            <a href="#knowledge-bank" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
                 <i class="fa-solid fa-book-open w-4 text-center text-slate-400 text-xs"></i> Knowledge Bank
             </a>
-            <a href="#calendar" data-sidebar-link class="sidebar-link flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
+            <a href="#calendar" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
                 <i class="fa-solid fa-calendar-days w-4 text-center text-slate-400 text-xs"></i> Calendar
             </a>
-            <a href="#dashboard" data-sidebar-link class="sidebar-link flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
+            <a href="#dashboard" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
                 <i class="fa-solid fa-gauge-high w-4 text-center text-slate-400 text-xs"></i> Dashboard
             </a>
-            <a href="#faq" data-sidebar-link class="sidebar-link flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
+            <a href="#faq" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
                 <i class="fa-solid fa-circle-question w-4 text-center text-slate-400 text-xs"></i> FAQs
             </a>
-            <a href="#statutory-repository" data-sidebar-link class="sidebar-link flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
+            <a href="#statutory-repository" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
                 <i class="fa-solid fa-scale-balanced w-4 text-center text-slate-400 text-xs"></i> Statutory Repository
             </a>
-            <a href="#query" data-sidebar-link class="sidebar-link flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
+            <a href="#query" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
                 <i class="fa-solid fa-comments-dollar w-4 text-center text-slate-400 text-xs"></i> Advisory Desk
             </a>
-            <a href="#contact" data-sidebar-link class="sidebar-link flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
+            <a href="#contact" data-sidebar-link class="sidebar-link flex items-center gap-2.5 px-2.5 py-2 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
                 <i class="fa-solid fa-address-book w-4 text-center text-slate-400 text-xs"></i> Contact
             </a>
         </nav>
 
-        <div class="px-3 py-3 border-t border-slate-200 space-y-1.5 text-[11px] font-semibold">
-            <a href="tel:+919133095062" class="flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-100 transition">
+        <div class="px-2.5 py-2.5 border-t border-slate-200 space-y-1 text-[11px] font-semibold">
+            <a href="tel:+919133095062" class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">
                 <i class="fa-solid fa-phone text-pink-600 text-[11px]"></i> +91 9133095062
             </a>
-            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;tf=1&amp;to=maheshconsvcs%40gmail.com" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-100 transition">
+            <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;tf=1&amp;to=maheshconsvcs%40gmail.com" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">
                 <i class="fa-solid fa-envelope text-pink-600 text-[11px]"></i> Email Us
             </a>
-            <a href="https://wa.me/919133095062?text=Hello%20Y.%20Uma%20Mahesh,%20I%20would%20like%20to%20schedule%20a%20consultation." target="_blank" rel="noopener noreferrer" class="btn-wa mt-1 w-fit px-4 py-2 text-[11px]" aria-label="Chat on WhatsApp">
+            <a href="https://wa.me/919133095062?text=Hello%20Y.%20Uma%20Mahesh,%20I%20would%20like%20to%20schedule%20a%20consultation." target="_blank" rel="noopener noreferrer" class="btn-wa mt-0.5 w-fit px-3.5 py-1.5 text-[11px]" aria-label="Chat on WhatsApp">
                 <i class="fa-brands fa-whatsapp text-sm" aria-hidden="true"></i> Chat
             </a>
-            <p class="flex items-center justify-center gap-1.5 pt-1.5 text-[10px] font-medium text-slate-400">
+            <p class="flex items-center justify-center gap-1.5 pt-1 text-[10px] font-medium text-slate-400">
                 <i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i> Light / dark follows your device
             </p>
         </div>
