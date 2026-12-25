@@ -13,7 +13,9 @@
     <meta name="geo.placename" content="Hyderabad">
     <meta name="geo.position" content="17.3850;78.4867">
     <meta name="ICBM" content="17.3850, 78.4867">
-    <meta name="theme-color" content="#3b2f80">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#312e81" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
     <!-- Favicons & app icons -->
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -33,7 +35,7 @@
     <link rel="alternate" hreflang="x-default" href="https://maheshconsultancy.appkits.in/">
     <link rel="sitemap" type="application/xml" title="Sitemap" href="https://maheshconsultancy.appkits.in/sitemap.xml">
     <meta name="generator" content="Mahesh Consultancy Services Portal">
-    <meta name="last-updated" content="2026-12-24">
+    <meta name="last-updated" content="2026-12-25">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Mahesh Consultancy Services">
     <meta property="og:url" content="https://maheshconsultancy.appkits.in/">
@@ -245,7 +247,7 @@
       "primaryImageOfPage": {
         "@id": "https://maheshconsultancy.appkits.in/#primaryimage"
       },
-      "dateModified": "2026-12-24",
+      "dateModified": "2026-12-25",
       "inLanguage": "en-IN"
     },
     {
@@ -406,83 +408,487 @@
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        body {
-            font-family: 'Inter', sans-serif;
+        /* ============================================================
+           DESIGN TOKENS — automatic light / dark mode (system preference)
+           ============================================================ */
+        :root{
+            color-scheme: light dark;
+            --page:#f4f6fc;
+            --surface:#ffffff;
+            --surface-2:#f0f2fa;
+            --surface-3:#e6e9f4;
+            --border:#dce1ee;
+            --border-strong:#c4cbdd;
+            --text:#3a4260;
+            --text-strong:#161a30;
+            --text-muted:#59627e;
+            --brand-ink:#34328a;
+            --brand-solid:#312e81;
+            --brand-solid-hover:#272463;
+            --brand-soft:#eef0ff;
+            --brand-border:#c7ccf3;
+            --success-ink:#047857;
+            --success-soft:#e7f6f0;
+            --success-border:#a7dfca;
+            --gold:#b45309;
+            --gold-ink:#92400e;
+            --gold-soft:#fff6e5;
+            --gold-border:#f0d39b;
+            --danger-ink:#9f1239;
+            --danger-soft:#fff1f3;
+            --danger-border:#f6c2cd;
+            --info-ink:#075985;
+            --info-soft:#e8f4fb;
+            --grad-brand:linear-gradient(135deg,#2b2a6e 0%,#4338ca 58%,#5b21b6 100%);
+            --grad-services:radial-gradient(900px 420px at 88% 0%,rgba(99,102,241,.35) 0%,transparent 62%),linear-gradient(130deg,#221f5c 0%,#34319a 52%,#45257d 100%);
+            --grad-modal:linear-gradient(130deg,#2b2a6e 0%,#4338ca 62%,#5b21b6 100%);
+            --hero-bg:radial-gradient(900px 460px at 88% 8%,#e6eaff 0%,transparent 62%),radial-gradient(700px 360px at 0% 100%,#e6f6f2 0%,transparent 58%),linear-gradient(155deg,#f8f9ff 0%,#eef1fb 100%);
+            --dash-bg:radial-gradient(800px 400px at 100% 0%,#e6eaff 0%,transparent 60%),linear-gradient(155deg,#f7f8fe 0%,#eef1fa 100%);
+            --foot-bg:linear-gradient(160deg,#eef1fb 0%,#e9eef9 100%);
+            --ticker-bg:linear-gradient(100deg,#221f5c 0%,#34319a 58%,#45257d 100%);
+            --hero-card:rgba(255,255,255,.86);
+            --shadow-card:0 18px 40px -26px rgba(22,26,48,.38);
+            --shadow-soft:0 8px 22px -16px rgba(22,26,48,.28);
+            --top-offset:36px;
+            --header-h:68px;
         }
-        h1, h2, h3, h4, .font-heading {
-            font-family: 'Plus Jakarta Sans', sans-serif;
+        @media (min-width:640px) and (max-width:1279px){
+            :root{--top-offset:113px;--header-h:76px;}
         }
-        .blr-services-gradient {
-            background: linear-gradient(110deg, #e11d74 0%, #9d176c 48%, #431c76 82%, #2a1458 100%);
+        @media (max-width:639px){
+            :root{--top-offset:105px;--header-h:68px;}
         }
-        .blr-modal-header {
-            background: linear-gradient(110deg, #e11d74 0%, #6d28d9 65%, #311068 100%);
-        }
-        .no-scrollbar::-webkit-scrollbar {
-            display: none;
-        }
-        .no-scrollbar {
-            -ms-overflow-style: none;
-            scrollbar-width: none;
-        }
-        .mega-group:hover .mega-menu {
-            opacity: 1;
-            visibility: visible;
-            transform: translateY(0);
-        }
-        .blr-card {
-            transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease;
-        }
-        .blr-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 20px 35px -10px rgba(15, 10, 45, 0.35);
+        @media (prefers-color-scheme: dark){
+            :root{
+                --page:#0b1020;
+                --surface:#131a2e;
+                --surface-2:#1a2238;
+                --surface-3:#232c47;
+                --border:#2a3452;
+                --border-strong:#3b476a;
+                --text:#c3cae2;
+                --text-strong:#f2f5ff;
+                --text-muted:#99a3c2;
+                --brand-ink:#a5b4fc;
+                --brand-solid:#4338ca;
+                --brand-solid-hover:#5147d8;
+                --brand-soft:#1e2550;
+                --brand-border:#3d478f;
+                --success-ink:#6ee7b7;
+                --success-soft:#132b25;
+                --success-border:#23604f;
+                --gold:#fbbf24;
+                --gold-ink:#fcd34d;
+                --gold-soft:#2b2413;
+                --gold-border:#5b4a20;
+                --danger-ink:#fda4af;
+                --danger-soft:#2b151d;
+                --danger-border:#63283a;
+                --info-ink:#7dd3fc;
+                --info-soft:#122b3d;
+                --grad-brand:linear-gradient(135deg,#312e81 0%,#4338ca 58%,#5b21b6 100%);
+                --grad-services:radial-gradient(900px 420px at 88% 0%,rgba(99,102,241,.22) 0%,transparent 62%),linear-gradient(130deg,#12173a 0%,#242265 52%,#321c5c 100%);
+                --grad-modal:linear-gradient(130deg,#1c1b4a 0%,#312e9a 62%,#3f2072 100%);
+                --hero-bg:radial-gradient(900px 460px at 88% 8%,rgba(79,70,229,.24) 0%,transparent 62%),radial-gradient(700px 360px at 0% 100%,rgba(15,118,110,.18) 0%,transparent 58%),linear-gradient(155deg,#10162c 0%,#0c1122 100%);
+                --dash-bg:radial-gradient(800px 400px at 100% 0%,rgba(79,70,229,.2) 0%,transparent 60%),linear-gradient(155deg,#0f1528 0%,#0b1020 100%);
+                --foot-bg:linear-gradient(160deg,#0f1528 0%,#0b1020 100%);
+                --ticker-bg:linear-gradient(100deg,#0d1226 0%,#1c1d52 58%,#29184d 100%);
+                --hero-card:rgba(19,26,46,.86);
+                --shadow-card:0 22px 50px -26px rgba(0,0,0,.75);
+                --shadow-soft:0 10px 26px -18px rgba(0,0,0,.7);
+            }
         }
 
-        /* ---- Soft pastel theme (replaces near-black panels) ---- */
-        .soft-topbar{background:#e0ecfb;border-color:#c7dbf5}
-        .soft-hero{background:linear-gradient(135deg,#eef6ff 0%,#e6f0fb 55%,#e8f5f2 100%)}
-        .soft-dash{background:linear-gradient(135deg,#eef6ff 0%,#e8f0fb 55%,#e8f5f2 100%)}
-        .soft-foot{background:linear-gradient(135deg,#eef6ff 0%,#e6f0fb 100%);border-color:#c7dbf5}
-        .soft-card{background:linear-gradient(160deg,#eef6ff 0%,#e6f0fb 100%);border-color:#c7dbf5}
-        :is(.theme-soft,.theme-soft *).text-white{color:#0f172a}
-        :is(.theme-soft,.theme-soft *).text-slate-200,:is(.theme-soft,.theme-soft *).text-slate-300{color:#1e293b}
-        :is(.theme-soft,.theme-soft *).text-slate-400{color:#334155}
-        :is(.theme-soft,.theme-soft *).text-pink-300,:is(.theme-soft,.theme-soft *).text-pink-400,:is(.theme-soft,.theme-soft *).text-pink-500{color:#1e40af}
-        :is(.theme-soft,.theme-soft *).text-emerald-300,:is(.theme-soft,.theme-soft *).text-emerald-400{color:#047857}
-        :is(.theme-soft,.theme-soft *).text-amber-300,:is(.theme-soft,.theme-soft *).text-amber-400,:is(.theme-soft,.theme-soft *).text-gold-400,:is(.theme-soft,.theme-soft *).text-gold-500{color:#b45309}
-        :is(.theme-soft,.theme-soft *).text-sky-300,:is(.theme-soft,.theme-soft *).text-sky-400{color:#0369a1}
-        :is(.theme-soft,.theme-soft *).text-indigo-300{color:#4338ca}
-        :is(.theme-soft,.theme-soft *).text-slate-700{color:#475569}
-        :is(.theme-soft,.theme-soft *)[class*="bg-slate-8"],:is(.theme-soft,.theme-soft *)[class*="bg-slate-9"],:is(.theme-soft,.theme-soft *)[class*="bg-indigo-950"]{background-color:rgba(255,255,255,.78)}
-        :is(.theme-soft,.theme-soft *)[class*="hover:bg-slate-7"]:hover{background-color:#fff}
-        :is(.theme-soft,.theme-soft *)[class*="border-slate-"]{border-color:#c7dbf5}
-        :is(.theme-soft,.theme-soft *)[class*="border-indigo-"]{border-color:#c7d2fe}
-        /* keep white text on coloured buttons */
-        :is(.theme-soft,.theme-soft *).blr-services-gradient,:is(.theme-soft,.theme-soft *)[class*="bg-emerald-6"],:is(.theme-soft,.theme-soft *)[class*="bg-pink-6"],:is(.theme-soft,.theme-soft *)[class*="bg-indigo-6"]{color:#fff}
-        /* FAQ */
+        /* ============================================================
+           BASE
+           ============================================================ */
+        *{box-sizing:border-box}
+        html{scroll-behavior:smooth;background:var(--page);}
+        body{
+            font-family:'Inter',sans-serif;
+            background:var(--page)!important;
+            color:var(--text)!important;
+            -webkit-font-smoothing:antialiased;
+        }
+        h1,h2,h3,h4,.font-heading{font-family:'Plus Jakarta Sans',sans-serif;}
+        ::selection{background:var(--brand-solid);color:#fff;}
+        :focus-visible{outline:2px solid var(--brand-ink);outline-offset:2px;}
+        a,button{transition:color .18s ease,background-color .18s ease,border-color .18s ease,box-shadow .18s ease,transform .18s ease;}
+
+        .blr-services-gradient{background:var(--grad-brand);color:#fff;}
+        #services{background:var(--grad-services)!important;}
+        .blr-modal-header{background:var(--grad-modal);color:#fff;}
+        .no-scrollbar::-webkit-scrollbar{display:none}
+        .no-scrollbar{-ms-overflow-style:none;scrollbar-width:none}
+        .mega-group:hover .mega-menu{opacity:1;visibility:visible;transform:translateY(0)}
+        .blr-card{transition:transform .22s cubic-bezier(.16,1,.3,1),box-shadow .22s ease,border-color .22s ease;}
+        .blr-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-card);}
+
+        /* ============================================================
+           LAYOUT SHELL — viewport-fitting, one-section scroll rhythm
+           ============================================================ */
+        .site-header{background:var(--surface);border-bottom:1px solid var(--border);box-shadow:var(--shadow-soft);}
+        .site-topbar{background:var(--surface);border-bottom:1px solid var(--border);color:var(--text-muted);}
+        .soft-hero{background:var(--hero-bg);}
+        .soft-dash{background:var(--dash-bg);}
+        .soft-foot{background:var(--foot-bg);}
+
+        main > section, footer#contact{position:relative;scroll-margin-top:var(--top-offset);}
+        main > section{
+            padding-top:clamp(1.1rem,2.6vh,2.25rem)!important;
+            padding-bottom:clamp(1.1rem,2.6vh,2.25rem)!important;
+            min-height:calc(100svh - var(--top-offset));
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+        }
+        main > section > :not(.absolute){width:100%;}
+        footer#contact{
+            min-height:calc(100svh - var(--top-offset));
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            padding-top:clamp(1.4rem,3vh,2.4rem)!important;
+            padding-bottom:clamp(1.2rem,2.5vh,2rem)!important;
+        }
+        section[id], footer[id]{scroll-margin-top:var(--top-offset);}
+
+        .section-title{
+            font-size:clamp(1.6rem,1.25vw + .95rem,2.45rem);
+            line-height:1.12;
+            letter-spacing:-.022em;
+            font-weight:800;
+            color:var(--text-strong);
+        }
+        .section-kicker{
+            display:inline-flex;align-items:center;gap:.4rem;
+            font-size:.72rem;font-weight:800;letter-spacing:.12em;
+            color:var(--brand-ink);margin-bottom:.35rem;
+        }
+        .section-lead{
+            font-size:clamp(.82rem,.25vw + .74rem,.94rem);
+            line-height:1.58;color:var(--text-muted);
+        }
+        .section-head{margin-bottom:clamp(.9rem,2.2vh,1.5rem);}
+
+        /* ============================================================
+           COMPONENTS
+           ============================================================ */
+        .hero-badge{
+            display:inline-flex;align-items:center;gap:.5rem;
+            padding:.4rem .8rem;border-radius:999px;
+            background:var(--surface);border:1px solid var(--brand-border);
+            color:var(--brand-ink);font-size:.72rem;font-weight:800;letter-spacing:.01em;
+            box-shadow:var(--shadow-soft);
+        }
+        .pulse-dot{width:.5rem;height:.5rem;border-radius:999px;background:var(--brand-ink);box-shadow:0 0 0 4px var(--brand-soft);}
+        .hero-title{
+            font-size:clamp(2rem,3.1vw + .55rem,3.5rem);
+            line-height:1.08;letter-spacing:-.03em;font-weight:800;color:var(--text-strong);
+        }
+        .hero-highlight{background:linear-gradient(100deg,var(--brand-ink),#0f766e);-webkit-background-clip:text;background-clip:text;color:transparent;}
+        @media (prefers-color-scheme: dark){.hero-highlight{background:linear-gradient(100deg,#a5b4fc,#5eead4);-webkit-background-clip:text;background-clip:text;color:transparent;}}
+        .hero-lead{color:var(--text);font-size:clamp(.9rem,.35vw + .8rem,1.05rem);line-height:1.65;}
+        .info-card{
+            background:var(--hero-card);border:1px solid var(--border);
+            border-radius:.9rem;padding:.85rem 1rem;box-shadow:var(--shadow-soft);
+        }
+        .practitioner-card{
+            background:var(--hero-card);border:1px solid var(--border);
+            border-radius:1.25rem;padding:clamp(1.1rem,2vw,1.6rem);
+            box-shadow:var(--shadow-card);backdrop-filter:blur(8px);
+        }
+        .practitioner-card .quote{background:var(--surface-2);border:1px solid var(--border);}
+        .kpi-link{
+            -webkit-tap-highlight-color:transparent;
+            display:block;background:var(--surface-2);border:1px solid var(--border);
+            border-radius:.85rem;padding:.8rem .9rem;
+        }
+        .kpi-link:hover{border-color:var(--brand-border);background:var(--brand-soft);}
+        .kpi-link:active{background:var(--brand-soft);}
+
+        .btn-primary{
+            display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+            background:var(--grad-brand);color:#fff!important;font-weight:700;
+            border-radius:.8rem;box-shadow:var(--shadow-soft);white-space:nowrap;
+        }
+        .btn-primary:hover{filter:brightness(1.06);}
+        .btn-secondary{
+            display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+            background:var(--surface);color:var(--text-strong)!important;font-weight:700;
+            border:1px solid var(--border-strong);border-radius:.8rem;white-space:nowrap;
+        }
+        .btn-secondary:hover{background:var(--surface-2);border-color:var(--brand-border);}
+        .btn-wa{
+            display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+            background:#047857;color:#fff!important;font-weight:700;border-radius:.8rem;white-space:nowrap;
+        }
+        .btn-wa:hover{background:#065f46;}
+
+        .service-card{
+            background:var(--surface)!important;border:1px solid var(--border)!important;
+            color:var(--text)!important;border-radius:1rem;padding:clamp(.95rem,1.4vw,1.35rem)!important;
+            box-shadow:var(--shadow-soft);cursor:pointer;
+        }
+        .service-card:hover{border-color:var(--brand-border)!important;}
+        .service-card h3{color:var(--text-strong)!important;font-size:clamp(.98rem,.3vw + .88rem,1.1rem)!important;line-height:1.28;}
+        .service-card p{color:var(--text-muted)!important;font-size:.82rem!important;line-height:1.55;}
+        .service-card .service-link{color:var(--brand-ink)!important;font-size:.72rem;font-weight:800;}
+        .service-card .service-icon{color:var(--brand-ink)!important;width:2.35rem;height:2.35rem;flex-shrink:0;}
+        .other-services-bar{
+            margin-top:.9rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+            border-radius:1rem;padding:.85rem 1rem;backdrop-filter:blur(8px);color:#fff;
+        }
+        .other-services-bar .bar-title{color:#fff;font-weight:700;font-size:.92rem;}
+        .other-services-bar .bar-sub{color:rgba(255,255,255,.82);font-size:.75rem;line-height:1.5;}
+        .other-services-bar .bar-btn{background:var(--surface);color:var(--text-strong)!important;border-radius:.65rem;font-weight:700;font-size:.74rem;padding:.55rem .9rem;}
+        .other-services-bar .bar-btn:hover{background:var(--brand-soft);}
+
+        .card-soft{background:var(--surface-2);border:1px solid var(--border);border-radius:.9rem;}
+        .soft-text-muted{color:var(--text-muted);}
+        .soft-text-strong{color:var(--text-strong);}
+
+        .kb-grid{display:grid;grid-template-columns:1fr;gap:1.25rem;align-items:start;}
+        @media (min-width:1024px){.kb-grid{grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:1.4rem;}}
+        .kb-grid .bg-white{border-radius:1rem!important;}
+        .calc-panel .p-6{padding:clamp(1rem,1.6vw,1.5rem)!important;}
+        .calc-panel input,.calc-panel select{padding:.55rem .75rem!important;font-size:.8rem!important;border-radius:.65rem!important;}
+        .calc-panel .grid.gap-8{gap:1.1rem!important;}
+        .ref-panel{padding:1rem!important;}
+        .ref-panel table th,.ref-panel table td{padding:.5rem .6rem!important;}
+
+        .calendar-scroll{max-height:clamp(220px,41svh,430px);overflow:auto;}
+        .calendar-scroll table{min-width:760px;}
+        .calendar-scroll thead th{position:sticky;top:0;z-index:1;background:var(--surface-2);}
+        .calendar-scroll td,.calendar-scroll th{padding-top:.62rem!important;padding-bottom:.62rem!important;}
+
+        .dash-card{background:var(--surface);border:1px solid var(--border);border-radius:1rem;box-shadow:var(--shadow-soft);}
+        .deadlines-scroll{max-height:clamp(170px,29svh,260px);overflow-y:auto;padding-right:.2rem;}
+        .deadline-row{display:flex;align-items:center;justify-content:space-between;gap:.75rem;padding:.65rem .8rem;border-radius:.75rem;background:var(--surface-2);border:1px solid var(--border);}
+        .deadline-date{color:var(--gold-ink);font-weight:800;margin-right:.5rem;}
+        .deadline-title{color:var(--text-strong);font-weight:700;line-height:1.4;}
+        .deadline-meta{color:var(--text-muted);font-size:.68rem;margin-top:.15rem;}
+        .deadline-badge{background:var(--brand-soft);color:var(--brand-ink);border:1px solid var(--brand-border);border-radius:.55rem;padding:.25rem .55rem;font-size:.68rem;font-weight:800;white-space:nowrap;}
+        .dash-filter-btn{padding:.28rem .6rem;border-radius:.55rem;font-size:.68rem;font-weight:800;background:var(--surface-2);color:var(--text-muted);border:1px solid var(--border);}
+        .dash-filter-btn:hover{color:var(--brand-ink);border-color:var(--brand-border);}
+        .dash-filter-btn.is-active{background:var(--brand-solid);color:#fde68a;border-color:var(--brand-solid);}
+
+        #faq{background:var(--surface-2)!important;}
+        .faq-grid{display:grid;grid-template-columns:1fr;gap:.55rem;}
+        @media (min-width:768px){.faq-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;}}
+        .faq-scroll{max-height:clamp(300px,59svh,570px);overflow-y:auto;padding-right:.3rem;}
         .faq-item summary{list-style:none;cursor:pointer}
         .faq-item summary::-webkit-details-marker{display:none}
         .faq-item[open] .faq-chevron{transform:rotate(180deg)}
         .faq-chevron{transition:transform .2s ease}
-        /* Desktop left sidebar */
-        .sidebar-link.is-active{background:#fdf2f8;color:#be185d}
-        .sidebar-link.is-active i{color:#be185d}
-        .sidebar-link.is-active .sidebar-dot{opacity:1}
-        .sidebar-dot{opacity:0;transition:opacity .15s ease}
-        /* Single next-due-date ticker: scrolls left to right and back, always visible */
+        .faq-item{background:var(--surface)!important;border:1px solid var(--border)!important;border-radius:.9rem;box-shadow:var(--shadow-soft);}
+        .faq-item:hover{border-color:var(--brand-border)!important;}
+        .faq-item[open]{border-color:var(--brand-border)!important;}
+        .faq-item summary{padding:.65rem .9rem!important;}
+        .faq-item > div{padding:0 1rem .9rem!important;color:var(--text-muted)!important;font-size:.8rem!important;line-height:1.65;}
+
+        .repo-card{background:var(--surface-2);border:1px solid var(--border);border-radius:1rem;padding:1.05rem;display:flex;flex-direction:column;justify-content:space-between;gap:.85rem;}
+        .repo-card h4{color:var(--text-strong);font-size:.95rem;font-weight:800;}
+        .repo-card ul{color:var(--text-muted);font-size:.74rem;line-height:1.65;}
+        .repo-card .repo-btn{width:100%;background:var(--surface);color:var(--text-strong)!important;border:1px solid var(--border-strong);font-weight:700;font-size:.74rem;padding:.6rem .75rem;border-radius:.7rem;}
+        .repo-card .repo-btn:hover{background:var(--brand-solid);color:#fff!important;border-color:var(--brand-solid);}
+
+        .tab-bar{background:var(--surface-2);border:1px solid var(--border);border-radius:.8rem;padding:.3rem;display:flex;flex-wrap:wrap;gap:.3rem;}
+        #statutory-repository .tab-bar{flex-wrap:nowrap;flex-shrink:0;}
+        @media (max-width:767px){#statutory-repository .tab-bar{flex-wrap:wrap;}}
+
+        /* ============================================================
+           GLOBAL UTILITY COLOUR MAPPING (light + dark via tokens)
+           ============================================================ */
+        .bg-white{background-color:var(--surface)!important;}
+        .bg-slate-50,.bg-slate-100{background-color:var(--surface-2)!important;}
+        .bg-slate-200{background-color:var(--surface-3)!important;}
+        .bg-slate-50\/70,.bg-slate-50\/60{background-color:var(--surface-2)!important;}
+        .hover\:bg-slate-50:hover,.hover\:bg-slate-100:hover,.hover\:bg-slate-200:hover{background-color:var(--surface-3)!important;}
+        .hover\:bg-white:hover{background-color:var(--surface-3)!important;}
+        .bg-pink-50,.bg-pink-50\/70,.bg-pink-50\/60,.hover\:bg-pink-50:hover,.hover\:bg-pink-50\/60:hover,.hover\:bg-pink-50\/70:hover{background-color:var(--brand-soft)!important;}
+        .bg-pink-600{background-color:var(--brand-solid)!important;}
+        .bg-amber-100,.bg-amber-500\/15{background-color:var(--gold-soft)!important;}
+        .bg-emerald-50,.bg-emerald-100,.hover\:bg-emerald-50:hover{background-color:var(--success-soft)!important;}
+        .bg-indigo-50,.bg-indigo-100{background-color:var(--brand-soft)!important;}
+        .bg-rose-100{background-color:var(--danger-soft)!important;}
+        .bg-sky-100{background-color:var(--info-soft)!important;}
+        .bg-navy-900{background-color:var(--brand-solid)!important;}
+        .hover\:bg-navy-800:hover,.hover\:bg-navy-900:hover{background-color:var(--brand-solid-hover)!important;}
+        .bg-emerald-600{background-color:#047857!important;}
+        .hover\:bg-emerald-500:hover,.hover\:bg-emerald-600:hover{background-color:#065f46!important;}
+        .hover\:bg-emerald-700:hover{background-color:#065f46!important;}
+        .bg-gold-400{background-color:var(--gold)!important;}
+        .bg-slate-800\/60,.bg-slate-800\/70,.bg-slate-800\/75,.bg-slate-900\/70,.bg-slate-900\/85,.bg-slate-900\/90{background-color:var(--surface-2)!important;}
+
+        .text-navy-900,.text-slate-900,.text-slate-800{color:var(--text-strong)!important;}
+        .text-slate-700{color:var(--text)!important;}
+        .text-slate-600,.text-slate-500{color:var(--text-muted)!important;}
+        .text-slate-400{color:var(--text-muted)!important;}
+        .text-slate-200{color:var(--text-strong)!important;}
+        .text-slate-300{color:var(--text)!important;}
+        .text-pink-600,.text-pink-700,.text-violet-700,.text-indigo-700,.text-indigo-800{color:var(--brand-ink)!important;}
+        .hover\:text-pink-700:hover,.hover\:text-pink-400:hover,.hover\:text-navy-900:hover,.group:hover .group-hover\:text-pink-700,.group:hover .group-hover\:text-pink-600{color:var(--brand-ink)!important;}
+        .hover\:text-emerald-600:hover{color:var(--success-ink)!important;}
+        .text-emerald-600,.text-emerald-700,.text-emerald-800{color:var(--success-ink)!important;}
+        .text-amber-800,.text-amber-700{color:var(--gold-ink)!important;}
+        .text-gold-400{color:#fbbf24!important;}
+        .text-gold-500{color:var(--gold)!important;}
+        .text-gold-600{color:var(--gold-ink)!important;}
+        .text-rose-700,.text-rose-800{color:var(--danger-ink)!important;}
+        .text-sky-100,.text-sky-300,.text-sky-800,.text-sky-700{color:var(--info-ink)!important;}
+        .text-violet-700{color:var(--brand-ink)!important;}
+        .text-amber-200,.text-amber-300,.text-amber-400{color:var(--gold-ink)!important;}
+
+        /* Text on solid brand surfaces should stay light */
+        .bg-navy-900 .text-slate-300,.blr-modal-header .text-slate-300{color:rgba(255,255,255,.84)!important;}
+        .bg-navy-900 .text-slate-400,.blr-modal-header .text-slate-400{color:rgba(255,255,255,.74)!important;}
+        .bg-navy-900 .text-gold-400,.blr-modal-header .text-gold-400{color:#fde68a!important;}
+        .bg-navy-900 .text-white,.blr-modal-header .text-white{color:#fff!important;}
+        #dueTicker .text-amber-200,#dueTicker .text-amber-300{color:#fde68a!important;}
+        #dueTicker .text-white\/60{color:rgba(255,255,255,.78)!important;}
+        #dueTicker .text-white\/90{color:rgba(255,255,255,.92)!important;}
+
+        .border-slate-100,.border-slate-200,.border-slate-200\/80,.border-violet-100,.border-violet-200,.border-blue-100{border-color:var(--border)!important;}
+        .border-slate-300{border-color:var(--border-strong)!important;}
+        .border-pink-200,.border-pink-100,.border-pink-300,.hover\:border-pink-200:hover,.hover\:border-pink-300:hover,.hover\:border-pink-600:hover{ border-color:var(--brand-border)!important;}
+        summary.faq-item[open],.open\:border-pink-200[open]{border-color:var(--brand-border)!important;}
+        .border-emerald-200{border-color:var(--success-border)!important;}
+        .border-indigo-200{border-color:var(--brand-border)!important;}
+        .divide-slate-100 > :not([hidden]) ~ :not([hidden]),.divide-slate-200\/80 > :not([hidden]) ~ :not([hidden]){border-color:var(--border)!important;}
+
+        /* Form fields */
+        input:not([type=checkbox]):not([type=radio]):not([type=hidden]),select,textarea{
+            background-color:var(--surface)!important;
+            border-color:var(--border-strong)!important;
+            color:var(--text-strong)!important;
+        }
+        input::placeholder,textarea::placeholder{color:var(--text-muted);opacity:.9;}
+        input:focus,select:focus,textarea:focus{outline:2px solid var(--brand-ink);outline-offset:1px;box-shadow:none!important;}
+        #cbService{background-color:var(--brand-soft)!important;border-color:var(--brand-border)!important;color:var(--brand-ink)!important;}
+
+        /* ============================================================
+           HEADER, SIDEBAR, TICKER
+           ============================================================ */
+        .sidebar-link.is-active{background:var(--brand-soft);color:var(--brand-ink);}
+        .sidebar-link.is-active i{color:var(--brand-ink);}
+        .sidebar-dot{opacity:0;transition:opacity .15s ease;}
+        .sidebar-link.is-active .sidebar-dot{opacity:1;}
+
+        #dueTicker{background:var(--ticker-bg)!important;border-bottom:1px solid rgba(255,255,255,.08);}
         .due-ticker-window{overflow:hidden;height:100%;display:flex;align-items:center}
         .due-ticker-track{display:inline-flex;align-items:center;white-space:nowrap;will-change:transform;animation:dueTickerSway 8s linear infinite alternate}
         @keyframes dueTickerSway{from{transform:translateX(0)}to{transform:translateX(var(--due-shift,0px))}}
-        @media (prefers-reduced-motion: reduce){.due-ticker-track{animation:none}}
-        /* Hero KPI links: no dark flash or tap highlight */
-        .kpi-link{-webkit-tap-highlight-color:transparent}
-        .kpi-link:active{background-color:rgba(255,255,255,.88)}
-        html{scroll-padding-top:36px}
-        @media (max-width:639px){html{scroll-padding-top:116px}}
-        @media (min-width:640px) and (max-width:1279px){html{scroll-padding-top:196px}}
+        @media (prefers-reduced-motion: reduce){
+            html{scroll-behavior:auto;}
+            .due-ticker-track{animation:none}
+        }
+
+        /* Scrollbar polish */
+        *{scrollbar-width:thin;scrollbar-color:var(--border-strong) transparent;}
+        *::-webkit-scrollbar{width:8px;height:8px}
+        *::-webkit-scrollbar-thumb{background:var(--border-strong);border-radius:999px}
+        *::-webkit-scrollbar-track{background:transparent}
+
+        @media (max-width:1023px){
+            /* On small screens let content breathe naturally; keep clean spacing */
+            main > section{min-height:auto;}
+            footer#contact{min-height:auto;}
+        }
+        @media (max-height:740px) and (min-width:1024px){
+            main > section{padding-top:clamp(.85rem,2vh,1.5rem)!important;padding-bottom:clamp(.85rem,2vh,1.5rem)!important;}
+            .section-head{margin-bottom:.75rem;}
+        }
+
+        .calc-tab-btn,.ref-tab-btn,.dir-tab-btn{padding:.5rem .65rem!important;border-radius:.6rem!important;font-size:.7rem!important;}
+        .cat-btn{padding:.4rem .75rem!important;border-radius:.6rem!important;font-size:.7rem!important;}
+        #monthTabs button{padding:.45rem .25rem!important;font-size:.7rem!important;border-radius:.55rem!important;}
+        .hover\:text-white:hover{color:#fff!important;}
+        .srv-item-btn{color:var(--text-strong);}
+        .srv-item-btn:hover{background:var(--brand-soft)!important;}
+        .rotate-180{transform:rotate(180deg);}
+        @media (max-width:1023px){
+            main > section > .max-w-7xl,main > section > .max-w-5xl,main > section > .max-w-4xl,main > section > .max-w-3xl{padding-left:1rem;padding-right:1rem;}
+            .calendar-scroll{max-height:clamp(240px,50svh,440px);}
+            .faq-scroll{max-height:clamp(300px,58svh,560px);}
+            .deadlines-scroll{max-height:none;}
+        }
+
+        @media (min-width:1024px){
+            .calc-panel .grid.grid-cols-1.md\:grid-cols-12{grid-template-columns:1fr!important;}
+            .calc-panel .md\:col-span-6{grid-column:auto!important;}
+        }
+
+        @media (max-height:820px) and (min-width:1024px){
+            main > section{padding-top:.85rem!important;padding-bottom:.85rem!important;}
+            section-head,.section-head{margin-bottom:.65rem;}
+            .section-lead{font-size:.8rem;line-height:1.5;}
+            #dashboard .section-head{padding-bottom:.5rem;margin-bottom:.55rem;}
+            #dashboard .dash-card{padding:.8rem!important;}
+            #dashboard .card-soft{padding:.5rem .65rem!important;}
+            #dashboard .deadlines-scroll{max-height:clamp(150px,26svh,215px);}
+            #dashboard .deadline-row{padding:.5rem .65rem;}
+            /* Compact knowledge-bank calculator and tables so the whole hub fits a laptop viewport */
+            .kb-grid{gap:1rem;}
+            .kb-grid .tab-bar{padding:.25rem;}
+            .calc-tab-btn,.ref-tab-btn{padding:.38rem .5rem!important;font-size:.66rem!important;}
+            .calc-panel > div:first-child{padding:.55rem .9rem!important;}
+            .calc-panel .p-6{padding:.75rem!important;}
+            .calc-panel .grid.gap-8{gap:.65rem!important;}
+            .calc-panel .space-y-4 > :not([hidden]) ~ :not([hidden]){margin-top:.5rem!important;}
+            .calc-panel .space-y-3 > :not([hidden]) ~ :not([hidden]){margin-top:.4rem!important;}
+            .calc-panel label{margin-bottom:.2rem!important;}
+            .calc-panel input,.calc-panel select{padding:.36rem .6rem!important;font-size:.76rem!important;height:32px;}
+            .calc-panel .bg-slate-50.p-6{padding:.7rem .85rem!important;}
+            .calc-panel .bg-slate-50 .p-3{padding:.5rem .65rem!important;}
+            .ref-panel{padding:.7rem!important;}
+            .ref-panel table th,.ref-panel table td{padding:.38rem .5rem!important;}
+            #reference-directory .tab-bar{padding:.25rem;}
+            #reference-directory h3{font-size:1.02rem;}
+        }
+
+        /* ============================================================
+           DESKTOP ONE-SECTION-PER-VIEWPORT LOCK (laptops & desktops)
+           Dense panels scroll internally; every section fits exactly.
+           ============================================================ */
+        @media (min-width:1024px) and (min-height:720px){
+            main > section, footer#contact{height:calc(100svh - var(--top-offset));min-height:0;overflow:hidden;}
+            /* Knowledge Bank */
+            #knowledge-bank > div{display:flex;flex-direction:column;height:100%;min-height:0;}
+            #knowledge-bank .section-head{flex:0 0 auto;}
+            #knowledge-bank .kb-grid{flex:1 1 auto;min-height:0;align-items:stretch;}
+            #knowledge-bank .kb-grid > div{min-height:0;display:flex;flex-direction:column;}
+            #knowledge-bank .kb-grid > div:first-child > .tab-bar{flex:0 0 auto;}
+            #knowledge-bank .kb-grid > div:first-child > .bg-white{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;}
+            .calc-panel:not(.hidden){flex:1 1 auto;min-height:0;display:flex;flex-direction:column;}
+            .calc-panel > div:first-child{flex:0 0 auto;}
+            .calc-panel > div:nth-child(2){flex:1 1 auto;min-height:0;overflow-y:auto;}
+            #reference-directory > div:first-child,#reference-directory > .tab-bar{flex:0 0 auto;}
+            .ref-panel:not(.hidden){flex:1 1 auto;min-height:0;overflow:auto;}
+
+            /* Calendar */
+            #calendar > div{display:flex;flex-direction:column;height:100%;min-height:0;}
+            #calendar > div > :not(:last-child){flex:0 0 auto;}
+            #calendar > div > :last-child{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;}
+            #calendar .calendar-scroll{flex:1 1 auto;min-height:0;max-height:none;overflow:auto;}
+
+            /* Dashboard */
+            #dashboard > div{display:flex;flex-direction:column;height:100%;min-height:0;}
+            #dashboard > div > .section-head,
+            #dashboard > div > .grid.grid-cols-1.sm\:grid-cols-3{flex:0 0 auto;}
+            #dashboard > div > .grid.items-start{flex:1 1 auto;min-height:0;align-items:stretch;}
+            #dashboard > div > .grid.items-start > .dash-card{min-height:0;display:flex;flex-direction:column;}
+            #dashboard .deadlines-scroll{flex:1 1 auto;min-height:0;max-height:none!important;}
+            #dashboard .dash-checklist-scroll{flex:1 1 auto;min-height:0;overflow-y:auto;padding-right:.2rem;}
+
+            /* FAQ */
+            #faq > div{display:flex;flex-direction:column;height:100%;min-height:0;}
+            #faq > div > .section-head, #faq > div > .text-center{flex:0 0 auto;}
+            #faq .faq-scroll{flex:1 1 auto;min-height:0;max-height:none!important;}
+        }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased flex flex-col min-h-screen overflow-x-hidden selection:bg-pink-600 selection:text-white min-[1280px]:pl-[300px] pt-9">
+<body class="antialiased flex flex-col min-h-screen overflow-x-hidden min-[1280px]:pl-[300px] pt-9">
 
     <!-- TOP RIGHT: SINGLE UPCOMING DUE DATE (SCROLLS LEFT-RIGHT, ALWAYS VISIBLE) -->
     <div id="dueTicker" class="fixed top-0 left-0 right-0 min-[1280px]:left-[300px] z-50 h-9 blr-services-gradient text-white text-xs font-semibold shadow-sm" role="region" aria-label="Next statutory due date">
@@ -501,7 +907,7 @@
 
     <!-- DESKTOP LEFT SIDEBAR (1280px and above) -->
     <aside id="desktopSidebar" class="hidden min-[1280px]:flex fixed inset-y-0 left-0 z-40 w-[300px] flex-col bg-white border-r border-slate-200 shadow-sm">
-        <div class="px-4 py-4 border-b border-slate-200">
+        <div class="px-4 py-3.5 border-b border-slate-200">
             <a href="#home" class="flex flex-col gap-2 group">
                 <div class="flex items-center gap-3">
                     <div class="w-11 h-11 shrink-0 blr-services-gradient rounded-xl flex items-center justify-center text-white font-extrabold text-[13px] tracking-tight shadow-md group-hover:scale-105 transition-transform" aria-hidden="true">
@@ -513,7 +919,7 @@
             </a>
         </div>
 
-        <nav class="flex-1 overflow-y-auto px-2.5 py-4 space-y-1 text-[13px] font-bold text-slate-700" aria-label="Primary navigation">
+        <nav class="flex-1 overflow-y-auto px-2.5 py-3 space-y-0.5 text-[13px] font-bold text-slate-700" aria-label="Primary navigation">
             <a href="#home" data-sidebar-link class="sidebar-link flex items-center gap-3 px-3 py-2.5 rounded-xl hover:bg-pink-50/70 hover:text-pink-700 transition">
                 <i class="fa-solid fa-house w-4 text-center text-slate-400 text-xs"></i> Home
             </a>
@@ -556,26 +962,29 @@
             <a href="https://wa.me/919133095062?text=Hello%20Y.%20Uma%20Mahesh,%20I%20would%20like%20to%20inquire%20about%20services." target="_blank" rel="noopener noreferrer" class="mt-1 flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white px-3 py-2.5 rounded-xl text-xs font-extrabold transition">
                 <i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp
             </a>
+            <p class="flex items-center justify-center gap-1.5 pt-1.5 text-[10px] font-medium text-slate-400">
+                <i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i> Light / dark follows your device
+            </p>
         </div>
     </aside>
 
     <!-- 1. TOP INSTITUTIONAL & DIRECT CONTACT BAR -->
-    <div class="theme-soft soft-topbar text-xs py-2.5 px-4 border-b min-[1280px]:hidden">
-        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+    <div class="site-topbar text-[11px] py-1.5 px-4 border-b min-[1280px]:hidden">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-1.5 sm:gap-2">
             <div class="flex flex-wrap items-center justify-center sm:justify-start gap-3 sm:gap-5">
-                <span class="inline-flex items-center gap-1.5 font-medium text-slate-200">
-                    <i class="fa-solid fa-location-dot text-pink-500"></i> Hyderabad, Telangana &amp; Pan-India Advisory
+                <span class="inline-flex items-center gap-1.5 font-medium text-slate-600">
+                    <i class="fa-solid fa-location-dot text-pink-700"></i> Hyderabad, Telangana &amp; Pan-India Advisory
                 </span>
             </div>
-            <div class="flex items-center gap-3 sm:gap-4 font-semibold">
-                <a href="tel:+919133095062" class="hover:text-gold-400 transition-colors inline-flex items-center gap-1.5">
-                    <i class="fa-solid fa-phone text-gold-500"></i> +91 9133095062
+            <div class="flex items-center gap-3 sm:gap-4 font-semibold text-slate-700">
+                <a href="tel:+919133095062" class="hover:text-pink-700 transition-colors inline-flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-gold-600"></i> +91 9133095062
                 </a>
-                <span class="text-slate-700">|</span>
-                <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;tf=1&amp;to=maheshconsvcs%40gmail.com" target="_blank" rel="noopener noreferrer" title="Compose an email in Gmail" class="hidden sm:inline-flex hover:text-gold-400 transition-colors items-center gap-1.5">
-                    <i class="fa-solid fa-envelope text-pink-400"></i> maheshconsvcs@gmail.com
+                <span class="text-slate-400">|</span>
+                <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;tf=1&amp;to=maheshconsvcs%40gmail.com" target="_blank" rel="noopener noreferrer" title="Compose an email in Gmail" class="hidden sm:inline-flex hover:text-pink-700 transition-colors items-center gap-1.5">
+                    <i class="fa-solid fa-envelope text-pink-700"></i> maheshconsvcs@gmail.com
                 </a>
-                <a href="#dashboard" class="bg-slate-800 hover:bg-slate-700 text-amber-300 px-2.5 py-1 rounded-lg border border-slate-700 inline-flex items-center gap-1.5 transition">
+                <a href="#dashboard" class="bg-slate-100 hover:bg-slate-200 text-navy-900 px-2.5 py-1 rounded-lg border border-slate-200 inline-flex items-center gap-1.5 transition">
                     <i class="fa-solid fa-gauge-high text-[10px]"></i> Dashboard
                 </a>
             </div>
@@ -583,19 +992,19 @@
     </div>
 
     <!-- 2. STICKY EXECUTIVE HEADER WITH MEGA-DROPDOWNS -->
-    <header class="sticky top-9 z-40 bg-white/95 backdrop-blur-md shadow-xs border-b border-slate-200 min-[1280px]:hidden">
+    <header class="site-header sticky top-9 z-40 min-[1280px]:hidden">
         <div class="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center gap-6 h-20 sm:h-28">
+            <div class="flex justify-between items-center gap-4 sm:gap-6 h-[68px] sm:h-[76px]">
                 <!-- Brand Identity -->
-                <a href="#home" class="flex items-center gap-3 group shrink-0">
-                    <div class="w-11 h-11 sm:w-12 sm:h-12 blr-services-gradient rounded-xl flex items-center justify-center text-white font-extrabold text-[13px] sm:text-[15px] tracking-tight shadow-md group-hover:scale-105 transition-transform" aria-hidden="true">
+                <a href="#home" class="flex items-center gap-2.5 sm:gap-3 group shrink-0">
+                    <div class="w-9 h-9 sm:w-10 sm:h-10 blr-services-gradient rounded-xl flex items-center justify-center text-white font-extrabold text-[11px] sm:text-xs tracking-tight shadow-md group-hover:scale-105 transition-transform" aria-hidden="true">
                         MCS
                     </div>
                     <div>
-                        <span class="block font-heading text-[19px] sm:text-xl md:text-[22px] font-extrabold text-navy-900 tracking-tight leading-[1.02]">
+                        <span class="block font-heading text-[16px] sm:text-[18px] md:text-[20px] font-extrabold text-navy-900 tracking-tight leading-[1.02]">
                             MAHESH<br> CONSULTANCY<br> SERVICES
                         </span>
-                        <span class="hidden sm:block text-[11px] sm:text-xs md:text-sm font-bold text-pink-700 tracking-wider uppercase mt-1 whitespace-nowrap">
+                        <span class="hidden sm:block text-[10px] md:text-[11px] font-bold text-pink-700 tracking-wider uppercase mt-0.5 whitespace-nowrap">
                             Y. UMA MAHESH &bull; Certified Accountant
                         </span>
                     </div>
@@ -638,23 +1047,23 @@
                             <div class="grid grid-cols-2 gap-2">
                                 <button type="button" onclick="openServiceModal('direct-tax')" class="text-left p-2.5 rounded-xl hover:bg-pink-50/70 border border-transparent hover:border-pink-200 transition">
                                     <span class="block text-xs font-extrabold text-navy-900">Income Tax Services</span>
-                                    <span class="block text-[11px] text-slate-500 font-normal">ITR Filing, Representation, TDS/TCS, 15CA/145 and 15CB/146..</span>
+                                    <span class="block text-[11px] text-slate-500 font-normal">ITR Filing, Representation, TDS/TCS, 15CA/145 and 15CB/146.</span>
                                 </button>
                                 <button type="button" onclick="openServiceModal('indirect-tax')" class="text-left p-2.5 rounded-xl hover:bg-pink-50/70 border border-transparent hover:border-pink-200 transition">
                                     <span class="block text-xs font-extrabold text-navy-900">GST and Other Indirect Taxes</span>
-                                    <span class="block text-[11px] text-slate-500 font-normal">GST Registration, Returns, GST Audit, SCN Replies..</span>
+                                    <span class="block text-[11px] text-slate-500 font-normal">GST Registration, Returns, GST Audit, SCN Replies.</span>
                                 </button>
                                 <button type="button" onclick="openServiceModal('advisory')" class="text-left p-2.5 rounded-xl hover:bg-pink-50/70 border border-transparent hover:border-pink-200 transition">
                                     <span class="block text-xs font-extrabold text-navy-900">Business Planning, Forecasting and Budgeting</span>
-                                    <span class="block text-[11px] text-slate-500 font-normal">Business Plans, Budgets, Project Feasibility, CMA..</span>
+                                    <span class="block text-[11px] text-slate-500 font-normal">Business Plans, Budgets, Project Feasibility, CMA.</span>
                                 </button>
                                 <button type="button" onclick="openServiceModal('secretarial')" class="text-left p-2.5 rounded-xl hover:bg-pink-50/70 border border-transparent hover:border-pink-200 transition">
                                     <span class="block text-xs font-extrabold text-navy-900">Secretarial Services</span>
-                                    <span class="block text-[11px] text-slate-500 font-normal">Pvt Ltd, Public, Sec 8, Subsidiary, Branch/Liaison..</span>
+                                    <span class="block text-[11px] text-slate-500 font-normal">Pvt Ltd, Public, Sec 8, Subsidiary, Branch/Liaison.</span>
                                 </button>
                                 <button type="button" onclick="openServiceModal('bookkeeping')" class="text-left p-2.5 rounded-xl hover:bg-pink-50/70 border border-transparent hover:border-pink-200 transition">
                                     <span class="block text-xs font-extrabold text-navy-900">Book Keeping Services</span>
-                                    <span class="block text-[11px] text-slate-500 font-normal">In-house Accounting, Financial Statements, MIS..</span>
+                                    <span class="block text-[11px] text-slate-500 font-normal">In-house Accounting, Financial Statements, MIS.</span>
                                 </button>
                                 <button type="button" onclick="openServiceModal('other-services')" class="col-span-2 text-left p-2.5 rounded-xl bg-slate-50 hover:bg-pink-50/70 border border-slate-200/80 transition flex items-center justify-between">
                                     <div>
@@ -704,10 +1113,10 @@
         <div id="mobileMenuDrawer" class="hidden min-[1100px]:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-xl max-h-[82vh] overflow-y-auto">
             <a href="#home" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Home</a>
             <a href="#about" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">About &amp; Core Values</a>
-            <a href="#services" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-pink-700 bg-pink-50/70">Services (All 6 Service Areas)</a>
+            <a href="#services" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Services (All 6 Service Areas)</a>
             <a href="#knowledge-bank" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Knowledge Bank &amp; Calculators</a>
             <a href="#calendar" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">12-Month Compliance Calendar</a>
-            <a href="#dashboard" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-extrabold text-indigo-700 bg-indigo-50">Compliance Dashboard</a>
+            <a href="#dashboard" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Compliance Dashboard</a>
             <a href="#faq" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">FAQs</a>
             <a href="#statutory-repository" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Statutory Repository</a>
             <a href="#query" onclick="toggleMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-slate-800 hover:bg-slate-100">Submit Query</a>
@@ -718,80 +1127,80 @@
     <main id="main-content">
 
     <!-- 3. EXECUTIVE HERO BANNER (#home) -->
-    <section id="home" class="theme-soft soft-hero relative pt-8 pb-16 sm:pt-10 sm:pb-24 overflow-hidden">
-        <div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: radial-gradient(#93c5fd 1px, transparent 1px); background-size: 26px 26px;"></div>
+    <section id="home" class="soft-hero relative overflow-hidden" aria-labelledby="hero-heading">
+        <div class="absolute inset-0 opacity-20 pointer-events-none" style="background-image: radial-gradient(var(--border-strong) 1px, transparent 1px); background-size: 24px 24px;"></div>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="grid lg:grid-cols-12 gap-10 items-center">
-                <div class="lg:col-span-7 space-y-6">
-                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-bold tracking-wider text-pink-300">
-                        <span class="w-2 h-2 rounded-full bg-pink-500 animate-pulse"></span>
+            <div class="grid lg:grid-cols-12 gap-6 lg:gap-8 items-center">
+                <div class="lg:col-span-7 space-y-4 sm:space-y-5">
+                    <div class="hero-badge">
+                        <span class="pulse-dot" aria-hidden="true"></span>
                         Welcome to Mahesh Consultancy Services
                     </div>
-                    <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
-                        Tax, GST, Accounting &amp; Payroll Services in <span class="text-transparent bg-clip-text bg-gradient-to-r from-indigo-700 via-blue-600 to-teal-600">Hyderabad</span>
+                    <h1 id="hero-heading" class="hero-title">
+                        Tax, GST, Accounting &amp; Payroll Services in <span class="hero-highlight">Hyderabad</span>
                     </h1>
-                    <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
-                        Led by <strong class="text-white">Y. Uma Mahesh (Certified Accountant)</strong> in Hyderabad &amp; Beyond—delivering ethical, proactive, and personalized statutory compliance, assurance, and financial advisory services across India. Serving businesses and individuals in their accounting, payroll and taxation matters.
+                    <p class="hero-lead max-w-2xl">
+                        Led by <strong class="text-navy-900 font-bold">Y. Uma Mahesh (Certified Accountant)</strong> in Hyderabad &amp; Beyond—delivering ethical, proactive, and personalized statutory compliance, assurance, and financial advisory services across India. Serving businesses and individuals in their accounting, payroll and taxation matters.
                     </p>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1">
-                        <div class="bg-slate-900/85 border border-slate-800 rounded-xl p-3.5">
-                            <div class="text-xs font-extrabold text-pink-400 tracking-wider"><i class="fa-solid fa-building-columns mr-1.5"></i> One-Roof Platform</div>
-                            <p class="text-[11px] text-slate-400 mt-1">Six tax, advisory, secretarial and bookkeeping service areas.</p>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-0.5">
+                        <div class="info-card">
+                            <div class="text-xs font-extrabold text-pink-700"><i class="fa-solid fa-building-columns mr-1.5" aria-hidden="true"></i> One-Roof Platform</div>
+                            <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Six tax, advisory, secretarial and bookkeeping service areas.</p>
                         </div>
-                        <div class="bg-slate-900/85 border border-slate-800 rounded-xl p-3.5">
-                            <div class="text-xs font-extrabold text-emerald-400 tracking-wider"><i class="fa-solid fa-check-double mr-1.5"></i> 100% Accuracy</div>
-                            <p class="text-[11px] text-slate-400 mt-1">Steady quality approach with zero hidden fees.</p>
+                        <div class="info-card">
+                            <div class="text-xs font-extrabold text-emerald-700"><i class="fa-solid fa-check-double mr-1.5" aria-hidden="true"></i> 100% Accuracy</div>
+                            <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">Steady quality approach with zero hidden fees.</p>
                         </div>
                     </div>
-                    <div class="flex flex-wrap gap-3.5 pt-2">
-                        <a href="#services" class="px-6 py-3.5 rounded-xl blr-services-gradient text-white font-bold text-sm shadow-lg hover:opacity-95 transition">
+                    <div class="flex flex-wrap gap-2 pt-1">
+                        <a href="#services" class="btn-primary px-4 py-2.5 text-[13px]">
                             Explore All 6 Services
                         </a>
-                        <a href="#dashboard" class="px-6 py-3.5 rounded-xl bg-white text-navy-900 font-bold text-sm hover:bg-slate-100 transition inline-flex items-center gap-2">
-                            <i class="fa-solid fa-gauge-high text-pink-700"></i> Open Services Dashboard
+                        <a href="#dashboard" class="btn-secondary px-4 py-2.5 text-[13px]">
+                            <i class="fa-solid fa-gauge-high text-pink-700" aria-hidden="true"></i> Open Services Dashboard
                         </a>
-                        <a href="https://wa.me/919133095062?text=Hello%20Y.%20Uma%20Mahesh,%20I%20would%20like%20to%20schedule%20a%20consultation." target="_blank" rel="noopener noreferrer" class="px-5 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm transition inline-flex items-center gap-2">
-                            <i class="fa-brands fa-whatsapp text-lg"></i> WhatsApp Desk
+                        <a href="https://wa.me/919133095062?text=Hello%20Y.%20Uma%20Mahesh,%20I%20would%20like%20to%20schedule%20a%20consultation." target="_blank" rel="noopener noreferrer" class="btn-wa px-4 py-2.5 text-[13px]">
+                            <i class="fa-brands fa-whatsapp text-base" aria-hidden="true"></i> WhatsApp Desk
                         </a>
                     </div>
                 </div>
 
-                <!-- Right Column: Practitioner & Live Compliance Status Card -->
+                <!-- Right Column: Practitioner &amp; Live Compliance Status Card -->
                 <div id="practitioner" class="lg:col-span-5">
-                    <div class="bg-slate-900/90 border border-slate-700/80 rounded-2xl p-6 sm:p-7 shadow-2xl space-y-5">
-                        <div class="flex items-center justify-between border-b border-slate-800 pb-4">
-                            <div class="flex items-center gap-3.5">
-                                <div class="w-14 h-14 rounded-2xl blr-services-gradient text-white flex items-center justify-center font-extrabold text-lg tracking-tight shadow-md" aria-hidden="true">
+                    <div class="practitioner-card space-y-4">
+                        <div class="flex items-center justify-between gap-3 border-b border-slate-200 pb-3.5">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-xl blr-services-gradient text-white flex items-center justify-center font-extrabold text-sm tracking-tight shadow-md shrink-0" aria-hidden="true">
                                     MCS
                                 </div>
                                 <div>
-                                    <div class="text-[11px] tracking-widest text-pink-400 font-bold">Principal Practitioner</div>
-                                    <div class="text-xl font-extrabold text-white mt-0.5">Y. UMA MAHESH</div>
-                                    <div class="text-xs text-slate-400">Certified Accountant &bull; Hyderabad &amp; Beyond</div>
+                                    <div class="text-[10px] tracking-widest text-pink-700 font-extrabold">Principal Practitioner</div>
+                                    <div class="text-lg sm:text-xl font-extrabold text-navy-900 mt-0.5 leading-tight">Y. UMA MAHESH</div>
+                                    <div class="text-[11px] text-slate-600">Certified Accountant &bull; Hyderabad &amp; Beyond</div>
                                 </div>
                             </div>
-                            <span class="px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 text-xs font-semibold">
+                            <span class="px-2.5 py-1 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 text-[10px] font-bold whitespace-nowrap">
                                 Active Desk
                             </span>
                         </div>
-                        <p class="text-xs text-slate-300 leading-relaxed bg-slate-800/70 p-3.5 rounded-xl border border-slate-700/70">
+                        <p class="quote text-xs text-slate-700 leading-relaxed p-3.5 rounded-xl">
                             "I believe in partnering with clients rather than being a distant service provider—providing direct practitioner supervision, transparent compliance calendars, and timely statutory filings."
                         </p>
                         <div class="grid grid-cols-2 gap-3 text-sm">
-                            <a href="#services" aria-label="View all 6 service areas" class="kpi-link group p-3.5 rounded-xl bg-slate-800/70 border border-slate-700/60 hover:border-pink-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-pink-200 transition-colors">
-                                <div class="text-pink-400 font-extrabold text-xl">06</div>
-                                <div class="text-slate-300 text-xs mt-0.5 flex items-center gap-1.5">Service Areas <i class="fa-solid fa-arrow-right text-[9px] opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition" aria-hidden="true"></i></div>
+                            <a href="#services" aria-label="View all 6 service areas" class="kpi-link group">
+                                <div class="text-pink-700 font-extrabold text-xl leading-none">06</div>
+                                <div class="text-slate-700 text-xs mt-1.5 flex items-center gap-1.5">Service Areas <i class="fa-solid fa-arrow-right text-[9px] opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition" aria-hidden="true"></i></div>
                             </a>
-                            <a href="#calendar" aria-label="View the 12-month statutory tax calendar" class="kpi-link group p-3.5 rounded-xl bg-slate-800/70 border border-slate-700/60 hover:border-amber-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-200 transition-colors">
-                                <div class="text-amber-400 font-extrabold text-xl">12-Mo</div>
-                                <div class="text-slate-300 text-xs mt-0.5 flex items-center gap-1.5">Statutory Tax Calendar <i class="fa-solid fa-arrow-right text-[9px] opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition" aria-hidden="true"></i></div>
+                            <a href="#calendar" aria-label="View the 12-month statutory tax calendar" class="kpi-link group">
+                                <div class="text-gold-600 font-extrabold text-xl leading-none">12-Mo</div>
+                                <div class="text-slate-700 text-xs mt-1.5 flex items-center gap-1.5">Statutory Tax Calendar <i class="fa-solid fa-arrow-right text-[9px] opacity-0 -translate-x-1 group-hover:opacity-100 group-hover:translate-x-0 transition" aria-hidden="true"></i></div>
                             </a>
                         </div>
-                        <div class="pt-1 flex items-center justify-between gap-2.5">
-                            <a href="tel:+919133095062" class="flex-1 text-center py-2.5 px-3 rounded-xl bg-slate-800 hover:bg-slate-700 text-white text-xs font-bold border border-slate-700 transition">
-                                <i class="fa-solid fa-phone text-gold-400 mr-1"></i> +91 9133095062
+                        <div class="pt-0.5 flex items-center gap-2.5">
+                            <a href="tel:+919133095062" class="btn-secondary flex-1 text-center py-2.5 px-3 text-xs">
+                                <i class="fa-solid fa-phone text-gold-600" aria-hidden="true"></i> +91 9133095062
                             </a>
-                            <button type="button" onclick="openCallbackModal('Direct Consultation with Y. Uma Mahesh')" class="flex-1 py-2.5 px-3 rounded-xl blr-services-gradient text-white text-xs font-bold shadow transition">
+                            <button type="button" onclick="openCallbackModal('Direct Consultation with Y. Uma Mahesh')" class="btn-primary flex-1 py-2.5 px-3 text-xs">
                                 Request Callback
                             </button>
                         </div>
@@ -802,17 +1211,17 @@
     </section>
 
     <!-- 4. ABOUT Mahesh Consultancy & CORE VALUES (#about) -->
-    <section id="about" class="py-16 sm:py-20 bg-white border-b border-slate-200">
+    <section id="about" class="border-b border-slate-200" aria-labelledby="about-heading">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid lg:grid-cols-12 gap-12 items-start">
-                <div class="lg:col-span-6 space-y-4">
+            <div class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+                <div class="lg:col-span-6 space-y-3.5">
                     <div class="flex items-center gap-3">
-                        <span class="text-xs font-extrabold tracking-[0.2em] text-pink-700">About</span>
-                        <span class="h-[2px] w-12 bg-pink-600"></span>
+                        <span class="section-kicker !mb-0">About</span>
+                        <span class="h-[2px] w-10 bg-pink-600" aria-hidden="true"></span>
                     </div>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900">Synopsis, Philosophy &amp; Approach</h2>
-                    <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
-                        <strong>Mahesh Consultancy Services</strong> is the professional desk of <strong>Y. Uma Mahesh (Certified Accountant)</strong>, providing accounting, taxation and corporate secretarial services from <strong>Hyderabad</strong> to clients across India.
+                    <h2 id="about-heading" class="section-title">Synopsis, Philosophy &amp; Approach</h2>
+                    <p class="text-slate-600 text-sm sm:text-[15px] leading-relaxed">
+                        <strong class="text-navy-900">Mahesh Consultancy Services</strong> is the professional desk of <strong class="text-navy-900">Y. Uma Mahesh (Certified Accountant)</strong>, providing accounting, taxation and corporate secretarial services from <strong class="text-navy-900">Hyderabad</strong> to clients across India.
                     </p>
                     <p class="text-slate-600 text-sm leading-relaxed">
                         All six core statutory disciplines are brought together under a single one-roof platform—helping proprietors, partnerships, LLPs, startups, trusts and corporate entities navigate Indian regulatory compliance with precision and peace of mind.
@@ -822,28 +1231,28 @@
                     </p>
                 </div>
 
-                <div id="core-values" class="lg:col-span-6 space-y-4">
+                <div id="core-values" class="lg:col-span-6 space-y-3.5">
                     <div class="flex items-center gap-3">
-                        <span class="text-xs font-extrabold tracking-[0.2em] text-indigo-800">Committed to</span>
-                        <span class="h-[2px] w-12 bg-indigo-700"></span>
+                        <span class="section-kicker !mb-0">Committed to</span>
+                        <span class="h-[2px] w-10 bg-indigo-700" aria-hidden="true"></span>
                     </div>
-                    <h3 class="text-2xl font-extrabold text-navy-900">Core Values &amp; Commitments</h3>
-                    <div class="grid sm:grid-cols-2 gap-3.5 pt-1">
-                        <div class="p-4 rounded-xl border border-slate-200 bg-slate-50/70">
+                    <h3 class="text-xl sm:text-2xl font-extrabold text-navy-900 tracking-tight">Core Values &amp; Commitments</h3>
+                    <div class="grid sm:grid-cols-2 gap-3 pt-0.5">
+                        <div class="card-soft p-3.5">
                             <div class="font-bold text-navy-900 text-sm">Steady Approach to Quality</div>
-                            <p class="text-xs text-slate-600 mt-1">Meticulous verification across every audit trail, return, and financial statement.</p>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">Meticulous verification across every audit trail, return, and financial statement.</p>
                         </div>
-                        <div class="p-4 rounded-xl border border-slate-200 bg-slate-50/70">
+                        <div class="card-soft p-3.5">
                             <div class="font-bold text-navy-900 text-sm">Timely &amp; Proactive</div>
-                            <p class="text-xs text-slate-600 mt-1">Advance compliance alerts ahead of GST, TDS, Advance Tax, and ROC deadlines.</p>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">Advance compliance alerts ahead of GST, TDS, Advance Tax, and ROC deadlines.</p>
                         </div>
-                        <div class="p-4 rounded-xl border border-slate-200 bg-slate-50/70">
+                        <div class="card-soft p-3.5">
                             <div class="font-bold text-navy-900 text-sm">One-Roof Platform</div>
-                            <p class="text-xs text-slate-600 mt-1">Income tax, GST and other indirect taxes, business planning, secretarial and book keeping.</p>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">Income tax, GST and other indirect taxes, business planning, secretarial and book keeping.</p>
                         </div>
-                        <div class="p-4 rounded-xl border border-slate-200 bg-slate-50/70">
+                        <div class="card-soft p-3.5">
                             <div class="font-bold text-navy-900 text-sm">Ethical &amp; Confidential</div>
-                            <p class="text-xs text-slate-600 mt-1">Uncompromising moral values and encrypted client record protection.</p>
+                            <p class="text-xs text-slate-600 mt-1 leading-relaxed">Uncompromising moral values and encrypted client record protection.</p>
                         </div>
                     </div>
                 </div>
@@ -851,160 +1260,115 @@
         </div>
     </section>
 
-    <!-- 5. SERVICES SECTION: BLR MAGENTA-TO-INDIGO "WHAT WE DO" 3x2 GRID (#services) -->
-    <section id="services" class="blr-services-gradient py-20 text-white relative">
+    <!-- 5. SERVICES SECTION: WHAT WE DO 3x2 GRID (#services) -->
+    <section id="services" class="blr-services-gradient relative text-white" aria-labelledby="services-heading">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+            <div class="section-head flex flex-col md:flex-row md:items-end justify-between gap-3">
                 <div>
-                    <div class="flex items-center gap-3 mb-2">
-                        <span class="text-xs sm:text-sm font-bold tracking-[0.22em] text-white/95">Services</span>
-                        <span class="h-[1.5px] w-16 bg-white/80"></span>
+                    <div class="flex items-center gap-3 mb-1.5">
+                        <span class="text-[11px] sm:text-xs font-extrabold tracking-[0.18em] text-white/95">Services</span>
+                        <span class="h-[1.5px] w-12 bg-white/70" aria-hidden="true"></span>
                     </div>
-                    <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-white">
-                        What we do
-                    </h2>
+                    <h2 id="services-heading" class="section-title !text-white">What we do</h2>
                 </div>
-                <p class="text-white/90 text-xs sm:text-sm max-w-md">
+                <p class="text-white/85 text-xs sm:text-sm max-w-md leading-relaxed">
                     Click any service card below to view the complete list of sub-services, statutory representations, and compliance engagements.
                 </p>
             </div>
 
-            <!-- 3x2 White Rounded Cards Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
-
+            <!-- 3x2 Service Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
 
                 <!-- Card 1: Income Tax Services -->
-                <div role="button" tabindex="0" onclick="openServiceModal('direct-tax')" onkeydown="if(event.key==='Enter'||event.key===' ')openServiceModal('direct-tax')" class="blr-card cursor-pointer bg-white text-slate-800 rounded-xl p-7 shadow-xl flex items-start gap-5 group">
-                    <div class="shrink-0 mt-1">
-                        <svg class="w-12 h-12 text-[#4c1d95] group-hover:scale-105 transition" viewBox="0 0 48 48" fill="currentColor">
-                            <path d="M22 4C11.5 4 3 12.5 3 23s8.5 19 19 19c7.8 0 14.5-4.7 17.4-11.4L22 23V4z"/>
-                            <path d="M26 4v16.5l14.3 7.2C41.4 25.3 42 22.7 42 20c0-8.8-7.2-16-16-16z" opacity="0.88"/>
-                        </svg>
+                <div role="button" tabindex="0" onclick="openServiceModal('direct-tax')" onkeydown="if(event.key==='Enter'||event.key===' ')openServiceModal('direct-tax')" class="blr-card service-card flex items-start gap-4 group">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg class="w-full h-full" viewBox="0 0 48 48" fill="currentColor"><path d="M22 4C11.5 4 3 12.5 3 23s8.5 19 19 19c7.8 0 14.5-4.7 17.4-11.4L22 23V4z"/><path d="M26 4v16.5l14.3 7.2C41.4 25.3 42 22.7 42 20c0-8.8-7.2-16-16-16z" opacity="0.88"/></svg>
                     </div>
-                    <div class="space-y-2.5 flex-1">
-                        <h3 class="font-bold text-lg text-slate-900 group-hover:text-pink-700 transition">
-                            Income Tax Services
-                        </h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
-                            Preparation and Filing of Income Tax Returns of Corporate and Non-Corporate entities Representation..
-                        </p>
-                        <div class="pt-1 text-xs font-bold text-pink-700">View All Sub-Services &rarr;</div>
+                    <div class="space-y-1.5 flex-1">
+                        <h3 class="font-bold group-hover:text-pink-700 transition">Income Tax Services</h3>
+                        <p>Preparation and Filing of Income Tax Returns of Corporate and Non-Corporate entities Representation.</p>
+                        <div class="pt-1 service-link">View All Sub-Services &rarr;</div>
                     </div>
                 </div>
 
                 <!-- Card 2: GST and Other Indirect Taxes -->
-                <div role="button" tabindex="0" onclick="openServiceModal('indirect-tax')" onkeydown="if(event.key==='Enter'||event.key===' ')openServiceModal('indirect-tax')" class="blr-card cursor-pointer bg-white text-slate-800 rounded-xl p-7 shadow-xl flex items-start gap-5 group">
-                    <div class="shrink-0 mt-1">
-                        <svg class="w-12 h-12 text-[#4c1d95] group-hover:scale-105 transition" viewBox="0 0 48 48" fill="currentColor">
-                            <path d="M22 4C11.5 4 3 12.5 3 23s8.5 19 19 19c7.8 0 14.5-4.7 17.4-11.4L22 23V4z"/>
-                            <path d="M26 4v16.5l14.3 7.2C41.4 25.3 42 22.7 42 20c0-8.8-7.2-16-16-16z" opacity="0.88"/>
-                        </svg>
+                <div role="button" tabindex="0" onclick="openServiceModal('indirect-tax')" onkeydown="if(event.key==='Enter'||event.key===' ')openServiceModal('indirect-tax')" class="blr-card service-card flex items-start gap-4 group">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg class="w-full h-full" viewBox="0 0 48 48" fill="currentColor"><path d="M22 4C11.5 4 3 12.5 3 23s8.5 19 19 19c7.8 0 14.5-4.7 17.4-11.4L22 23V4z"/><path d="M26 4v16.5l14.3 7.2C41.4 25.3 42 22.7 42 20c0-8.8-7.2-16-16-16z" opacity="0.88"/></svg>
                     </div>
-                    <div class="space-y-2.5 flex-1">
-                        <h3 class="font-bold text-lg text-slate-900 group-hover:text-pink-700 transition">
-                            GST and Other Indirect Taxes
-                        </h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
-                            Registration and Filing of GST returns, GST Audit, Representation before GST officials,Any other compliances..
-                        </p>
-                        <div class="pt-1 text-xs font-bold text-pink-700">View All Sub-Services &rarr;</div>
+                    <div class="space-y-1.5 flex-1">
+                        <h3 class="font-bold group-hover:text-pink-700 transition">GST and Other Indirect Taxes</h3>
+                        <p>Registration and Filing of GST returns, GST Audit, Representation before GST officials, Any other compliances.</p>
+                        <div class="pt-1 service-link">View All Sub-Services &rarr;</div>
                     </div>
                 </div>
 
                 <!-- Card 3: Business Planning, Forecasting and Budgeting -->
-                <div role="button" tabindex="0" onclick="openServiceModal('advisory')" onkeydown="if(event.key==='Enter'||event.key===' ')openServiceModal('advisory')" class="blr-card cursor-pointer bg-white text-slate-800 rounded-xl p-7 shadow-xl flex items-start gap-5 group">
-                    <div class="shrink-0 mt-1">
-                        <svg class="w-12 h-12 text-[#4c1d95] group-hover:scale-105 transition" viewBox="0 0 48 48" fill="currentColor">
-                            <path d="M22 4C11.5 4 3 12.5 3 23s8.5 19 19 19c7.8 0 14.5-4.7 17.4-11.4L22 23V4z"/>
-                            <path d="M26 4v16.5l14.3 7.2C41.4 25.3 42 22.7 42 20c0-8.8-7.2-16-16-16z" opacity="0.88"/>
-                        </svg>
+                <div role="button" tabindex="0" onclick="openServiceModal('advisory')" onkeydown="if(event.key==='Enter'||event.key===' ')openServiceModal('advisory')" class="blr-card service-card flex items-start gap-4 group">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg class="w-full h-full" viewBox="0 0 48 48" fill="currentColor"><path d="M22 4C11.5 4 3 12.5 3 23s8.5 19 19 19c7.8 0 14.5-4.7 17.4-11.4L22 23V4z"/><path d="M26 4v16.5l14.3 7.2C41.4 25.3 42 22.7 42 20c0-8.8-7.2-16-16-16z" opacity="0.88"/></svg>
                     </div>
-                    <div class="space-y-2.5 flex-1">
-                        <h3 class="font-bold text-lg text-slate-900 group-hover:text-pink-700 transition">
-                            Business Planning, Forecasting and Budgeting
-                        </h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
-                            Preparing Business Plans, Budget and Forecast, Conduct a feasibility study of the project..
-                        </p>
-                        <div class="pt-1 text-xs font-bold text-pink-700">View All Sub-Services &rarr;</div>
+                    <div class="space-y-1.5 flex-1">
+                        <h3 class="font-bold group-hover:text-pink-700 transition">Business Planning, Forecasting and Budgeting</h3>
+                        <p>Preparing Business Plans, Budget and Forecast, Conduct a feasibility study of the project.</p>
+                        <div class="pt-1 service-link">View All Sub-Services &rarr;</div>
                     </div>
                 </div>
 
                 <!-- Card 4: Secretarial Services -->
-                <div role="button" tabindex="0" onclick="openServiceModal('secretarial')" onkeydown="if(event.key==='Enter'||event.key===' ')openServiceModal('secretarial')" class="blr-card cursor-pointer bg-white text-slate-800 rounded-xl p-7 shadow-xl flex items-start gap-5 group">
-                    <div class="shrink-0 mt-1">
-                        <svg class="w-12 h-12 text-[#4c1d95] group-hover:scale-105 transition" viewBox="0 0 48 48" fill="currentColor">
-                            <path d="M22 4C11.5 4 3 12.5 3 23s8.5 19 19 19c7.8 0 14.5-4.7 17.4-11.4L22 23V4z"/>
-                            <path d="M26 4v16.5l14.3 7.2C41.4 25.3 42 22.7 42 20c0-8.8-7.2-16-16-16z" opacity="0.88"/>
-                        </svg>
+                <div role="button" tabindex="0" onclick="openServiceModal('secretarial')" onkeydown="if(event.key==='Enter'||event.key===' ')openServiceModal('secretarial')" class="blr-card service-card flex items-start gap-4 group">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg class="w-full h-full" viewBox="0 0 48 48" fill="currentColor"><path d="M22 4C11.5 4 3 12.5 3 23s8.5 19 19 19c7.8 0 14.5-4.7 17.4-11.4L22 23V4z"/><path d="M26 4v16.5l14.3 7.2C41.4 25.3 42 22.7 42 20c0-8.8-7.2-16-16-16z" opacity="0.88"/></svg>
                     </div>
-                    <div class="space-y-2.5 flex-1">
-                        <h3 class="font-bold text-lg text-slate-900 group-hover:text-pink-700 transition">
-                            Secretarial Services
-                        </h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
-                            Formation of Indian Private / Public / Section 8 Companies / 100% subsidiary / Branch office / Liaison Office..
-                        </p>
-                        <div class="pt-1 text-xs font-bold text-pink-700">View All Sub-Services &rarr;</div>
+                    <div class="space-y-1.5 flex-1">
+                        <h3 class="font-bold group-hover:text-pink-700 transition">Secretarial Services</h3>
+                        <p>Formation of Indian Private / Public / Section 8 Companies / 100% subsidiary / Branch office / Liaison Office.</p>
+                        <div class="pt-1 service-link">View All Sub-Services &rarr;</div>
                     </div>
                 </div>
 
                 <!-- Card 5: Book Keeping Services -->
-                <div role="button" tabindex="0" onclick="openServiceModal('bookkeeping')" onkeydown="if(event.key==='Enter'||event.key===' ')openServiceModal('bookkeeping')" class="blr-card cursor-pointer bg-white text-slate-800 rounded-xl p-7 shadow-xl flex items-start gap-5 group">
-                    <div class="shrink-0 mt-1">
-                        <svg class="w-12 h-12 text-[#4c1d95] group-hover:scale-105 transition" viewBox="0 0 48 48" fill="currentColor">
-                            <path d="M22 4C11.5 4 3 12.5 3 23s8.5 19 19 19c7.8 0 14.5-4.7 17.4-11.4L22 23V4z"/>
-                            <path d="M26 4v16.5l14.3 7.2C41.4 25.3 42 22.7 42 20c0-8.8-7.2-16-16-16z" opacity="0.88"/>
-                        </svg>
+                <div role="button" tabindex="0" onclick="openServiceModal('bookkeeping')" onkeydown="if(event.key==='Enter'||event.key===' ')openServiceModal('bookkeeping')" class="blr-card service-card flex items-start gap-4 group">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg class="w-full h-full" viewBox="0 0 48 48" fill="currentColor"><path d="M22 4C11.5 4 3 12.5 3 23s8.5 19 19 19c7.8 0 14.5-4.7 17.4-11.4L22 23V4z"/><path d="M26 4v16.5l14.3 7.2C41.4 25.3 42 22.7 42 20c0-8.8-7.2-16-16-16z" opacity="0.88"/></svg>
                     </div>
-                    <div class="space-y-2.5 flex-1">
-                        <h3 class="font-bold text-lg text-slate-900 group-hover:text-pink-700 transition">
-                            Book Keeping Services
-                        </h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">
-                            In-house accounting, compliant with applicable Regulatory Framework, Preparation of Financial statements..
-                        </p>
-                        <div class="pt-1 text-xs font-bold text-pink-700">View All Sub-Services &rarr;</div>
+                    <div class="space-y-1.5 flex-1">
+                        <h3 class="font-bold group-hover:text-pink-700 transition">Book Keeping Services</h3>
+                        <p>In-house accounting, compliant with applicable Regulatory Framework, Preparation of Financial statements.</p>
+                        <div class="pt-1 service-link">View All Sub-Services &rarr;</div>
+                    </div>
+                </div>
+
+                <!-- Card 6: Other Services (kept in grid so all six service areas read as one set) -->
+                <div role="button" tabindex="0" onclick="openServiceModal('other-services')" onkeydown="if(event.key==='Enter'||event.key===' ')openServiceModal('other-services')" class="blr-card service-card flex items-start gap-4 group">
+                    <div class="service-icon" aria-hidden="true">
+                        <svg class="w-full h-full" viewBox="0 0 48 48" fill="currentColor"><path d="M22 4C11.5 4 3 12.5 3 23s8.5 19 19 19c7.8 0 14.5-4.7 17.4-11.4L22 23V4z"/><path d="M26 4v16.5l14.3 7.2C41.4 25.3 42 22.7 42 20c0-8.8-7.2-16-16-16z" opacity="0.88"/></svg>
+                    </div>
+                    <div class="space-y-1.5 flex-1">
+                        <h3 class="font-bold group-hover:text-pink-700 transition">Other Services (Labour Laws, Payroll, Registrations &amp; Certifications)</h3>
+                        <p>EPF &amp; ESIC Registrations/Filings, Monthly Payroll, MSME Udyam, IEC Code, Shop &amp; Establishment, RERA, FEMA &amp; Net Worth Certificates.</p>
+                        <div class="pt-1 service-link">View All Sub-Services &rarr;</div>
                     </div>
                 </div>
             </div>
-
-            <!-- Other Services -->
-            <div class="mt-8 bg-white/15 backdrop-blur-md border border-white/25 rounded-xl p-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-                <div class="flex items-center gap-4">
-                    <div class="w-10 h-10 rounded-lg bg-white text-[#4c1d95] flex items-center justify-center font-extrabold shrink-0">+</div>
-                    <div>
-                        <div class="font-bold text-white text-base">Other Services (Labour Laws, Payroll, Registrations &amp; Certifications)</div>
-                        <div class="text-xs text-white/85">EPF &amp; ESIC Registrations/Filings, Monthly Payroll, MSME Udyam, IEC Code, Shop &amp; Establishment, RERA, FEMA &amp; Net Worth Certificates.</div>
-                    </div>
-                </div>
-                <button type="button" onclick="openServiceModal('other-services')" class="px-5 py-2.5 rounded-lg bg-white text-[#311068] font-bold text-xs tracking-wider hover:bg-pink-50 transition shrink-0">
-                    Open Other Services &rarr;
-                </button>
-            </div>
-
         </div>
     </section>
 
     <!-- 6. KNOWLEDGE BANK: 6 CALCULATORS, STATUTORY UTILITIES & ACTS/RULES/FORMS (#knowledge-bank) -->
-    <section id="knowledge-bank" class="py-20 bg-white border-b border-slate-200">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
-            <div>
-                <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-4">
-                    <div>
-                        <span class="inline-flex items-center gap-1.5 text-xs font-bold text-pink-700 tracking-widest mb-1.5">
-                            <i class="fa-solid fa-compass-drafting"></i> Client Knowledge Bank &amp; Utility Suite
-                        </span>
-                        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900">Financial &amp; Tax Calculators Hub</h2>
-                        <p class="text-slate-600 text-sm mt-2 max-w-2xl">
-                            Vetted advisory calculators for Dual-FY Income Tax regime comparison, GST inclusive/exclusive computations, TDS section lookup, HRA exemption, Net Worth, and Loan EMI estimation.
-                        </p>
-                    </div>
-                </div>
+    <section id="knowledge-bank" class="border-b border-slate-200" aria-labelledby="kb-heading">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="section-head">
+                <span class="section-kicker"><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i> Client Knowledge Bank &amp; Utility Suite</span>
+                <h2 id="kb-heading" class="section-title">Financial &amp; Tax Calculators Hub</h2>
+                <p class="section-lead mt-1.5 max-w-2xl">
+                    Vetted advisory calculators for Dual-FY Income Tax regime comparison, GST inclusive/exclusive computations, TDS section lookup, HRA exemption, Net Worth, and Loan EMI estimation.
+                </p>
+            </div>
 
-                <div class="max-w-5xl mx-auto">
-                    <div class="bg-slate-100 p-2 rounded-2xl border border-slate-200 mb-6 overflow-x-auto no-scrollbar">
-                        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2 min-w-[640px]">
+            <div class="kb-grid">
+                <div class="min-w-0">
+                    <div class="tab-bar mb-3">
+                        <div class="grid grid-cols-2 sm:grid-cols-3 gap-1.5 w-full">
                             <button type="button" onclick="switchCalculatorTab('itr')" id="calcTab-itr" class="calc-tab-btn py-2.5 px-3 rounded-xl text-xs font-bold bg-navy-900 text-gold-400 shadow-xs transition-all flex items-center justify-center gap-1.5">
                                 <i class="fa-solid fa-scale-balanced"></i> Income Tax
                             </button>
@@ -1223,16 +1587,15 @@
                         </div>
                     </div>
                 </div>
-            </div>
 
             <!-- Part B: Statutory Utilities & Rate Reference Tables -->
-            <div id="reference-directory" class="pt-4">
-                <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-4">
+            <div id="reference-directory" class="min-w-0">
+                <div class="mb-3 space-y-2">
                     <div>
-                        <span class="text-xs font-bold text-indigo-700 tracking-widest">Practitioner Quick-Reference Desk</span>
-                        <h3 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">Statutory Utilities &amp; Rate Reference Tables</h3>
+                        <span class="section-kicker !mb-0.5">Practitioner Quick-Reference Desk</span>
+                        <h3 class="text-lg sm:text-xl font-extrabold text-navy-900 tracking-tight">Statutory Utilities &amp; Rate Reference Tables</h3>
                     </div>
-                    <div class="bg-slate-100 p-1.5 rounded-xl border border-slate-200 flex flex-wrap gap-1.5">
+                    <div class="tab-bar">
                         <button type="button" onclick="switchRefTab('tds-rates')" id="refTab-tds-rates" class="ref-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold bg-navy-900 text-gold-400">TDS &amp; Tax Rates</button>
                         <button type="button" onclick="switchRefTab('depreciation')" id="refTab-depreciation" class="ref-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:bg-white">Depreciation Rates</button>
                         <button type="button" onclick="switchRefTab('roc-fees')" id="refTab-roc-fees" class="ref-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:bg-white">ROC / LLP Fees</button>
@@ -1289,35 +1652,33 @@
                     </table>
                 </div>
             </div>
-
+            </div>
         </div>
     </section>
 
     <!-- 7. INTERACTIVE 12-MONTH STATUTORY COMPLIANCE CALENDAR (#calendar) -->
-    <section id="calendar" class="py-20 bg-slate-100 border-b border-slate-200">
+    <section id="calendar" class="bg-slate-100 border-b border-slate-200" aria-labelledby="calendar-heading">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+            <div class="section-head flex flex-col md:flex-row md:items-end justify-between gap-3">
                 <div>
-                    <div class="inline-flex items-center gap-2 bg-pink-50 border border-pink-200 text-pink-700 px-3.5 py-1.5 rounded-full text-xs font-bold mb-2">
-                        <i class="fa-solid fa-calendar-days"></i> Never Miss a Statutory Deadline
-                    </div>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold text-navy-900">Monthly Statutory Compliance Calendar</h2>
-                    <p class="text-slate-600 text-sm mt-2 max-w-2xl">
+                    <span class="section-kicker"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Never Miss a Statutory Deadline</span>
+                    <h2 id="calendar-heading" class="section-title">Monthly Statutory Compliance Calendar</h2>
+                    <p class="section-lead mt-1.5 max-w-2xl">
                         Explore monthly recurring obligations and month-specific due dates across GST, Income Tax/TDS, PF/ESIC Payroll, and ROC/MCA filings.
                     </p>
                 </div>
-                <div class="text-xs bg-white border border-slate-200 px-3.5 py-2 rounded-xl text-slate-700 font-semibold self-start md:self-auto shadow-2xs">
+                <div class="text-[11px] bg-white border border-slate-200 px-3 py-1.5 rounded-lg text-slate-700 font-semibold self-start md:self-auto shadow-2xs shrink-0 sm:whitespace-nowrap">
                     <i class="fa-solid fa-circle-check text-emerald-600 mr-1.5"></i> Vetted Statutory Schedule (FY 2026–27) &bull; Updated Dec 9, 2026
                 </div>
             </div>
 
             <!-- Month Selector Tabs -->
-            <div class="bg-white p-2 rounded-2xl border border-slate-200 shadow-2xs mb-6">
+            <div class="bg-white p-1.5 rounded-xl border border-slate-200 shadow-2xs mb-3">
                 <div id="monthTabs" class="grid grid-cols-3 sm:grid-cols-6 lg:grid-cols-12 gap-1.5"></div>
             </div>
 
             <!-- Category Filters & Recurring Toggle -->
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 mb-3">
                 <div id="categoryFilters" class="flex flex-wrap items-center gap-2">
                     <button type="button" onclick="setCalendarCategory('ALL')" data-cat="ALL" class="cat-btn bg-navy-900 text-white px-3.5 py-2 rounded-xl text-xs font-bold transition-all">All Filings</button>
                     <button type="button" onclick="setCalendarCategory('GST')" data-cat="GST" class="cat-btn bg-white hover:bg-slate-200 text-slate-700 border border-slate-200 px-3.5 py-2 rounded-xl text-xs font-bold transition-all">GST</button>
@@ -1326,25 +1687,25 @@
                     <button type="button" onclick="setCalendarCategory('ROC')" data-cat="ROC" class="cat-btn bg-white hover:bg-slate-200 text-slate-700 border border-slate-200 px-3.5 py-2 rounded-xl text-xs font-bold transition-all">ROC / Annual</button>
                 </div>
 
-                <label class="inline-flex items-center gap-2.5 cursor-pointer text-xs font-bold text-slate-700 bg-white border border-slate-200 px-4 py-2.5 rounded-xl select-none shadow-2xs">
+                <label class="inline-flex items-center gap-2.5 cursor-pointer text-[11px] font-bold text-slate-700 bg-white border border-slate-200 px-3 py-2 rounded-lg select-none shadow-2xs">
                     <input type="checkbox" id="toggleRecurring" checked onchange="renderComplianceCalendar()" class="rounded text-navy-900 focus:ring-navy-900 w-4 h-4">
                     <span>Include Recurring Monthly Deadlines</span>
                 </label>
             </div>
 
             <!-- Active Month Table -->
-            <div class="bg-navy-900 text-white px-5 py-4 rounded-t-2xl flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div class="bg-navy-900 text-white px-4 py-3 rounded-t-xl flex flex-col sm:flex-row sm:items-center justify-between gap-1.5">
                 <div class="flex items-center gap-2.5">
-                    <i class="fa-regular fa-calendar text-gold-400 text-lg"></i>
-                    <span id="selectedMonthTitle" class="font-bold text-base tracking-wide">November Statutory Compliance Schedule</span>
+                    <i class="fa-regular fa-calendar text-gold-400 text-base"></i>
+                    <span id="selectedMonthTitle" class="font-bold text-sm sm:text-base tracking-wide">November Statutory Compliance Schedule</span>
                 </div>
-                <span id="complianceCountBadge" class="text-xs bg-slate-800 text-gold-400 border border-slate-700 px-3.5 py-1 rounded-full font-bold self-start sm:self-auto">
+                <span id="complianceCountBadge" class="text-[11px] bg-white/10 text-gold-400 border border-white/20 px-3 py-1 rounded-full font-bold self-start sm:self-auto">
                     Showing all deadlines
                 </span>
             </div>
 
-            <div class="border border-t-0 border-slate-200 rounded-b-2xl overflow-hidden shadow-sm bg-white">
-                <div class="overflow-x-auto">
+            <div class="border border-t-0 border-slate-200 rounded-b-xl overflow-hidden shadow-sm bg-white">
+                <div class="calendar-scroll" data-scrollable>
                     <table class="w-full text-left border-collapse">
                         <thead>
                             <tr class="bg-slate-50 border-b border-slate-200 text-[11px] font-extrabold tracking-wider text-slate-500">
@@ -1363,116 +1724,113 @@
     </section>
 
     <!-- 8. SERVICES & COMPLIANCE DASHBOARD (#dashboard) -->
-    <section id="dashboard" class="soft-dash py-20 text-slate-800 border-b border-blue-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-            <!-- Dashboard Header -->
-            <div class="theme-soft flex flex-col md:flex-row md:items-end justify-between gap-4 border-b pb-6">
+    <section id="dashboard" class="soft-dash text-slate-800 border-b border-blue-100" aria-labelledby="dashboard-heading">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="section-head flex flex-col md:flex-row md:items-end justify-between gap-3 border-b border-slate-200 pb-3">
                 <div>
-                    <div class="inline-flex items-center gap-2 bg-indigo-950 border border-indigo-700/80 text-indigo-300 px-3.5 py-1.5 rounded-full text-xs font-bold mb-2">
-                        <i class="fa-solid fa-gauge-high text-pink-400"></i> Services Workspace
-                    </div>
-                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-navy-900">Services &amp; Compliance Dashboard</h2>
-                    <p class="text-slate-300 text-sm mt-1.5 max-w-2xl">
+                    <span class="section-kicker"><i class="fa-solid fa-gauge-high" aria-hidden="true"></i> Services Workspace</span>
+                    <h2 id="dashboard-heading" class="section-title">Services &amp; Compliance Dashboard</h2>
+                    <p class="section-lead mt-1.5 max-w-2xl">
                         Track upcoming statutory filings, due dates and the documents needed for each service area.
                     </p>
                 </div>
             </div>
 
             <!-- Live Service KPI Strip -->
-            <div class="theme-soft grid grid-cols-1 sm:grid-cols-3 gap-5">
-                <div class="bg-slate-800/75 border border-slate-700/80 rounded-2xl p-5">
-                    <div class="flex items-center justify-between text-xs text-slate-400 font-bold">
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 mb-4">
+                <div class="dash-card p-4">
+                    <div class="flex items-center justify-between text-[11px] text-slate-600 font-bold">
                         <span>Next Critical Filing</span>
-                        <i class="fa-solid fa-calendar-check text-amber-400"></i>
+                        <i class="fa-solid fa-calendar-check text-gold-600" aria-hidden="true"></i>
                     </div>
-                    <div id="nextFilingDate" class="text-3xl font-extrabold text-white mt-2">—</div>
-                    <div id="nextFilingDetail" class="text-[11px] text-amber-300 mt-1">Calculating the next deadline…</div>
+                    <div id="nextFilingDate" class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1.5">—</div>
+                    <div id="nextFilingDetail" class="text-[11px] text-gold-600 mt-1">Calculating the next deadline…</div>
                 </div>
-                <div class="bg-slate-800/75 border border-slate-700/80 rounded-2xl p-5">
-                    <div class="flex items-center justify-between text-xs text-slate-400 font-bold">
+                <div class="dash-card p-4">
+                    <div class="flex items-center justify-between text-[11px] text-slate-600 font-bold">
                         <span>Active Service Areas</span>
-                        <i class="fa-solid fa-layer-group text-pink-400"></i>
+                        <i class="fa-solid fa-layer-group text-pink-700" aria-hidden="true"></i>
                     </div>
-                    <div class="text-3xl font-extrabold text-white mt-2">06 Services</div>
-                    <div class="text-[11px] text-emerald-400 mt-1">Income tax, GST and other indirect taxes, business planning, secretarial, bookkeeping and other services</div>
+                    <div class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1.5">06 Services</div>
+                    <div class="text-[11px] text-emerald-700 mt-1 leading-relaxed">Income tax, GST and other indirect taxes, business planning, secretarial, bookkeeping and other services</div>
                 </div>
-                <div class="bg-slate-800/75 border border-slate-700/80 rounded-2xl p-5">
-                    <div class="flex items-center justify-between text-xs text-slate-400 font-bold">
+                <div class="dash-card p-4">
+                    <div class="flex items-center justify-between text-[11px] text-slate-600 font-bold">
                         <span>Practitioner Desk</span>
-                        <i class="fa-solid fa-user-tie text-sky-400"></i>
+                        <i class="fa-solid fa-user-tie text-pink-700" aria-hidden="true"></i>
                     </div>
-                    <div class="text-xl font-extrabold text-white mt-2.5">Y. UMA MAHESH</div>
-                    <div class="text-[11px] text-sky-300 mt-1">+91 9133095062 &bull; Hyderabad</div>
+                    <div class="text-lg sm:text-xl font-extrabold text-navy-900 mt-2">Y. UMA MAHESH</div>
+                    <div class="text-[11px] text-slate-600 mt-1">+91 9133095062 &bull; Hyderabad</div>
                 </div>
             </div>
 
-            <!-- Main Dashboard: Live December 2026 Tracker & Readiness Checklist -->
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-                <!-- Left 7 Cols: December 2026 Deadlines & Interactive Filter -->
-                <div class="theme-soft lg:col-span-7 bg-slate-800/60 border border-slate-700/80 rounded-2xl p-6 sm:p-7 space-y-5">
-                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-700 pb-4">
+            <!-- Main Dashboard: Live Tracker &amp; Readiness Checklist -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+                <!-- Left 7 Cols: Deadlines &amp; Interactive Filter -->
+                <div class="dash-card lg:col-span-7 p-4 sm:p-5 space-y-3.5">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 border-b border-slate-200 pb-3">
                         <div>
-                            <span id="dashScheduleKicker" class="text-[11px] font-extrabold tracking-wider text-pink-400">Live Schedule</span>
-                            <h3 id="dashScheduleTitle" class="text-lg font-extrabold text-white mt-0.5">Upcoming Statutory Deadlines</h3>
+                            <span id="dashScheduleKicker" class="text-[10px] font-extrabold tracking-wider text-pink-700">Live Schedule</span>
+                            <h3 id="dashScheduleTitle" class="text-base sm:text-lg font-extrabold text-navy-900 mt-0.5">Upcoming Statutory Deadlines</h3>
                         </div>
                         <div class="flex flex-wrap gap-1.5" id="dashFilterBar">
-                            <button type="button" onclick="filterDashboardDeadlines('ALL')" data-dash-filter="ALL" class="dash-filter-btn px-2.5 py-1 rounded-lg text-[11px] font-bold bg-navy-900 text-gold-400">All</button>
-                            <button type="button" onclick="filterDashboardDeadlines('TAX')" data-dash-filter="TAX" class="dash-filter-btn px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-900 text-slate-300 border border-slate-700">Tax/TDS</button>
-                            <button type="button" onclick="filterDashboardDeadlines('GST')" data-dash-filter="GST" class="dash-filter-btn px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-900 text-slate-300 border border-slate-700">GST</button>
-                            <button type="button" onclick="filterDashboardDeadlines('PAYROLL')" data-dash-filter="PAYROLL" class="dash-filter-btn px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-900 text-slate-300 border border-slate-700">PF/ESIC</button>
+                            <button type="button" onclick="filterDashboardDeadlines('ALL')" data-dash-filter="ALL" class="dash-filter-btn is-active">All</button>
+                            <button type="button" onclick="filterDashboardDeadlines('TAX')" data-dash-filter="TAX" class="dash-filter-btn">Tax/TDS</button>
+                            <button type="button" onclick="filterDashboardDeadlines('GST')" data-dash-filter="GST" class="dash-filter-btn">GST</button>
+                            <button type="button" onclick="filterDashboardDeadlines('PAYROLL')" data-dash-filter="PAYROLL" class="dash-filter-btn">PF/ESIC</button>
                         </div>
                     </div>
 
-                    <div id="dashDeadlinesList" class="space-y-2.5 text-xs"></div>
+                    <div id="dashDeadlinesList" class="deadlines-scroll space-y-2 text-xs" data-scrollable></div>
 
-                    <div class="pt-1 flex flex-wrap gap-2.5">
-                        <button type="button" onclick="openCallbackModal('Compliance Health Review')" class="flex-1 bg-white hover:bg-slate-100 text-navy-900 font-bold text-xs py-3 px-4 rounded-xl transition">
+                    <div class="pt-0.5 flex flex-wrap gap-2">
+                        <button type="button" onclick="openCallbackModal('Compliance Health Review')" class="btn-secondary flex-1 text-xs py-2.5 px-3">
                             Schedule Compliance Review
                         </button>
-                        <a href="https://wa.me/919133095062?text=Hello%20Y.%20Uma%20Mahesh,%20I%20would%20like%20to%20review%20my%20entity's%20compliance%20status." target="_blank" rel="noopener noreferrer" class="flex-1 bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs py-3 px-4 rounded-xl text-center transition inline-flex items-center justify-center gap-1.5">
-                            <i class="fa-brands fa-whatsapp text-sm"></i> Message Practitioner
+                        <a href="https://wa.me/919133095062?text=Hello%20Y.%20Uma%20Mahesh,%20I%20would%20like%20to%20review%20my%20entity's%20compliance%20status." target="_blank" rel="noopener noreferrer" class="btn-wa flex-1 text-xs py-2.5 px-3">
+                            <i class="fa-brands fa-whatsapp text-sm" aria-hidden="true"></i> Message Practitioner
                         </a>
                     </div>
                 </div>
 
-                <!-- Right 5 Cols: Service Readiness & Client Document Checklist -->
-                <div class="theme-soft lg:col-span-5 bg-slate-800/60 border border-slate-700/80 rounded-2xl p-6 sm:p-7 space-y-5">
-                    <div class="flex items-center justify-between border-b border-slate-700 pb-4">
+                <!-- Right 5 Cols: Service Readiness &amp; Client Document Checklist -->
+                <div class="dash-card lg:col-span-5 p-4 sm:p-5 space-y-3.5">
+                    <div class="flex items-center justify-between border-b border-slate-200 pb-3">
                         <div>
-                            <span class="text-[11px] font-extrabold tracking-wider text-pink-400">FY 2026–27 Readiness</span>
-                            <h3 class="text-lg font-extrabold text-white mt-0.5">Service &amp; Document Checklist</h3>
+                            <span class="text-[10px] font-extrabold tracking-wider text-pink-700">FY 2026–27 Readiness</span>
+                            <h3 class="text-base sm:text-lg font-extrabold text-navy-900 mt-0.5">Service &amp; Document Checklist</h3>
                         </div>
-                        <a href="#calendar" class="text-xs font-bold text-amber-300 hover:underline">Full Calendar &rarr;</a>
+                        <a href="#calendar" class="text-[11px] font-bold text-pink-700 hover:underline whitespace-nowrap">Full Calendar &rarr;</a>
                     </div>
 
-                    <div class="space-y-3 text-xs">
-                        <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-700/70">
+                    <div class="space-y-2 text-xs dash-checklist-scroll" data-scrollable>
+                        <div class="card-soft p-3">
                             <div class="flex items-center justify-between gap-2">
-                                <span class="font-bold text-white">Income Tax &amp; TDS</span>
-                                <span class="px-2 py-0.5 rounded bg-amber-500/15 text-amber-300 border border-amber-500/30 font-bold">Monthly &amp; Quarterly</span>
+                                <span class="font-bold text-navy-900">Income Tax &amp; TDS</span>
+                                <span class="px-2 py-0.5 rounded bg-amber-100 text-amber-800 border border-slate-200 font-bold text-[10px]">Monthly &amp; Quarterly</span>
                             </div>
-                            <p class="text-slate-400 mt-1">Challan 281, advance tax instalments, Form 26AS/168 and AIS reconciliation and belated or revised ITRs.</p>
+                            <p class="text-slate-600 mt-1 text-[11px] leading-relaxed">Challan 281, advance tax instalments, Form 26AS/168 and AIS reconciliation and belated or revised ITRs.</p>
                         </div>
-                        <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-700/70">
+                        <div class="card-soft p-3">
                             <div class="flex items-center justify-between gap-2">
-                                <span class="font-bold text-white">GST &amp; Indirect Taxes</span>
-                                <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-bold">Monthly &amp; Annual</span>
+                                <span class="font-bold text-navy-900">GST &amp; Indirect Taxes</span>
+                                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 border border-slate-200 font-bold text-[10px]">Monthly &amp; Annual</span>
                             </div>
-                            <p class="text-slate-400 mt-1">GSTR-1, GSTR-3B, GSTR-2B ITC matching, and annual GSTR-9/9C reconciliation.</p>
+                            <p class="text-slate-600 mt-1 text-[11px] leading-relaxed">GSTR-1, GSTR-3B, GSTR-2B ITC matching, and annual GSTR-9/9C reconciliation.</p>
                         </div>
-                        <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-700/70">
+                        <div class="card-soft p-3">
                             <div class="flex items-center justify-between gap-2">
-                                <span class="font-bold text-white">Payroll, PF &amp; ESIC</span>
-                                <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 font-bold">Monthly</span>
+                                <span class="font-bold text-navy-900">Payroll, PF &amp; ESIC</span>
+                                <span class="px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 border border-slate-200 font-bold text-[10px]">Monthly</span>
                             </div>
-                            <p class="text-slate-400 mt-1">Monthly attendance, salary registers, EPF ECR and ESIC contributions.</p>
+                            <p class="text-slate-600 mt-1 text-[11px] leading-relaxed">Monthly attendance, salary registers, EPF ECR and ESIC contributions.</p>
                         </div>
-                        <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-700/70">
+                        <div class="card-soft p-3">
                             <div class="flex items-center justify-between gap-2">
-                                <span class="font-bold text-white">Secretarial, Business Planning &amp; Bookkeeping</span>
-                                <span class="px-2 py-0.5 rounded bg-sky-500/15 text-sky-300 border border-sky-500/30 font-bold">Ongoing</span>
+                                <span class="font-bold text-navy-900">Secretarial, Business Planning &amp; Bookkeeping</span>
+                                <span class="px-2 py-0.5 rounded bg-indigo-100 text-indigo-800 border border-slate-200 font-bold text-[10px]">Ongoing</span>
                             </div>
-                            <p class="text-slate-400 mt-1">ROC/MCA filings, CMA/project reports, MIS statements, and monthly ledger reconciliations.</p>
+                            <p class="text-slate-600 mt-1 text-[11px] leading-relaxed">ROC/MCA filings, CMA/project reports, MIS statements, and monthly ledger reconciliations.</p>
                         </div>
                     </div>
                 </div>
@@ -1481,16 +1839,15 @@
     </section>
 
     <!-- FAQ: TAX & ACCOUNTING (#faq) -->
-    <section id="faq" class="py-20 bg-gradient-to-b from-sky-50 to-indigo-50 border-b border-slate-200" aria-labelledby="faq-heading">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-10">
-                <div class="inline-flex items-center gap-2 bg-white border border-violet-200 text-violet-700 px-3.5 py-1.5 rounded-full text-xs font-bold mb-3">
-                    <i class="fa-solid fa-circle-question"></i> Frequently Asked Questions
-                </div>
-                <h2 id="faq-heading" class="text-3xl sm:text-4xl font-extrabold tracking-tight text-navy-900">Tax &amp; Accounting FAQs</h2>
-                <p class="text-slate-600 text-sm mt-2 max-w-2xl mx-auto">Quick answers on GST, TDS, income tax, audit and company compliance in India. This is general information, not advice for your specific case; due dates and rates change, so please confirm current rules before acting.</p>
+    <section id="faq" class="border-b border-slate-200" aria-labelledby="faq-heading">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center section-head mb-4">
+                <span class="section-kicker justify-center"><i class="fa-solid fa-circle-question" aria-hidden="true"></i> Frequently Asked Questions</span>
+                <h2 id="faq-heading" class="section-title">Tax &amp; Accounting FAQs</h2>
+                <p class="section-lead mt-1.5 max-w-2xl mx-auto">Quick answers on GST, TDS, income tax, audit and company compliance in India. This is general information, not advice for your specific case; due dates and rates change, so please confirm current rules before acting.</p>
             </div>
-            <div class="space-y-3">
+            <div class="faq-scroll" data-scrollable>
+            <div class="faq-grid">
                     <details class="faq-item group bg-white border border-violet-100 rounded-2xl shadow-sm open:shadow-md open:border-pink-200">
                         <summary class="flex items-center justify-between gap-4 px-5 py-4">
                             <h3 class="text-sm sm:text-base font-bold text-navy-900 text-left">What is the difference between bookkeeping, accounting and auditing?</h3>
@@ -1609,22 +1966,23 @@
                         </div>
                     </details>
             </div>
-            <div class="text-center mt-8">
-                <button type="button" onclick="openCallbackModal('Tax &amp; Accounting Question')" class="px-6 py-3 rounded-xl blr-services-gradient text-white font-bold text-sm shadow-md hover:opacity-95 transition">Still have a question? Request a Callback</button>
+            </div>
+            <div class="text-center mt-4">
+                <button type="button" onclick="openCallbackModal('Tax &amp; Accounting Question')" class="btn-primary px-5 py-2.5 text-xs sm:text-sm">Still have a question? Request a Callback</button>
             </div>
         </div>
     </section>
 
     <!-- 9. STATUTORY REPOSITORY (#statutory-repository) -->
-    <section id="statutory-repository" class="py-20 bg-slate-50 border-b border-slate-200">
+    <section id="statutory-repository" class="border-b border-slate-200" aria-labelledby="repo-heading">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div id="acts-bulletins-hub">
-                <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-4">
+                <div class="section-head flex flex-col md:flex-row md:items-end justify-between gap-3">
                     <div>
-                        <span class="text-xs font-bold text-pink-700 tracking-widest">Statutory Repository</span>
-                        <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">Acts, Rules, Statutory Forms &amp; Regulatory Bulletins</h2>
+                        <span class="section-kicker">Statutory Repository</span>
+                        <h2 id="repo-heading" class="section-title">Acts, Rules, Statutory Forms &amp; Regulatory Bulletins</h2>
                     </div>
-                    <div class="bg-slate-100 p-1.5 rounded-xl border border-slate-200 flex flex-wrap gap-1.5">
+                    <div class="tab-bar">
                         <button type="button" onclick="switchDirectoryCategory('all')" id="dirTab-all" class="dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold bg-navy-900 text-gold-400">All</button>
                         <button type="button" onclick="switchDirectoryCategory('acts')" id="dirTab-acts" class="dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:bg-white">Acts</button>
                         <button type="button" onclick="switchDirectoryCategory('rules')" id="dirTab-rules" class="dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:bg-white">Rules</button>
@@ -1632,58 +1990,58 @@
                         <button type="button" onclick="switchDirectoryCategory('bulletins')" id="dirTab-bulletins" class="dir-tab-btn px-3.5 py-2 rounded-lg text-xs font-bold text-slate-600 hover:bg-white">Bulletins</button>
                     </div>
                 </div>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
-                    <div data-dir-card="acts" class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between space-y-4">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                    <div data-dir-card="acts" class="repo-card">
                         <div class="space-y-2">
                             <span class="inline-block text-[10px] font-extrabold px-2.5 py-1 rounded-md bg-amber-100 text-amber-800">Central &amp; State Acts</span>
-                            <h4 class="text-base font-extrabold text-navy-900">Statutory Acts Directory</h4>
-                            <ul class="text-xs text-slate-600 space-y-1.5">
+                            <h4>Statutory Acts Directory</h4>
+                            <ul class="space-y-1.5">
                                 <li>&bull; Income-tax Act, 1961 &amp; Finance Acts</li>
                                 <li>&bull; CGST, IGST &amp; Telangana SGST Act</li>
                                 <li>&bull; Companies Act, 2013 &amp; LLP Act, 2008</li>
                                 <li>&bull; EPF Act, ESIC Act, FEMA, RERA &amp; IBC</li>
                             </ul>
                         </div>
-                        <button type="button" onclick="openResourceViewerModal('acts')" class="w-full bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-300 font-bold text-xs py-2.5 rounded-xl transition">Inspect Acts Index &rarr;</button>
+                        <button type="button" onclick="openResourceViewerModal('acts')" class="repo-btn">Inspect Acts Index &rarr;</button>
                     </div>
-                    <div data-dir-card="rules" class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between space-y-4">
+                    <div data-dir-card="rules" class="repo-card">
                         <div class="space-y-2">
                             <span class="inline-block text-[10px] font-extrabold px-2.5 py-1 rounded-md bg-indigo-100 text-indigo-800">Procedural Rules</span>
-                            <h4 class="text-base font-extrabold text-navy-900">Statutory Rules Directory</h4>
-                            <ul class="text-xs text-slate-600 space-y-1.5">
+                            <h4>Statutory Rules Directory</h4>
+                            <ul class="space-y-1.5">
                                 <li>&bull; Income-tax Rules, 1962</li>
-                                <li>&bull; CGST Rules, 2017 (ITC &amp; E-Way Bill)</li>
+                                <li>&bull; CGST &amp; SGST Rules, 2017 (ITC &amp; E-Way Bill)</li>
                                 <li>&bull; Companies (Accounts &amp; Audit) Rules</li>
                                 <li>&bull; Telangana Shops &amp; PT Rules</li>
                             </ul>
                         </div>
-                        <button type="button" onclick="openResourceViewerModal('rules')" class="w-full bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-300 font-bold text-xs py-2.5 rounded-xl transition">Inspect Rules Index &rarr;</button>
+                        <button type="button" onclick="openResourceViewerModal('rules')" class="repo-btn">Inspect Rules Index &rarr;</button>
                     </div>
-                    <div data-dir-card="forms" class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between space-y-4">
+                    <div data-dir-card="forms" class="repo-card">
                         <div class="space-y-2">
                             <span class="inline-block text-[10px] font-extrabold px-2.5 py-1 rounded-md bg-emerald-100 text-emerald-800">Compliance Forms</span>
-                            <h4 class="text-base font-extrabold text-navy-900">ITR, GST &amp; ROC Forms</h4>
-                            <ul class="text-xs text-slate-600 space-y-1.5">
+                            <h4>ITR, GST &amp; ROC Forms</h4>
+                            <ul class="space-y-1.5">
                                 <li>&bull; ITR 1–7, Form 3CA/3CB-3CD, 15CA/145 and 15CB/146</li>
                                 <li>&bull; Forms 24Q/138, 26Q/140, 27Q/144, 27EQ/143 and Form 16/130, 16A/131</li>
                                 <li>&bull; GSTR-1, GSTR-2B, GSTR-3B, GSTR-9/9C</li>
                                 <li>&bull; SPICe+, AOC-4, MGT-7, DIR-3 KYC</li>
                             </ul>
                         </div>
-                        <button type="button" onclick="openResourceViewerModal('forms')" class="w-full bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-300 font-bold text-xs py-2.5 rounded-xl transition">Inspect Forms Checklist &rarr;</button>
+                        <button type="button" onclick="openResourceViewerModal('forms')" class="repo-btn">Inspect Forms Checklist &rarr;</button>
                     </div>
-                    <div data-dir-card="bulletins" class="bg-slate-50 rounded-2xl p-5 border border-slate-200 flex flex-col justify-between space-y-4">
+                    <div data-dir-card="bulletins" class="repo-card">
                         <div class="space-y-2">
                             <span class="inline-block text-[10px] font-extrabold px-2.5 py-1 rounded-md bg-rose-100 text-rose-800">Regulatory Updates</span>
-                            <h4 class="text-base font-extrabold text-navy-900">Bulletins &amp; Circulars</h4>
-                            <ul class="text-xs text-slate-600 space-y-1.5">
+                            <h4>Bulletins &amp; Circulars</h4>
+                            <ul class="space-y-1.5">
                                 <li>&bull; CBDT Income Tax Notifications</li>
                                 <li>&bull; CBIC GST Council Circulars</li>
                                 <li>&bull; MCA V3 Corporate Advisories</li>
                                 <li>&bull; RBI / FEMA &amp; EPFO Bulletins</li>
                             </ul>
                         </div>
-                        <button type="button" onclick="openResourceViewerModal('bulletins')" class="w-full bg-white hover:bg-navy-900 text-navy-900 hover:text-white border border-slate-300 font-bold text-xs py-2.5 rounded-xl transition">Inspect Latest Bulletins &rarr;</button>
+                        <button type="button" onclick="openResourceViewerModal('bulletins')" class="repo-btn">Inspect Latest Bulletins &rarr;</button>
                     </div>
                 </div>
             </div>
@@ -1691,41 +2049,41 @@
     </section>
 
     <!-- 10. CLIENT QUERY FORM (#query) -->
-    <section id="query" class="py-20 bg-white border-b border-slate-200">
+    <section id="query" class="border-b border-slate-200" aria-labelledby="query-heading">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="max-w-3xl mx-auto">
                 <!-- Client Advisory Query Form -->
-                <div class="bg-slate-50 rounded-2xl p-6 sm:p-8 border border-slate-200">
-                    <div class="flex items-center justify-between mb-4">
+                <div class="bg-slate-50 rounded-2xl p-5 sm:p-7 border border-slate-200 shadow-sm">
+                    <div class="flex items-center justify-between gap-4 mb-4">
                         <div>
-                            <span class="text-xs font-extrabold tracking-widest text-pink-700">Client Advisory Desk</span>
-                            <h2 class="text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1">Submit Your Query</h2>
+                            <span class="section-kicker !mb-0.5">Client Advisory Desk</span>
+                            <h2 id="query-heading" class="section-title">Submit Your Query</h2>
                         </div>
-                        <span class="w-11 h-11 rounded-xl blr-services-gradient text-white flex items-center justify-center text-base">
+                        <span class="w-10 h-10 rounded-xl blr-services-gradient text-white flex items-center justify-center text-base shrink-0" aria-hidden="true">
                             <i class="fa-solid fa-comments-dollar"></i>
                         </span>
                     </div>
 
-                    <form onsubmit="submitPublicQueryForm(event)" class="space-y-4">
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <form onsubmit="submitPublicQueryForm(event)" class="space-y-3.5">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                             <div>
-                                <label class="block text-xs font-bold text-slate-600 mb-1">Full Name / Organization *</label>
-                                <input type="text" id="qName" required placeholder="Enter your name or company" class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm outline-none focus:ring-2 focus:ring-navy-900">
+                                <label for="qName" class="block text-xs font-bold text-slate-600 mb-1">Full Name / Organization *</label>
+                                <input type="text" id="qName" name="name" autocomplete="name" required placeholder="Enter your name or company" class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm outline-none focus:ring-2 focus:ring-navy-900">
                             </div>
                             <div>
-                                <label class="block text-xs font-bold text-slate-600 mb-1">Mobile / WhatsApp Number *</label>
-                                <input type="tel" id="qPhone" required placeholder="+91 98XXXXXXXX" class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm outline-none focus:ring-2 focus:ring-navy-900">
+                                <label for="qPhone" class="block text-xs font-bold text-slate-600 mb-1">Mobile / WhatsApp Number *</label>
+                                <input type="tel" id="qPhone" name="phone" autocomplete="tel" required placeholder="+91 98XXXXXXXX" class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm outline-none focus:ring-2 focus:ring-navy-900">
                             </div>
                         </div>
 
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
                             <div>
-                                <label class="block text-xs font-bold text-slate-600 mb-1">Email Address</label>
-                                <input type="email" id="qEmail" placeholder="name@example.com" class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm outline-none focus:ring-2 focus:ring-navy-900">
+                                <label for="qEmail" class="block text-xs font-bold text-slate-600 mb-1">Email Address</label>
+                                <input type="email" id="qEmail" name="email" autocomplete="email" placeholder="name@example.com" class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm outline-none focus:ring-2 focus:ring-navy-900">
                             </div>
                             <div>
-                                <label class="block text-xs font-bold text-slate-600 mb-1">Service Area</label>
-                                <select id="qService" class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm font-semibold outline-none focus:ring-2 focus:ring-navy-900">
+                                <label for="qService" class="block text-xs font-bold text-slate-600 mb-1">Service Area</label>
+                                <select id="qService" name="service" class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm font-semibold outline-none focus:ring-2 focus:ring-navy-900">
                                     <option value="Income Tax Services">Income Tax Services</option>
                                     <option value="GST and Other Indirect Taxes">GST and Other Indirect Taxes</option>
                                     <option value="Business Planning, Forecasting and Budgeting">Business Planning, Forecasting and Budgeting</option>
@@ -1737,18 +2095,19 @@
                         </div>
 
                         <div>
-                            <label class="block text-xs font-bold text-slate-600 mb-1">Query / Requirement Details *</label>
-                            <textarea id="qMessage" rows="3" required placeholder="Briefly describe your taxation, GST, company formation, or bookkeeping query..." class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm outline-none focus:ring-2 focus:ring-navy-900"></textarea>
+                            <label for="qMessage" class="block text-xs font-bold text-slate-600 mb-1">Query / Requirement Details *</label>
+                            <textarea id="qMessage" name="message" rows="3" required placeholder="Briefly describe your taxation, GST, company formation, or bookkeeping query..." class="w-full px-3.5 py-2.5 bg-white border border-slate-300 rounded-xl text-sm outline-none focus:ring-2 focus:ring-navy-900"></textarea>
                         </div>
 
                         <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
 
                         <div id="queryConfirmationBanner" class="hidden text-xs font-semibold p-3.5 rounded-xl" role="status" aria-live="polite"></div>
 
-                        <div class="pt-1">
-                            <button type="submit" id="querySubmitBtn" class="w-full blr-services-gradient text-white font-bold text-sm py-3.5 px-5 rounded-xl shadow-xs transition flex items-center justify-center gap-2 disabled:opacity-70 disabled:cursor-not-allowed">
+                        <div class="pt-0.5">
+                            <button type="submit" id="querySubmitBtn" class="btn-primary w-full text-sm py-3 px-5 disabled:opacity-70 disabled:cursor-not-allowed">
                                 <i class="fa-solid fa-paper-plane text-sm" aria-hidden="true"></i> <span>Submit</span>
                             </button>
+                            <p class="text-[11px] text-slate-500 text-center mt-2.5">Your details are used only to respond to this query. Please do not share PAN, Aadhaar or passwords in this form.</p>
                         </div>
                     </form>
                 </div>
@@ -1759,78 +2118,78 @@
     </main>
 
     <!-- 11. GET IN TOUCH & FOOTER WITH MANDATORY NON-ENGAGEMENT DISCLAIMER (#contact) -->
-    <footer id="contact" class="theme-soft soft-foot text-xs py-14 border-t mt-auto">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
-                <div class="md:col-span-4 space-y-3">
+    <footer id="contact" class="soft-foot text-xs border-t border-slate-200 mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-5">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8">
+                <div class="md:col-span-4 space-y-2.5">
                     <div class="flex items-center gap-3">
-                        <div class="w-10 h-10 blr-services-gradient rounded-xl flex items-center justify-center text-white font-extrabold text-xs tracking-tight" aria-hidden="true">
+                        <div class="w-10 h-10 blr-services-gradient rounded-xl flex items-center justify-center text-white font-extrabold text-[11px] tracking-tight shrink-0" aria-hidden="true">
                             MCS
                         </div>
                         <div>
-                            <h4 class="text-white font-extrabold text-sm tracking-wide">MAHESH CONSULTANCY SERVICES</h4>
-                            <span class="text-[11px] text-pink-400 font-semibold">Knowledge &bull; Integrity &bull; Trust</span>
+                            <h4 class="text-navy-900 font-extrabold text-sm tracking-wide">MAHESH CONSULTANCY SERVICES</h4>
+                            <span class="text-[11px] text-pink-700 font-semibold">Knowledge &bull; Integrity &bull; Trust</span>
                         </div>
                     </div>
-                    <p class="leading-relaxed text-slate-400">
-                        Led by <strong>Y. Uma Mahesh (Certified Accountant)</strong>, providing income tax, GST and other indirect taxes, business planning and budgeting, secretarial, book keeping and labour law services in Hyderabad &amp; Beyond.
+                    <p class="leading-relaxed text-slate-600">
+                        Led by <strong class="text-navy-900">Y. Uma Mahesh (Certified Accountant)</strong>, providing income tax, GST and other indirect taxes, business planning and budgeting, secretarial, book keeping and labour law services in Hyderabad &amp; Beyond.
                     </p>
                 </div>
 
-                <div class="md:col-span-4 space-y-2">
-                    <h4 class="text-white font-bold text-sm mb-2">All 6 Service Areas</h4>
-                    <ul class="space-y-1.5">
-                        <li><button type="button" onclick="openServiceModal('direct-tax')" class="hover:text-pink-400 transition text-left">&bull; Income Tax Services</button></li>
-                        <li><button type="button" onclick="openServiceModal('indirect-tax')" class="hover:text-pink-400 transition text-left">&bull; GST and Other Indirect Taxes</button></li>
-                        <li><button type="button" onclick="openServiceModal('advisory')" class="hover:text-pink-400 transition text-left">&bull; Business Planning, Forecasting and Budgeting</button></li>
-                        <li><button type="button" onclick="openServiceModal('secretarial')" class="hover:text-pink-400 transition text-left">&bull; Secretarial Services</button></li>
-                        <li><button type="button" onclick="openServiceModal('bookkeeping')" class="hover:text-pink-400 transition text-left">&bull; Book Keeping Services</button></li>
-                        <li><button type="button" onclick="openServiceModal('other-services')" class="hover:text-pink-400 transition text-left">&bull; Other Services (EPF, ESIC, Registrations)</button></li>
+                <div class="md:col-span-4 space-y-1.5">
+                    <h4 class="text-navy-900 font-extrabold text-sm mb-2">All 6 Service Areas</h4>
+                    <ul class="space-y-1.5 text-slate-600">
+                        <li><button type="button" onclick="openServiceModal('direct-tax')" class="hover:text-pink-700 transition text-left">&bull; Income Tax Services</button></li>
+                        <li><button type="button" onclick="openServiceModal('indirect-tax')" class="hover:text-pink-700 transition text-left">&bull; GST and Other Indirect Taxes</button></li>
+                        <li><button type="button" onclick="openServiceModal('advisory')" class="hover:text-pink-700 transition text-left">&bull; Business Planning, Forecasting and Budgeting</button></li>
+                        <li><button type="button" onclick="openServiceModal('secretarial')" class="hover:text-pink-700 transition text-left">&bull; Secretarial Services</button></li>
+                        <li><button type="button" onclick="openServiceModal('bookkeeping')" class="hover:text-pink-700 transition text-left">&bull; Book Keeping Services</button></li>
+                        <li><button type="button" onclick="openServiceModal('other-services')" class="hover:text-pink-700 transition text-left">&bull; Other Services (EPF, ESIC, Registrations)</button></li>
                     </ul>
                 </div>
 
-                <div class="md:col-span-4 space-y-2">
-                    <h4 class="text-white font-bold text-sm mb-2">Get In Touch</h4>
-                    <p><strong class="text-slate-200">Practitioner:</strong> Y. UMA MAHESH (Certified Accountant)</p>
-                    <p><strong class="text-slate-200">Location:</strong> Hyderabad, Telangana &amp; Beyond</p>
-                    <p><strong class="text-slate-200">Service Areas:</strong> All Over India</p>
-                    <p><strong class="text-slate-200">Call / WhatsApp:</strong> <a href="tel:+919133095062" class="text-gold-400 hover:underline">+91 9133095062</a></p>
-                    <p><strong class="text-slate-200">Email:</strong> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;tf=1&amp;to=maheshconsvcs%40gmail.com" target="_blank" rel="noopener noreferrer" title="Compose an email in Gmail" class="text-gold-400 hover:underline">maheshconsvcs@gmail.com</a></p>
-                    <div class="pt-2 flex flex-wrap items-center gap-x-4 gap-y-2">
-                        <button type="button" onclick="openLegalModal('privacy')" class="text-slate-300 hover:text-pink-400 font-semibold">Privacy Policy</button>
-                        <button type="button" onclick="openLegalModal('terms')" class="text-slate-300 hover:text-pink-400 font-semibold">Terms &amp; Disclaimer</button>
-                        <a href="/linkedin/?utm_source=main_site&amp;utm_medium=footer&amp;utm_campaign=linkedin_portal" class="inline-flex items-center gap-1.5 text-slate-300 hover:text-pink-400 font-semibold"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn Portal <i class="fa-solid fa-arrow-up-right-from-square text-[9px]" aria-hidden="true"></i></a>
-                        <a href="https://www.linkedin.com/company/mahesh-consultancy-services/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-slate-300 hover:text-pink-400 font-semibold"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn Company Page <i class="fa-solid fa-arrow-up-right-from-square text-[9px]" aria-hidden="true"></i></a>
+                <div class="md:col-span-4 space-y-1.5 text-slate-600">
+                    <h4 class="text-navy-900 font-extrabold text-sm mb-2">Get In Touch</h4>
+                    <p><strong class="text-navy-900">Practitioner:</strong> Y. UMA MAHESH (Certified Accountant)</p>
+                    <p><strong class="text-navy-900">Location:</strong> Hyderabad, Telangana &amp; Beyond</p>
+                    <p><strong class="text-navy-900">Service Areas:</strong> All Over India</p>
+                    <p><strong class="text-navy-900">Call / WhatsApp:</strong> <a href="tel:+919133095062" class="text-pink-700 font-semibold hover:underline">+91 9133095062</a></p>
+                    <p><strong class="text-navy-900">Email:</strong> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;tf=1&amp;to=maheshconsvcs%40gmail.com" target="_blank" rel="noopener noreferrer" title="Compose an email in Gmail" class="text-pink-700 font-semibold hover:underline">maheshconsvcs@gmail.com</a></p>
+                    <div class="pt-1.5 flex flex-wrap items-center gap-x-4 gap-y-2">
+                        <button type="button" onclick="openLegalModal('privacy')" class="text-slate-600 hover:text-pink-700 font-semibold">Privacy Policy</button>
+                        <button type="button" onclick="openLegalModal('terms')" class="text-slate-600 hover:text-pink-700 font-semibold">Terms &amp; Disclaimer</button>
+                        <a href="/linkedin/?utm_source=main_site&amp;utm_medium=footer&amp;utm_campaign=linkedin_portal" class="inline-flex items-center gap-1.5 text-slate-600 hover:text-pink-700 font-semibold"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn Portal <i class="fa-solid fa-arrow-up-right-from-square text-[9px]" aria-hidden="true"></i></a>
+                        <a href="https://www.linkedin.com/company/mahesh-consultancy-services/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-slate-600 hover:text-pink-700 font-semibold"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn Company Page <i class="fa-solid fa-arrow-up-right-from-square text-[9px]" aria-hidden="true"></i></a>
                     </div>
                 </div>
             </div>
 
-            <nav aria-label="Service guides" class="border-t border-slate-800 pt-6">
-                <h4 class="text-white font-bold text-sm mb-2">Detailed Service Guides</h4>
-                <div class="flex flex-wrap gap-x-5 gap-y-2 text-slate-300">
-                    <a href="/services/" class="hover:text-pink-400 transition">All services in Hyderabad</a>
-                    <a href="/services/income-tax-consultant-hyderabad/" class="hover:text-pink-400 transition">Income tax consultant in Hyderabad</a>
-                    <a href="/services/gst-consultant-hyderabad/" class="hover:text-pink-400 transition">GST consultant in Hyderabad</a>
-                    <a href="/services/accounting-bookkeeping-services-hyderabad/" class="hover:text-pink-400 transition">Accounting &amp; bookkeeping in Hyderabad</a>
-                    <a href="/services/payroll-epf-esic-services-hyderabad/" class="hover:text-pink-400 transition">Payroll, EPF &amp; ESIC in Hyderabad</a>
-                    <a href="/services/company-registration-secretarial-services-hyderabad/" class="hover:text-pink-400 transition">Company registration in Hyderabad</a>
-                    <a href="/services/business-planning-forecasting-hyderabad/" class="hover:text-pink-400 transition">Business planning &amp; forecasting in Hyderabad</a>
-                    <a href="/about/" class="hover:text-pink-400 transition">About Y. Uma Mahesh</a>
+            <nav aria-label="Service guides" class="border-t border-slate-200 pt-4">
+                <h4 class="text-navy-900 font-extrabold text-xs mb-1.5">Detailed Service Guides</h4>
+                <div class="flex flex-wrap gap-x-4 gap-y-1.5 text-slate-600 text-[11px]">
+                    <a href="/services/" class="hover:text-pink-700 transition">All services in Hyderabad</a>
+                    <a href="/services/income-tax-consultant-hyderabad/" class="hover:text-pink-700 transition">Income tax consultant in Hyderabad</a>
+                    <a href="/services/gst-consultant-hyderabad/" class="hover:text-pink-700 transition">GST consultant in Hyderabad</a>
+                    <a href="/services/accounting-bookkeeping-services-hyderabad/" class="hover:text-pink-700 transition">Accounting &amp; bookkeeping in Hyderabad</a>
+                    <a href="/services/payroll-epf-esic-services-hyderabad/" class="hover:text-pink-700 transition">Payroll, EPF &amp; ESIC in Hyderabad</a>
+                    <a href="/services/company-registration-secretarial-services-hyderabad/" class="hover:text-pink-700 transition">Company registration in Hyderabad</a>
+                    <a href="/services/business-planning-forecasting-hyderabad/" class="hover:text-pink-700 transition">Business planning &amp; forecasting in Hyderabad</a>
+                    <a href="/about/" class="hover:text-pink-700 transition">About Y. Uma Mahesh</a>
                 </div>
             </nav>
 
-            <!-- Mandatory Legal & Non-Engagement Disclaimer -->
-            <div class="space-y-2.5 text-slate-400 leading-relaxed text-[11px] bg-slate-900/70 p-5 rounded-2xl border border-slate-800">
+            <!-- Mandatory Legal &amp; Non-Engagement Disclaimer -->
+            <div class="card-soft p-4 space-y-2 text-slate-600 leading-relaxed text-[10.5px]">
                 <p>
-                    <strong class="text-slate-200">Important Legal &amp; Non-Engagement Disclaimer:</strong> The contents, calculators, statutory compliance calendars, and reference directories on this website are provided strictly for general informational purposes and do not constitute formal tax, audit, legal, or financial advice, solicitation, or an offer of engagement. Accessing this portal or communicating via online forms or WhatsApp does not create a practitioner-client relationship until confirmed by a signed Engagement Letter.
+                    <strong class="text-navy-900">Important Legal &amp; Non-Engagement Disclaimer:</strong> The contents, calculators, statutory compliance calendars, and reference directories on this website are provided strictly for general informational purposes and do not constitute formal tax, audit, legal, or financial advice, solicitation, or an offer of engagement. Accessing this portal or communicating via online forms or WhatsApp does not create a practitioner-client relationship until confirmed by a signed Engagement Letter.
                 </p>
                 <p>
-                    <strong class="text-slate-200">No Absolute Guarantee:</strong> Statutory assessments, tax refunds, and regulatory approvals remain subject to verification and determination by government authorities (Income Tax Department, GST Authorities, MCA, EPFO, and ESIC). No absolute guarantee of specific outcomes is expressed or implied.
+                    <strong class="text-navy-900">No Absolute Guarantee:</strong> Statutory assessments, tax refunds, and regulatory approvals remain subject to verification and determination by government authorities (Income Tax Department, GST Authorities, MCA, EPFO, and ESIC). No absolute guarantee of specific outcomes is expressed or implied.
                 </p>
             </div>
 
-            <div class="flex flex-col sm:flex-row justify-between items-center gap-3 text-slate-500 pt-1">
-                <p>&copy; 2026 Mahesh Consultancy Services (Y. Uma Mahesh). All Rights Reserved. &bull; Last updated: 24 December 2026.</p>
+            <div class="flex flex-col sm:flex-row justify-between items-center gap-2 text-slate-500 text-[11px] pt-0.5">
+                <p>&copy; 2026 Mahesh Consultancy Services (Y. Uma Mahesh). All Rights Reserved. &bull; Last updated: 25 December 2026.</p>
                 <p>Hyderabad, Telangana, India</p>
             </div>
         </div>
@@ -1843,7 +2202,7 @@
     </a>
 
     <!-- MODAL 1: SERVICE DETAIL POPUP MODAL (MATCHING BLR 'WHAT WE DO') -->
-    <div id="serviceModal" onclick="if(event.target===this)closeServiceModal()" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-xs flex items-center justify-center p-4">
+    <div id="serviceModal" role="dialog" aria-modal="true" aria-labelledby="modalServiceTitle" onclick="if(event.target===this)closeServiceModal()" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-xs flex items-center justify-center p-4">
         <div class="bg-white rounded-2xl max-w-2xl w-full overflow-hidden shadow-2xl border border-slate-200 max-h-[88vh] flex flex-col">
             <div class="blr-modal-header p-6 text-white flex items-start justify-between gap-4 shrink-0">
                 <div>
@@ -1851,7 +2210,7 @@
                     <h3 id="modalServiceTitle" class="text-xl sm:text-2xl font-extrabold mt-1">Service Title</h3>
                     <p id="modalServiceSummary" class="text-xs text-white/90 mt-1.5"></p>
                 </div>
-                <button type="button" onclick="closeServiceModal()" class="w-9 h-9 rounded-lg bg-white/15 hover:bg-white/25 flex items-center justify-center text-white font-bold text-lg shrink-0">&times;</button>
+                <button type="button" onclick="closeServiceModal()" aria-label="Close service details" class="w-9 h-9 rounded-lg bg-white/15 hover:bg-white/25 flex items-center justify-center text-white font-bold text-lg shrink-0">&times;</button>
             </div>
             <div class="p-6 overflow-y-auto space-y-4">
                 <div>
@@ -1872,20 +2231,20 @@
     </div>
 
     <!-- MODAL 2: CALLBACK REQUEST -->
-    <div id="callbackModal" onclick="if(event.target===this)closeCallbackModal()" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-xs flex items-center justify-center p-4">
+    <div id="callbackModal" role="dialog" aria-modal="true" aria-labelledby="callbackTitle" onclick="if(event.target===this)closeCallbackModal()" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-xs flex items-center justify-center p-4">
         <div class="bg-white rounded-2xl max-w-md w-full overflow-hidden shadow-2xl border border-slate-200">
             <div class="bg-navy-900 text-white px-6 py-4 flex items-center justify-between">
                 <div>
-                    <h3 class="text-base font-extrabold">Schedule Consultation / Callback</h3>
+                    <h3 id="callbackTitle" class="text-base font-extrabold">Schedule Consultation / Callback</h3>
                     <p class="text-[11px] text-gold-400">Mahesh Consultancy Services &bull; Hyderabad</p>
                 </div>
-                <button type="button" onclick="closeCallbackModal()" class="text-slate-400 hover:text-white text-lg">&times;</button>
+                <button type="button" onclick="closeCallbackModal()" aria-label="Close callback form" class="text-slate-400 hover:text-white text-lg">&times;</button>
             </div>
             <form onsubmit="submitCallbackForm(event)" class="p-6 space-y-4 text-sm">
-                <input id="cbService" type="text" readonly class="w-full px-3.5 py-2 rounded-xl bg-pink-50 border border-pink-200 text-pink-800 font-bold text-xs">
-                <input id="cbName" type="text" required placeholder="Full Name / Entity Name *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 outline-none focus:ring-2 focus:ring-navy-900">
-                <input id="cbPhone" type="tel" required placeholder="Mobile / WhatsApp Number *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 outline-none focus:ring-2 focus:ring-navy-900">
-                <textarea id="cbNotes" rows="2" placeholder="Brief requirement note (do not enter PAN/Aadhaar)..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 outline-none focus:ring-2 focus:ring-navy-900"></textarea>
+                <input id="cbService" type="text" readonly aria-label="Selected service area" class="w-full px-3.5 py-2 rounded-xl bg-pink-50 border border-pink-200 text-pink-800 font-bold text-xs">
+                <input id="cbName" type="text" required aria-label="Full name or entity name" placeholder="Full Name / Entity Name *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 outline-none focus:ring-2 focus:ring-navy-900">
+                <input id="cbPhone" type="tel" required aria-label="Mobile or WhatsApp number" placeholder="Mobile / WhatsApp Number *" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 outline-none focus:ring-2 focus:ring-navy-900">
+                <textarea id="cbNotes" rows="2" aria-label="Brief requirement note" placeholder="Brief requirement note (do not enter PAN/Aadhaar)..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 outline-none focus:ring-2 focus:ring-navy-900"></textarea>
                 <div class="flex gap-2.5">
                     <button type="button" onclick="closeCallbackModal()" class="w-1/3 bg-slate-100 text-slate-700 font-bold py-2.5 rounded-xl text-xs">Cancel</button>
                     <button type="submit" class="w-2/3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 rounded-xl text-xs">Continue to WhatsApp</button>
@@ -1895,11 +2254,11 @@
     </div>
 
     <!-- MODAL 3: RESOURCE VIEWER & LEGAL MODAL -->
-    <div id="resourceViewerModal" onclick="if(event.target===this)closeResourceViewerModal()" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-xs flex items-center justify-center p-4">
+    <div id="resourceViewerModal" role="dialog" aria-modal="true" aria-labelledby="resModalTitle" onclick="if(event.target===this)closeResourceViewerModal()" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-xs flex items-center justify-center p-4">
         <div class="bg-white rounded-2xl max-w-2xl w-full shadow-2xl border border-slate-200 overflow-hidden max-h-[85vh] flex flex-col">
             <div class="bg-navy-900 text-white px-6 py-4 flex items-center justify-between shrink-0">
                 <h3 id="resModalTitle" class="text-base font-extrabold">Statutory Repository</h3>
-                <button type="button" onclick="closeResourceViewerModal()" class="text-slate-400 hover:text-white text-lg">&times;</button>
+                <button type="button" onclick="closeResourceViewerModal()" aria-label="Close statutory repository" class="text-slate-400 hover:text-white text-lg">&times;</button>
             </div>
             <div id="resModalBody" class="p-6 overflow-y-auto space-y-3 text-xs sm:text-sm text-slate-700 leading-relaxed"></div>
             <div class="px-6 py-3.5 bg-slate-50 border-t border-slate-200 flex justify-end shrink-0">
@@ -1914,7 +2273,7 @@
         const BLR_SERVICES = {
             "direct-tax": {
                         "title": "Income Tax Services",
-                        "cardSummary": "Preparation and Filing of Income Tax Returns of Corporate and Non-Corporate entities Representation..",
+                        "cardSummary": "Preparation and Filing of Income Tax Returns of Corporate and Non-Corporate entities Representation.",
                         "items": [
                                     {
                                                 "title": "Preparation and Filing of Income Tax Returns (ITR 1 to 7) of Corporate and Non-Corporate entities",
@@ -2004,7 +2363,7 @@
             },
             "indirect-tax": {
                         "title": "GST and Other Indirect Taxes",
-                        "cardSummary": "Registration and Filing of GST returns, GST Audit, Representation before GST officials,Any other compliances..",
+                        "cardSummary": "Registration and Filing of GST returns, GST Audit, Representation before GST officials,Any other compliances.",
                         "items": [
                                     {
                                                 "title": "New GST Registration, Amendment, Cancellation, and LUT Filings for Exporters",
@@ -2095,7 +2454,7 @@
             },
             "advisory": {
                         "title": "Business Planning, Forecasting and Budgeting",
-                        "cardSummary": "Preparing Business Plans, Budget and Forecast, Conduct a feasibility study of the project..",
+                        "cardSummary": "Preparing Business Plans, Budget and Forecast, Conduct a feasibility study of the project.",
                         "items": [
                                     {
                                                 "title": "Preparing Business Plans, Financial Projections, Budgets, and Cash Flow Forecasts",
@@ -2173,7 +2532,7 @@
             },
             "secretarial": {
                         "title": "Secretarial Services",
-                        "cardSummary": "Formation of Indian Private / Public / Section 8 Companies / 100% subsidiary / Branch office / Liaison Office..",
+                        "cardSummary": "Formation of Indian Private / Public / Section 8 Companies / 100% subsidiary / Branch office / Liaison Office.",
                         "items": [
                                     {
                                                 "title": "Formation of Indian Private Limited, Public Limited, One Person Company (OPC), and Section 8 Companies",
@@ -2252,7 +2611,7 @@
             },
             "bookkeeping": {
                         "title": "Book Keeping Services",
-                        "cardSummary": "In-house accounting, compliant with applicable Regulatory Framework, Preparation of Financial statements..",
+                        "cardSummary": "In-house accounting, compliant with applicable Regulatory Framework, Preparation of Financial statements.",
                         "items": [
                                     {
                                                 "title": "In-house accounting, compliant with applicable Regulatory Framework (Accounting Standards / Ind AS)",
@@ -2342,7 +2701,7 @@
             },
             "other-services": {
                         "title": "Other Services",
-                        "cardSummary": "Labour Laws (PF & ESIC), Payroll, MSME Udyam, IEC Code, Shop & Establishment, RERA, FEMA & Certifications..",
+                        "cardSummary": "Labour Laws (PF & ESIC), Payroll, MSME Udyam, IEC Code, Shop & Establishment, RERA, FEMA & Certifications.",
                         "items": [
                                     {
                                                 "title": "Employees' Provident Fund (EPF) Registration, Monthly ECR Filing & Compliance",
@@ -2876,24 +3235,22 @@
 
         function filterDashboardDeadlines(cat = 'ALL') {
             document.querySelectorAll('.dash-filter-btn').forEach(btn => {
-                btn.className = btn.dataset.dashFilter === cat
-                    ? 'dash-filter-btn px-2.5 py-1 rounded-lg text-[11px] font-bold bg-navy-900 text-gold-400'
-                    : 'dash-filter-btn px-2.5 py-1 rounded-lg text-[11px] font-bold bg-slate-900 text-slate-300 border border-slate-700';
+                btn.classList.toggle('is-active', btn.dataset.dashFilter === cat);
             });
             const container = document.getElementById('dashDeadlinesList');
             if (!container) return;
             const rows = cat === 'ALL' ? dashboardDeadlines : dashboardDeadlines.filter(r => r.category === cat);
             if (!rows.length) {
-                container.innerHTML = '<div class="p-4 rounded-xl bg-slate-900/90 border border-slate-700/70 text-slate-400 text-xs">No upcoming deadlines in this category.</div>';
+                container.innerHTML = '<div class="card-soft p-4 text-slate-600 text-xs">No upcoming deadlines in this category.</div>';
                 return;
             }
             container.innerHTML = rows.map(r => `
-                <div class="p-3 rounded-xl bg-slate-900/90 border border-slate-700/70 flex items-center justify-between gap-3">
+                <div class="deadline-row">
                     <div>
-                        <div class="font-bold text-white"><span class="text-amber-300 mr-2">${formatDeadlineDate(r.date)}</span>${r.title}</div>
-                        <div class="text-slate-400 text-[11px] mt-0.5">For: ${r.applicable} &bull; Service: ${r.category}</div>
+                        <div class="deadline-title text-[11.5px]"><span class="deadline-date">${formatDeadlineDate(r.date)}</span>${r.title}</div>
+                        <div class="deadline-meta">For: ${r.applicable} &bull; Service: ${r.category}</div>
                     </div>
-                    <span class="px-2.5 py-1 rounded-lg bg-slate-800 text-sky-300 border border-slate-700 font-bold shrink-0">${deadlineBadge(r.date)}</span>
+                    <span class="deadline-badge">${deadlineBadge(r.date)}</span>
                 </div>
             `).join('');
         }
@@ -3138,11 +3495,101 @@
             update();
         }
 
+        // Section-by-section scroll: a simple wheel gesture advances one full section;
+        // long sections and quick continuous scrolling keep native browser behaviour.
+        function initSectionScroll() {
+            const sections = [...document.querySelectorAll('main > section, footer#contact')];
+            if (!sections.length) return;
+            const finePointer = window.matchMedia('(pointer: fine)').matches;
+            const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+            if (!finePointer || reducedMotion) return;
+
+            const topOffset = () => {
+                const v = parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--top-offset'));
+                return Number.isFinite(v) ? v : 0;
+            };
+            const anyModalOpen = () => ['serviceModal', 'callbackModal', 'resourceViewerModal'].some(id => {
+                const el = document.getElementById(id);
+                return el && !el.classList.contains('hidden');
+            });
+            const insideScrollable = (target, deltaY) => {
+                let el = target;
+                while (el && el !== document.body && el !== document.documentElement) {
+                    const st = getComputedStyle(el);
+                    if (/(auto|scroll)/.test(st.overflowY) && el.scrollHeight > el.clientHeight + 4) {
+                        const atTop = el.scrollTop <= 2;
+                        const atBottom = el.scrollTop + el.clientHeight >= el.scrollHeight - 2;
+                        // Only stay inside the panel if it can still scroll in the wheel direction.
+                        if ((deltaY > 0 && !atBottom) || (deltaY < 0 && !atTop)) return true;
+                    }
+                    el = el.parentElement;
+                }
+                return false;
+            };
+            const currentSection = () => {
+                const marker = window.scrollY + topOffset() + Math.min(140, window.innerHeight * 0.2);
+                let cur = sections[0];
+                for (const sec of sections) {
+                    if (sec.getBoundingClientRect().top + window.scrollY <= marker) cur = sec;
+                }
+                return cur;
+            };
+
+            let timer = null;
+            let accumulated = 0;
+            let lastWheelAt = 0;
+            let gestureStartY = 0;
+            let gestureSection = null;
+            let programmaticUntil = 0;
+
+            const isProgrammatic = () => performance.now() < programmaticUntil;
+
+            window.addEventListener('wheel', e => {
+                if (e.ctrlKey || e.metaKey) return;
+                if (isProgrammatic()) return;
+                if (anyModalOpen() || insideScrollable(e.target, e.deltaY)) {
+                    clearTimeout(timer); timer = null; accumulated = 0;
+                    return;
+                }
+                const now = performance.now();
+                if (now - lastWheelAt > 220 || !timer) {
+                    gestureStartY = window.scrollY;
+                    gestureSection = currentSection();
+                    accumulated = 0;
+                }
+                lastWheelAt = now;
+                accumulated += e.deltaY;
+
+                clearTimeout(timer);
+                timer = setTimeout(() => {
+                    timer = null;
+                    const delta = accumulated;
+                    accumulated = 0;
+                    const startSection = gestureSection;
+                    if (!startSection) return;
+                    // Large/fast gestures are continuous scrolling: leave natural scroll alone.
+                    if (Math.abs(delta) < 18 || Math.abs(delta) > 230) return;
+                    // Only auto-advance full-height sections; long sections scroll normally.
+                    const h = startSection.getBoundingClientRect().height;
+                    if (h > window.innerHeight * 1.08) return;
+                    const nativeMove = window.scrollY - gestureStartY;
+                    if (Math.abs(nativeMove) > 70 + Math.abs(delta)) return;
+                    const idx = sections.indexOf(startSection);
+                    const target = sections[idx + (delta > 0 ? 1 : -1)];
+                    if (!target) return;
+                    programmaticUntil = performance.now() + 650;
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }, 150);
+            }, { passive: true });
+
+        }
+
         window.addEventListener('DOMContentLoaded', () => {
             renderServiceDirectory('all');
             initComplianceCalendar();
             initDashboardDeadlines();
             initSidebarSpy();
+            initSectionScroll();
             calculateTax();
             calculateGST();
             calculateTDS();
