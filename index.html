@@ -865,6 +865,7 @@
         @media (min-width:1024px) and (min-height:720px){
             main > section, footer#contact{height:calc(100svh - var(--top-offset));min-height:0;overflow:hidden;}
             #home{justify-content:flex-start;padding-top:clamp(1rem,3.6vh,2.25rem)!important;}
+            #statutory-repository, #query{height:auto;min-height:0;overflow:visible;padding-top:clamp(1.5rem,4vh,2.75rem)!important;padding-bottom:clamp(1.5rem,4vh,2.75rem)!important;}
             /* Knowledge Bank */
             #knowledge-bank > div{display:flex;flex-direction:column;height:100%;min-height:0;}
             #knowledge-bank .section-head{flex:0 0 auto;}
@@ -970,9 +971,6 @@
             </a>
             <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;tf=1&amp;to=maheshconsvcs%40gmail.com" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2.5 px-3 py-2 rounded-lg text-slate-600 hover:bg-slate-100 transition">
                 <i class="fa-solid fa-envelope text-pink-600 text-[11px]"></i> Email Practitioner
-            </a>
-            <a href="https://wa.me/919133095062?text=Hello%20Y.%20Uma%20Mahesh,%20I%20would%20like%20to%20inquire%20about%20services." target="_blank" rel="noopener noreferrer" class="mt-1 flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white px-3 py-2.5 rounded-xl text-xs font-extrabold transition">
-                <i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp
             </a>
             <p class="flex items-center justify-center gap-1.5 pt-1.5 text-[10px] font-medium text-slate-400">
                 <i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i> Light / dark follows your device
@@ -1111,9 +1109,6 @@
 
                 <!-- Action CTA & Mobile Button -->
                 <div class="flex items-center gap-2.5 shrink-0">
-                    <a href="https://wa.me/919133095062?text=Hello%20Y.%20Uma%20Mahesh,%20I%20would%20like%20to%20inquire%20about%20services%20at%20Mahesh%20Consultancy%20Services." target="_blank" rel="noopener noreferrer" class="whitespace-nowrap hidden sm:inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2.5 rounded-xl text-xs font-extrabold shadow-xs transition">
-                        <i class="fa-brands fa-whatsapp text-base"></i> <span><span class="hidden xl:inline">Direct </span>WhatsApp</span>
-                    </a>
                     <button type="button" onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="min-[1100px]:hidden p-2.5 rounded-xl border border-slate-200 text-navy-900 hover:bg-slate-100">
                         <i id="mobileMenuIcon" class="fa-solid fa-bars text-lg"></i>
                     </button>
@@ -2207,11 +2202,6 @@
         </div>
     </footer>
 
-    <!-- FLOATING WHATSAPP DIRECT ACTION BUTTON -->
-    <a href="https://wa.me/919133095062?text=Hello%20Y.%20Uma%20Mahesh,%20I%20visited%20Mahesh%20Consultancy%20Services%20portal%20and%20need%20professional%20assistance." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-40 bg-emerald-600 hover:bg-emerald-500 text-white px-4 py-3.5 rounded-full shadow-2xl flex items-center gap-2.5 text-xs font-extrabold transition-transform hover:scale-105">
-        <i class="fa-brands fa-whatsapp text-2xl"></i>
-        <span class="hidden sm:inline">Chat with Y. Uma Mahesh</span>
-    </a>
 
     <!-- MODAL 1: SERVICE DETAIL POPUP MODAL (MATCHING BLR 'WHAT WE DO') -->
     <div id="serviceModal" role="dialog" aria-modal="true" aria-labelledby="modalServiceTitle" onclick="if(event.target===this)closeServiceModal()" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-xs flex items-center justify-center p-4">
