@@ -558,6 +558,7 @@
             padding-top:clamp(1.4rem,3vh,2.4rem)!important;
             padding-bottom:clamp(1.2rem,2.5vh,2rem)!important;
         }
+        #about{min-height:0;justify-content:flex-start;padding-top:clamp(1.25rem,3.6vh,2.25rem)!important;padding-bottom:clamp(1.25rem,3.6vh,2.25rem)!important;}
         section[id], footer[id]{scroll-margin-top:var(--top-offset);}
 
         .section-title{
@@ -864,7 +865,8 @@
            ============================================================ */
         @media (min-width:1024px) and (min-height:720px){
             main > section, footer#contact{height:calc(100svh - var(--top-offset));min-height:0;overflow:hidden;}
-            #home, #about{justify-content:flex-start;padding-top:clamp(1rem,3.6vh,2.25rem)!important;}
+            #home{justify-content:flex-start;padding-top:clamp(1rem,3.6vh,2.25rem)!important;}
+            #about{height:auto;min-height:0;overflow:visible;}
             /* Knowledge Bank */
             #knowledge-bank > div{display:flex;flex-direction:column;height:100%;min-height:0;}
             #knowledge-bank .section-head{flex:0 0 auto;}
